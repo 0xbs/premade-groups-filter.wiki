@@ -1,1 +1,1 @@
-Welcome to the premade-groups-filter wiki!
+Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequently asked questions|FAQ]] or the [[full list of keywords|Keywords]].
