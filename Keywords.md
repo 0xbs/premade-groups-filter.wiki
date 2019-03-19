@@ -13,6 +13,7 @@
 |`myrealm`|boolean  |True if the leader of the group is from my realm. Does not work for new groups.|`mythic`|
 |`voice`|boolean|True if the group has voice chat, i.e. the voice chat string is not empty. Also see the voicechat keyword.|`voice`|
 |`autoinv`|boolean|True if the group automatically accepts invites.|`autoinv`|
+|`declined`|boolean|True if the group declined you previously.|`declined`|
 |**Lockouts**||||
 |`defeated`|integer|Number of defeated raid bosses (works only for raid listings)|`defeated == 0`|
 |`noid`|boolean|True if you don't have a lockout on this activity (killed no bosses, did not complete the dungeon). Also see fullid, partialid.|`noid`|
@@ -65,6 +66,10 @@
 |`tos`|boolean|True if the activity is the Tomb of Sargeras raid|`tos`|
 |`atbt`|boolean|True if the activity is the Antorus, the Burning Throne raid|`atbt`|
 |`uldir`|boolean|True if the activity is the Uldir raid|`uldir`|
+|`bod`|boolean|True if the activity is the Battle of Dazar'alor raid|`bod`|
+|`daz`|boolean|True if the activity is the Battle of Dazar'alor raid|`daz`|
+|`cs`|boolean|True if the activity is the Crucible of Storms raid|`cs`|
+|`cru`|boolean|True if the activity is the Crucible of Storms raid|`cru`|
 |**Dungeons**||||
 |`eoa`|boolean|True if the activity is the Eye of Azshara dungeon|`eoa`|
 |`dht`|boolean|True if the activity is the Darkheart Thicket dungeon|`dht`|
@@ -94,13 +99,14 @@
 |**Raider.io**||||
 |`hasrio`|boolean|True if the group leader has a raider.io profile|`hasrio`|
 |`norio`|boolean|True if the the group leader does not have a raider.io profile|`( norio or rio > 500 )`|
-|`rio`|integer|Raider.io overall ranking of the group leader|`rio > 500`|
-|`riodps`|integer|Raider.io DPS ranking of the group leader|`riodps > 500`|
-|`rioheal`|integer|Raider.io healer ranking of the group leader|`rioheal > 500`|
-|`riotank`|integer|Raider.io tank ranking of the group leader|`riotank > 500`|
+|`rio`|integer|Raider.io ranking of the group leader|`rio > 500`|
+|`riopmain`|integer|Raider.io ranking of main character|`riodps > 500`|
+|`rioprev`|integer|Raider.io ranking in previous season|`rioheal > 500`|
+|`rioprevmain`|integer|Raider.io ranking of main character in previous season|`riotank > 500`|
 |`riokey5plus`|integer|Number of dungeons the group leader completed with keystone of level 5 or higher|`riokey5plus >= 5`|
 |`riokey10plus`|integer|Number of dungeons the group leader completed with keystone of level 10 or higher|`riokey10plus >= 5`|
-|`riokey15plus`|integer|Number of dungeons the group leader completed with keystone of level 15 or higher|`riokey15plus >= 5`|
+|`riokey15plus`|integer|Number of dungeons the group leader completed with keystone of level 15 or higher|`riokey20plus >= 5`|
+|`riokey15plus`|integer|Number of dungeons the group leader completed with keystone of level 20 or higher|`riokey20plus >= 5`|
 |`riokeymax`|integer|The maximum keystone level the group leader completed|`riokeymax >= 10`|
 |**Internals**||||
 |`activity`|integer|Internal activity ID as used by Blizzard|`activity == 415`|
