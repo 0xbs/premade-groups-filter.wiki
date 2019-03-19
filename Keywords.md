@@ -13,7 +13,7 @@
 |`myrealm`|boolean  |True if the leader of the group is from my realm. Does not work for new groups.|`mythic`|
 |`voice`|boolean|True if the group has voice chat, i.e. the voice chat string is not empty. Also see the voicechat keyword.|`voice`|
 |`autoinv`|boolean|True if the group automatically accepts invites.|`autoinv`|
-|`declined`|boolean|True if the group declined you previously.|`declined`|
+|`declined`|boolean|True if the group declined you previously.|`not declined`|
 |**Lockouts**||||
 |`defeated`|integer|Number of defeated raid bosses (works only for raid listings)|`defeated == 0`|
 |`noid`|boolean|True if you don't have a lockout on this activity (killed no bosses, did not complete the dungeon). Also see fullid, partialid.|`noid`|
