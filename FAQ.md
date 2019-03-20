@@ -32,8 +32,9 @@ This is no longer possible. Starting with the Battle for Azeroth Prepatch, the g
 Filtering is done locally, which means it is best to first narrow down your search using the default search bar (in the main LFG window provided by Blizzard). To be more precise: the LFG search from Blizzard returns&nbsp;up to 50 random matching results, even if there are more than 50 total results. This means a group is sometimes included in these 50 results, sometimes not.&nbsp;Since I cannot apply a filter&nbsp;on the server side, the addon only filters the local results. The only way to apply a server side filter is using Blizzards premade groups search bar.
 
 
-### Why do some groups have their name color in green?
+### Why do some groups have their name color in green/red?
 - green: new group in the listing (was not displayed in the last search result)
+- dark red: you recently applied for the group, but were declined
 
 
 ### Why do some groups have the instance name colored in red/white/gray?
