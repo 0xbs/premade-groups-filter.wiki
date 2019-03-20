@@ -1,3 +1,10 @@
+### My advanced expression sometimes shows false positives
+If you are using `and` as well as `or` the problem is most likely the precedence of operators. Just like multiplication has higher precedence than addition in maths (1+2*3 is 7 and not 9), `and` has higher precedence than `or`.
+
+So `tos or mos and dps==2` is the same as `tos or ( mos and dps==2 )`.
+But you really want `( tos or mos ) and dps==2`.
+
+
 ### How can I e.g. search for groups that still need a healer?
 First, answer the following question to yourself: "How many healers may the group at most have so I can still get a place?". For a dungeon group, this is usually "at most 0 healers" (since there is only one place for a healer). For a raid, the maximum of healers will be anything between "at most 2-7 healers" depening on the raid, boss and group size. Type that maximum amount of healers in the very right "max" field next to heals and press the Search button.
 
@@ -79,10 +86,3 @@ So you could build a filter like the oceanic one (see link above), but it would 
 **But World Quest Tracker has a setting named "Avoid PvP servers"**
 
 WQT filters for `not comment:find("@PVP") and not comment:find("#PVP")`. Won't help much if people don't set these flags (maybe addons do) and also because of my points above.
-
-
-### My advanced expression sometimes shows false positives
-If you are using `and` as well as `or` the problem is most likely the precedence of operators. Just like multiplication has higher precedence than addition in maths (1+2*3 is 7 and not 9), `and` has higher precedence than `or`.
-
-So `tos or mos and dps==2` is the same as `tos or ( mos and dps==2 )`.
-But you really want `( tos or mos ) and dps==2`.
