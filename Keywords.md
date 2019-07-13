@@ -105,7 +105,7 @@
 |`rioprevmain`|integer|Raider.io ranking of main character in previous season|`riotank > 500`|
 |`riokey5plus`|integer|Number of dungeons the group leader completed with keystone of level 5 or higher|`riokey5plus >= 5`|
 |`riokey10plus`|integer|Number of dungeons the group leader completed with keystone of level 10 or higher|`riokey10plus >= 5`|
-|`riokey15plus`|integer|Number of dungeons the group leader completed with keystone of level 15 or higher|`riokey20plus >= 5`|
+|`riokey15plus`|integer|Number of dungeons the group leader completed with keystone of level 15 or higher|`riokey15plus >= 5`|
 |`riokey20plus`|integer|Number of dungeons the group leader completed with keystone of level 20 or higher|`riokey20plus >= 5`|
 |`riokeymax`|integer|The maximum keystone level the group leader completed|`riokeymax >= 10`|
 |**Internals**||||
