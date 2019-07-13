@@ -66,10 +66,9 @@
 |`tos`|boolean|True if the activity is the Tomb of Sargeras raid|`tos`|
 |`atbt`|boolean|True if the activity is the Antorus, the Burning Throne raid|`atbt`|
 |`uldir`|boolean|True if the activity is the Uldir raid|`uldir`|
-|`bod`|boolean|True if the activity is the Battle of Dazar'alor raid|`bod`|
-|`daz`|boolean|True if the activity is the Battle of Dazar'alor raid|`daz`|
-|`cs`|boolean|True if the activity is the Crucible of Storms raid|`cs`|
-|`cru`|boolean|True if the activity is the Crucible of Storms raid|`cru`|
+|`bod`/`daz`|boolean|True if the activity is the Battle of Dazar'alor raid|`bod`/`daz`|
+|`cs`/`cru`|boolean|True if the activity is the Crucible of Storms raid|`cs`/`cru`|
+|`ete`/`tep`|boolean|True if the activity is the Eternal Palace raid|`ete`/`tep`|
 |**Dungeons**||||
 |`eoa`|boolean|True if the activity is the Eye of Azshara dungeon|`eoa`|
 |`dht`|boolean|True if the activity is the Darkheart Thicket dungeon|`dht`|
@@ -96,6 +95,7 @@
 |`tosl`|boolean|True if the activity is the Temple of Sethraliss dungeon|`tosl`|
 |`tur`|boolean|True if the activity is the The Underrot dungeon|`tur`|
 |`wm`|boolean|True if the activity is the Waycrest Manor dungeon|`wm`|
+|`opm`|boolean|True if the activity is the Operation: Mechagon dungeon|`opm`|
 |**Raider.io**||||
 |`hasrio`|boolean|True if the group leader has a raider.io profile|`hasrio`|
 |`norio`|boolean|True if the the group leader does not have a raider.io profile|`( norio or rio > 500 )`|
