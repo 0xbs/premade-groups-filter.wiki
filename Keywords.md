@@ -106,7 +106,7 @@
 |`riokey5plus`|integer|Number of dungeons the group leader completed with keystone of level 5 or higher|`riokey5plus >= 5`|
 |`riokey10plus`|integer|Number of dungeons the group leader completed with keystone of level 10 or higher|`riokey10plus >= 5`|
 |`riokey15plus`|integer|Number of dungeons the group leader completed with keystone of level 15 or higher|`riokey20plus >= 5`|
-|`riokey15plus`|integer|Number of dungeons the group leader completed with keystone of level 20 or higher|`riokey20plus >= 5`|
+|`riokey20plus`|integer|Number of dungeons the group leader completed with keystone of level 20 or higher|`riokey20plus >= 5`|
 |`riokeymax`|integer|The maximum keystone level the group leader completed|`riokeymax >= 10`|
 |**Internals**||||
 |`activity`|integer|Internal activity ID as used by Blizzard|`activity == 415`|
