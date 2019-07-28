@@ -100,9 +100,9 @@
 |`hasrio`|boolean|True if the group leader has a raider.io profile|`hasrio`|
 |`norio`|boolean|True if the the group leader does not have a raider.io profile|`( norio or rio > 500 )`|
 |`rio`|integer|Raider.io ranking of the group leader|`rio > 500`|
-|`riopmain`|integer|Raider.io ranking of main character|`riodps > 500`|
-|`rioprev`|integer|Raider.io ranking in previous season|`rioheal > 500`|
-|`rioprevmain`|integer|Raider.io ranking of main character in previous season|`riotank > 500`|
+|`riomain`|integer|Raider.io ranking of main character|`riomain > 500`|
+|`rioprev`|integer|Raider.io ranking in previous season|`rioprev > 500`|
+|`rioprevmain`|integer|Raider.io ranking of main character in previous season|`rioprevmain > 500`|
 |`riokey5plus`|integer|Number of dungeons the group leader completed with keystone of level 5 or higher|`riokey5plus >= 5`|
 |`riokey10plus`|integer|Number of dungeons the group leader completed with keystone of level 10 or higher|`riokey10plus >= 5`|
 |`riokey15plus`|integer|Number of dungeons the group leader completed with keystone of level 15 or higher|`riokey15plus >= 5`|
