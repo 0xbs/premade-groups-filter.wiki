@@ -51,23 +51,7 @@ Filtering is done locally, which means it is best to first narrow down your sear
 
 
 ### Is there a filter for Oceanic realms?
-I would love to provide a filter feature for that, but the only way I can find the realm is by the name suffix of the leader. Unfortunately, this information is not available for new (green colored) groups when the filtering is done. It seems that it takes some milliseconds to retrieve that value except when the group has been displayed previously.
- 
-Since there are only 12 Oceanic realms as far as I know, you could use the following advanced expression. The expression leader=="" keeps all groups where the leader is still unknown, you have to check these groups yourself. I you do not care about new groups but want to be sure that all results are Oceanic, you can use `leader~="" and ( ... )` (content inside the parens like below). The keyword myrealm adds your realm assuming that you are on an Oceanic realm since players from your realm do not have a realm suffix.
- 
-`( leader=="" or myrealm or
-leader:find("aman'thul") or
-leader:find("barthilas") or
-leader:find("caelestrasz") or
-leader:find("dath'remar") or
-leader:find("dreadmaul") or
-leader:find("frostmourne") or
-leader:find("gundrak") or
-leader:find("jubei'thos") or
-leader:find("khaz'goroth") or
-leader:find("nagrand") or
-leader:find("saurfang") or
-leader:find("thaurissan") )`
+Have a look at the addon [Premade Regions](https://www.curseforge.com/wow/addons/premade-regions). It show region indicators next to groups and group applicants and also provides information for the keywords `oce`, `usp`, `usm`, `usc`, `use`, `mex`, `bzl` and `region`.
 
 
 ### How can I turn off the "List classes already in raid" feature in the tooltip?
