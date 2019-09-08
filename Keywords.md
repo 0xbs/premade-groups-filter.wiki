@@ -96,6 +96,15 @@
 |`tur`|boolean|True if the activity is the The Underrot dungeon|`tur`|
 |`wm`|boolean|True if the activity is the Waycrest Manor dungeon|`wm`|
 |`opm`|boolean|True if the activity is the Operation: Mechagon dungeon|`opm`|
+|**Premade Regions**||||
+|`oce`|boolean|True if the region of the group leader is Oceanic |`oce`|
+|`usp`|boolean|True if the region of the group leader is US Pacific |`usp`|
+|`usm`|boolean|True if the region of the group leader is US Mountain |`usm`|
+|`usc`|boolean|True if the region of the group leader is US Central |`usc`|
+|`use`|boolean|True if the region of the group leader is US East |`use`|
+|`mex`|boolean|True if the region of the group leader is Mexico |`mex`|
+|`bzl`|boolean|True if the region of the group leader is Brazil |`bzl`|
+|`region`|string|Region code of the group leader|`(region == nil or region == "mex")`|
 |**Raider.io**||||
 |`hasrio`|boolean|True if the group leader has a raider.io profile|`hasrio`|
 |`norio`|boolean|True if the the group leader does not have a raider.io profile|`( norio or rio > 500 )`|
