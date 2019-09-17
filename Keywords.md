@@ -6,14 +6,16 @@
 |`leader`|string|Name of the leader of the group (lowercased). This value is empty for new groups.|`leader:find("arthas")`|
 |**Properties**||||
 |`age`|integer|Age of the group listing in minutes, rounded to the next smaller integer (floored)|`age <= 5`|
-|`ilvl`|integer|Required minimum item level as specified by the group leader|`ilvl >= 860`|
-|`suggestedilvl`|integer|Suggested item level for this activity as specified by Blizzard|`suggestedilvl >= 810`|
+|`ilvl`|integer|Required minimum item level as specified by the group leader|`ilvl >= 370`|
+|`myilvl`|integer|My current item level|`ilvl >= (myilvl - 10)`|
+|`suggestedilvl`|integer|Suggested item level for this activity as specified by Blizzard|`suggestedilvl >= 400`|
 |`minlvl`|integer|Minimum character level (not item level) needed for this activity as specified by Blizzard|`minlvl >= 110`|
 |`hlvl`|integer|Required minimum honor level as specified by the group leader|`hlvl == 0`|
 |`myrealm`|boolean  |True if the leader of the group is from my realm. Does not work for new groups.|`mythic`|
 |`voice`|boolean|True if the group has voice chat, i.e. the voice chat string is not empty. Also see the voicechat keyword.|`voice`|
 |`autoinv`|boolean|True if the group automatically accepts invites.|`autoinv`|
 |`declined`|boolean|True if the group declined you previously.|`not declined`|
+|`partyfit`|boolean|True if there are spots in the group for all of your party member roles. Also works if you are alone.|`partyfit`|
 |**Lockouts**||||
 |`defeated`|integer|Number of defeated raid bosses (works only for raid listings)|`defeated == 0`|
 |`noid`|boolean|True if you don't have a lockout on this activity (killed no bosses, did not complete the dungeon). Also see fullid, partialid.|`noid`|
@@ -109,14 +111,22 @@
 |`hasrio`|boolean|True if the group leader has a raider.io profile|`hasrio`|
 |`norio`|boolean|True if the the group leader does not have a raider.io profile|`( norio or rio > 500 )`|
 |`rio`|integer|Raider.io ranking of the group leader|`rio > 500`|
-|`riomain`|integer|Raider.io ranking of main character|`riomain > 500`|
 |`rioprev`|integer|Raider.io ranking in previous season|`rioprev > 500`|
+|`riomain`|integer|Raider.io ranking of main character|`riomain > 500`|
 |`rioprevmain`|integer|Raider.io ranking of main character in previous season|`rioprevmain > 500`|
 |`riokey5plus`|integer|Number of dungeons the group leader completed with keystone of level 5 or higher|`riokey5plus >= 5`|
 |`riokey10plus`|integer|Number of dungeons the group leader completed with keystone of level 10 or higher|`riokey10plus >= 5`|
 |`riokey15plus`|integer|Number of dungeons the group leader completed with keystone of level 15 or higher|`riokey15plus >= 5`|
 |`riokey20plus`|integer|Number of dungeons the group leader completed with keystone of level 20 or higher|`riokey20plus >= 5`|
 |`riokeymax`|integer|The maximum keystone level the group leader completed|`riokeymax >= 10`|
+|`rionormalprogress`|integer|The number of bosses killed in the current raid on normal difficulty (e.g. 2 means any two bosses killed)|`rionormalprogress > 0`|
+|`rioheroicprogress`|integer|The number of bosses killed in the current raid on heroic difficulty (e.g. 2 means any two bosses killed)|`rioheroicprogress > 0`|
+|`riomythicprogress`|integer|The number of bosses killed in the current raid on mythic difficulty (e.g. 2 means any two bosses killed)|`riomythicprogress > 0`|
+|`riomainprogress`|integer|The maximum number of bosses killed in the current raid on any difficulty with the main character (i.e. you are looking at a twink)|`riomainprogress > 0`|
+|`rionormalkills`|table|A table that contains the number of kills for each boss on normal difficulty|`rionormalkills[1] > 0` means first boss killed at least once|
+|`rioheroickills`|table|A table that contains the number of kills for each boss on heroic difficulty|`rioheroickills[8] > 0` means 8th boss killed at least once|
+|`riomythickills`|table|A table that contains the number of kills for each boss on mythic difficulty|`riomythickills[3] > 0` means third boss killed at least once|
+|`rioraidbosscount`|integer|Number of bosses in the current raid|`rionormalkills[rioraidbosscount] > 0` means last boss in the raid killed at least once on normal|
 |**Internals**||||
 |`activity`|integer|Internal activity ID as used by Blizzard|`activity == 415`|
 |`categoryid`|integer|Internal category ID as used by Blizzard|`categoryid == 3`|
