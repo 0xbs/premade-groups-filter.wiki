@@ -7,7 +7,7 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 * New keywords `rionormalprogress`, `rioheroicprogress`, `riomythicprogress`, `riomainprogress`, `rionormalkills`, `rioheroickills`, `riomythickills` and `rioraidbosscount` as requested by eyriewow
 
 ### Version 1.30
-* Support for the Premade Regions addon: new keywords `oce`, `usp`, `usm`, `usc`, `use`, `mex`, `bzl` and `region` thanks to rustyb0y
+* Support for the [Premade Regions addon](https://github.com/0xbs/premade-regions): new keywords `oce`, `usp`, `usm`, `usc`, `use`, `mex`, `bzl` and `region` thanks to rustyb0y
 
 ### Version 1.29-beta
 * Fixed #21: Instead of initializing all non-existing keywords to 0, only keywords which are really valid are initialized. This resolves a bug where all groups would match a filter expression when an invalid keywords was used as a boolean value. Because the non-existing keyword was initialized to 0, the filter would return 0 in some cases which evaluates to true in LUA. This fix also re-enables semantic error messages which were previously suppressed because all possible variables were existing.
