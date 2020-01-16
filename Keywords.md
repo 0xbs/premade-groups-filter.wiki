@@ -71,6 +71,7 @@
 |`bod`/`daz`|boolean|True if the activity is the Battle of Dazar'alor raid|`bod`/`daz`|
 |`cs`/`cru`|boolean|True if the activity is the Crucible of Storms raid|`cs`/`cru`|
 |`ete`/`tep`|boolean|True if the activity is the Eternal Palace raid|`ete`/`tep`|
+|`nya`/`ny`|boolean|True if the activity is the Ny'alotha, the Waking City raid|`ete`/`tep`|
 |**Dungeons**||||
 |`eoa`|boolean|True if the activity is the Eye of Azshara dungeon|`eoa`|
 |`dht`|boolean|True if the activity is the Darkheart Thicket dungeon|`dht`|
@@ -98,6 +99,8 @@
 |`tur`|boolean|True if the activity is the The Underrot dungeon|`tur`|
 |`wm`|boolean|True if the activity is the Waycrest Manor dungeon|`wm`|
 |`opm`|boolean|True if the activity is the Operation: Mechagon dungeon|`opm`|
+|`opmj`|boolean|True if the activity is the Operation: Mechagon - Junkyard dungeon|`opmj`|
+|`opmw`|boolean|True if the activity is the Operation: Mechagon - Workshop dungeon|`opmw`|
 |**Premade Regions**||||
 |`oce`|boolean|True if the region of the group leader is Oceanic |`oce`|
 |`usp`|boolean|True if the region of the group leader is US Pacific |`usp`|
