@@ -2,6 +2,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 1.32
+* New keywords `nya`/`ny` for Ny’alotha, the Waking City
+* New keywords `opmj` and `opmw` for Operation: Mechagon - Junkyard and Workshop
+
 ### Version 1.31
 * New keywords `myilvl` and `partyfit` thanks to romdeau23
 * New keywords `rionormalprogress`, `rioheroicprogress`, `riomythicprogress`, `riomainprogress`, `rionormalkills`, `rioheroickills`, `riomythickills` and `rioraidbosscount` as requested by eyriewow
