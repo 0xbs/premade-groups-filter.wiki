@@ -1,13 +1,13 @@
 #### Table of contents
 
-[Names](#names)
-[Properties](#properties)
-[Lockouts](#lockouts)
-[Members](#members)
-[Raids](#raids)
-[Dungeons](#dungeons)
-[Premade Regions](#premade-regions)
-[Raider.IO](#raiderio)
+[Names](#names)  
+[Properties](#properties)  
+[Lockouts](#lockouts)  
+[Members](#members)  
+[Raids](#raids)  
+[Dungeons](#dungeons)  
+[Premade Regions](#premade-regions)  
+[Raider.IO](#raiderio)  
 [Internals](#internals)  
 
 #### Names
