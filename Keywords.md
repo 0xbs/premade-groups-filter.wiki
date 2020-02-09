@@ -1,13 +1,13 @@
 #### Table of contents
 
-[Names](#names)  
-[Properties](#properties)  
-[Lockouts](#lockouts)  
-[Members](#members)  
-[Raids](#raids)  
-[Dungeons](#dungeons)  
-[Premade Regions](#premade-regions)  
-[Raider.IO](#raiderio)  
+[Names](#names)
+[Properties](#properties)
+[Lockouts](#lockouts)
+[Members](#members)
+[Raids](#raids)
+[Dungeons](#dungeons)
+[Premade Regions](#premade-regions)
+[Raider.IO](#raiderio)
 [Internals](#internals)  
 
 #### Names
@@ -105,7 +105,7 @@
 | `bod`/`daz`                      | boolean | True if the activity is the Battle of Dazar'alor raid                                                                                                                                                             | `bod`/`daz`                                                                                       |
 | `cs`/`cru`                       | boolean | True if the activity is the Crucible of Storms raid                                                                                                                                                               | `cs`/`cru`                                                                                        |
 | `ete`/`tep`                      | boolean | True if the activity is the Eternal Palace raid                                                                                                                                                                   | `ete`/`tep`                                                                                       |
-| `nya`/`ny`                       | boolean | True if the activity is the Ny'alotha, the Waking City raid                                                                                                                                                       | `ete`/`tep`                                                                                       |
+| `nya`/`ny`                       | boolean | True if the activity is the Ny'alotha, the Waking City raid                                                                                                                                                       | `nya`/`ny`                                                                                        |
 
 #### Dungeons
 
