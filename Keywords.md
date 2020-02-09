@@ -1,3 +1,15 @@
+#### Table of contents
+
+[Names](#names)
+[Properties](#properties)
+[Lockouts](#lockouts)
+[Members](#members)
+[Raids](#raids)
+[Dungeons](#dungeons)
+[Premade Regions](#premade-regions)
+[Raider.IO](#raiderio)
+[Internals](#internals)
+
 #### Names
 
 | Keyword                          | Type    | Description                                                                                                                                                                                                       | Example                                                                                           |
@@ -76,7 +88,11 @@
 | `mythicplus`                     | boolean | True if the activity is a mythicplus activity                                                                                                                                                                     | `mythicplus`                                                                                      |
 | `arena2v2`                       | boolean | True if the activity is a 2v2 arena or skirmish                                                                                                                                                                   | `arena2v2`                                                                                        |
 | `arena3v3`                       | boolean | True if the activity is a 3v3 arena or skirmish                                                                                                                                                                   | `arena3v3`                                                                                        |
-| **Raids**                        |         |                                                                                                                                                                                                                   |                                                                                                   |
+
+#### Raids
+
+| Keyword                          | Type    | Description                                                                                                                                                                                                       | Example                                                                                           |
+|----------------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
 | `hm`                             | boolean | True if the activity is the Highmaul raid                                                                                                                                                                         | `hm`                                                                                              |
 | `brf`                            | boolean | True if the activity is the Blackrock Foundry raid                                                                                                                                                                | `brf`                                                                                             |
 | `hfc`                            | boolean | True if the activity is the Hellfire Citadel raid                                                                                                                                                                 | `hfc`                                                                                             |
