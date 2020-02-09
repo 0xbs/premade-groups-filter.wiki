@@ -2,6 +2,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 1.33
+* New keyword `boss` (a table) which maps the localized boss name to a bool (true if encounter has been completed, false otherwise). This matches exactly the red colored encounter names in the group tooltip.
+
 ### Version 1.32
 * New keywords `nya`/`ny` for Ny’alotha, the Waking City
 * New keywords `opmj` and `opmw` for Operation: Mechagon - Junkyard and Workshop
