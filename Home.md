@@ -2,6 +2,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 1.34
+* Updated translation for Spanish (EU)
+* Simplified expression logic in code
+
 ### Version 1.33
 * New keyword `boss` (a table) which maps the localized boss name to a bool (true if encounter has been completed, false otherwise). This matches exactly the red colored encounter names in the group tooltip.
 
