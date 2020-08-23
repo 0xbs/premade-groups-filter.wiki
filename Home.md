@@ -2,6 +2,19 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 1.37
+* Added Raider.IO dungeon aliases `tos`, `yard` and `work`
+* Changed 'Tomb of Sargeras' from `tos` to `tosg`
+
+### Version 1.36
+* Added possibility to comment out lines in the advanced expression box using --
+* Made the PGF dialog movable; position can be reset to default position next to LFG list by right-clicking on the Use-PGF checkbox
+* Added a check button to toggle the movable mode
+* Added buttons for enabled/disabling expert mode which will show only the advanced expression box
+
+### Version 1.35
+* Updated Spanish translation
+
 ### Version 1.34
 * Updated translation for Spanish (EU)
 * Simplified expression logic in code
