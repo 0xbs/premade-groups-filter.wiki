@@ -2,6 +2,14 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.0.1
+* Bumped TOC for Shadowlands
+* Fixed LUA error in Raider.IO plugin
+* Improved Russian translation
+
+### Version 1.38
+* Compatibility with new Raider.IO interface
+
 ### Version 1.37
 * Added Raider.IO dungeon aliases `tos`, `yard` and `work`
 * Changed 'Tomb of Sargeras' from `tos` to `tosg`
