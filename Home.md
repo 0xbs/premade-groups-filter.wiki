@@ -3,7 +3,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 ## Change Log
 
 ### Version 2.0.1
-* Bumped TOC for Shadowlands
+* Update for Shadowlands
+* New keywords pf/dos/hoa/mots/sd/soa/nw/top/cn
+* Removed old dungeon keywords (BfA keywords still work)
 * Fixed LUA error in Raider.IO plugin
 * Improved Russian translation
 
