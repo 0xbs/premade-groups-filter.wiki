@@ -1,14 +1,14 @@
 #### Table of contents
 
-[Names](#names)  
-[Properties](#properties)  
-[Lockouts](#lockouts)  
-[Members](#members)  
-[Raids](#raids)  
-[Dungeons](#dungeons)  
-[Premade Regions](#premade-regions)  
-[Raider.IO](#raiderio)  
-[Internals](#internals)  
+[Names](#names)
+[Properties](#properties)
+[Lockouts](#lockouts)
+[Members](#members)
+[Raids](#raids)
+[Dungeons](#dungeons)
+[Premade Regions](#premade-regions)
+[Raider.IO](#raiderio)
+[Internals](#internals)
 
 #### Names
 
@@ -106,26 +106,12 @@
 | `cs`/`cru`                       | boolean | True if the activity is the Crucible of Storms raid                                                                                                                                                               | `cs`/`cru`                                                                                        |
 | `ete`/`tep`                      | boolean | True if the activity is the Eternal Palace raid                                                                                                                                                                   | `ete`/`tep`                                                                                       |
 | `nya`/`ny`                       | boolean | True if the activity is the Ny'alotha, the Waking City raid                                                                                                                                                       | `nya`/`ny`                                                                                        |
+| `cn`                             | boolean | True if the activity is the Castle Nathria raid                                                                                                                                                                   | `cn`                                                                                              |
 
 #### Dungeons
 
 | Keyword                          | Type    | Description                                                                                                                                                                                                       | Example                                                                                           |
 |----------------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| `eoa`                            | boolean | True if the activity is the Eye of Azshara dungeon                                                                                                                                                                | `eoa`                                                                                             |
-| `dht`                            | boolean | True if the activity is the Darkheart Thicket dungeon                                                                                                                                                             | `dht`                                                                                             |
-| `hov`                            | boolean | True if the activity is the Halls of Valor dungeon                                                                                                                                                                | `hov`                                                                                             |
-| `nl`                             | boolean | True if the activity is the Neltharion's Lair dungeon                                                                                                                                                             | `nl`                                                                                              |
-| `vh`                             | boolean | True if the activity is the Violet Hold dungeon                                                                                                                                                                   | `vh`                                                                                              |
-| `brh`                            | boolean | True if the activity is the Black Rook Hold dungeon                                                                                                                                                               | `brh`                                                                                             |
-| `votw`                           | boolean | True if the activity is the Vault of the Wardens dungeon                                                                                                                                                          | `votw`                                                                                            |
-| `mos`                            | boolean | True if the activity is the Maw of Souls dungeon                                                                                                                                                                  | `mos`                                                                                             |
-| `cos`                            | boolean | True if the activity is the Court of Stars dungeon                                                                                                                                                                | `cos`                                                                                             |
-| `aw`                             | boolean | True if the activity is the Arcway dungeon                                                                                                                                                                        | `aw`                                                                                              |
-| `kara`                           | boolean | True if the activity is the Karazhan dungeon (includes Lower and Upper variations)                                                                                                                                | `kara`                                                                                            |
-| `lkara`                          | boolean | True if the activity is the Lower Karazhan dungeon                                                                                                                                                                | `lkara`                                                                                           |
-| `ukara`                          | boolean | True if the activity is the Upper Karazhan dungeon                                                                                                                                                                | `ukara`                                                                                           |
-| `coen`                           | boolean | True if the activity is the Cathedral of Eternal Night dungeon                                                                                                                                                    | `coen`                                                                                            |
-| `sott`                           | boolean | True if the activity is the Seat of the Triumvirate dungeon                                                                                                                                                       | `sott`                                                                                            |
 | `ad`                             | boolean | True if the activity is the Atal'Dazar dungeon                                                                                                                                                                    | `ad`                                                                                              |
 | `fh`                             | boolean | True if the activity is the Freehold dungeon                                                                                                                                                                      | `fh`                                                                                              |
 | `kr`                             | boolean | True if the activity is the Kings' Rest dungeon                                                                                                                                                                   | `kr`                                                                                              |
@@ -139,6 +125,14 @@
 | `opm`                            | boolean | True if the activity is the Operation: Mechagon dungeon                                                                                                                                                           | `opm`                                                                                             |
 | `opmj`, `yard`                   | boolean | True if the activity is the Operation: Mechagon - Junkyard dungeon                                                                                                                                                | `opmj`                                                                                            |
 | `opmw`, `work`                   | boolean | True if the activity is the Operation: Mechagon - Workshop dungeon                                                                                                                                                | `opmw`                                                                                            |
+| `pf`                             | boolean | True if the activity is the Plaguefall dungeon                                                                                                                                                                    | `pf`                                                                                               |
+| `dos`                            | boolean | True if the activity is the De Other Side dungeon                                                                                                                                                                 | `dos`                                                                                              |
+| `hoa`                            | boolean | True if the activity is the Halls of Atonement dungeon                                                                                                                                                            | `hoa`                                                                                              |
+| `mots`                           | boolean | True if the activity is the Mists of Tirna Scithe dungeon                                                                                                                                                         | `mots`                                                                                             |
+| `sd`                             | boolean | True if the activity is the Sanguine Depths dungeon                                                                                                                                                               | `sd`                                                                                               |
+| `soa`                            | boolean | True if the activity is the Spires of Ascension dungeon                                                                                                                                                           | `soa`                                                                                              |
+| `nw`                             | boolean | True if the activity is the The Necrotic Wake dungeon                                                                                                                                                             | `nw`                                                                                               |
+| `top`                            | boolean | True if the activity is the Theater of Pain dungeon                                                                                                                                                               | `top`                                                                                              |
 
 #### [Premade Regions](https://github.com/0xbs/premade-regions)
 
