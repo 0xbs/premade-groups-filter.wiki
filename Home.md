@@ -2,6 +2,11 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.0.2
+* New keywords `plate`/`mail`/`leather`/`cloth` for number of chars with this armor type in group
+* Fixed an issue with the `myrealm` keyword
+* Bumped TOC
+
 ### Version 2.0.1
 * Update for Shadowlands
 * New keywords `pf`/`dos`/`hoa`/`mots`/`sd`/`soa`/`nw`/`top`/`cn`
