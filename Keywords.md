@@ -1,14 +1,14 @@
 #### Table of contents
 
-[Names](#names)  
-[Properties](#properties)  
-[Lockouts](#lockouts)  
-[Members](#members)  
-[Raids](#raids)  
-[Dungeons](#dungeons)  
-[Premade Regions](#premade-regions)  
-[Raider.IO](#raiderio)  
-[Internals](#internals)  
+[Names](#names)
+[Properties](#properties)
+[Lockouts](#lockouts)
+[Members](#members)
+[Raids](#raids)
+[Dungeons](#dungeons)
+[Premade Regions](#premade-regions)
+[Raider.IO](#raiderio)
+[Internals](#internals)
 
 #### Names
 
@@ -61,6 +61,10 @@
 | `melees_strict`                  | integer | Number of melee DPS players in the group, exlcuding hunters, druids and shamans as it is not possible to detect if they are ranged or melee                                                                       | `melees_strict < 3`                                                                               |
 | `ranged`                         | integer | Number of possible ranged DPS players in the group                                                                                                                                                                | `ranged < 3`                                                                                      |
 | `ranged_strict`                  | integer | Number of ranged DPS players in the group, exlcuding hunters, druids and shamans as it is not possible to detect if they are ranged or melee                                                                      | `ranged_strict < 3`                                                                               |
+| `plate`                          | integer | Number of players with plate armor in the group                                                                                                                                                                   | `plate < 3`                                                                                       |
+| `mail`                           | integer | Number of players with mail armor in the group                                                                                                                                                                    | `mail < 3`                                                                                        |
+| `leather`                        | integer | Number of players with leather armor in the group                                                                                                                                                                 | `leather == 1`                                                                                    |
+| `cloth`                          | integer | Number of players with cloth armor in the group                                                                                                                                                                   | `cloth >= 2`                                                                                      |
 | `maxplayers`                     | integer | Maximum number of players that can be in a group or raid for this activity as specified by Blizzard                                                                                                               | `maxplayers == 40`                                                                                |
 | `deathknights`                   | integer | Current number of deathknights in the group                                                                                                                                                                       | `deathknights == 0`                                                                               |
 | `demonhunters`                   | integer | Current number of demonhunters in the group                                                                                                                                                                       | `demonhunters == 0`                                                                               |
