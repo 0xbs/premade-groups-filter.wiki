@@ -10,7 +10,7 @@ You can use e.g. `( dos or top or mots ) and not ( sd or hoa )` to include De Ot
 
 
 ### Why are results sometimes disappearing when using the search/reload button multiple times?
-Filtering is done locally, which means it is best to first narrow down your search using the default search bar (in the main LFG window provided by Blizzard). To be more precise: without search query, the LFG search from Blizzard returns up to 50 random matching results, even if there are more than 50 total results. This means a group is sometimes included in these 50 results, sometimes not. Since I cannot apply a filter on the server side, the addon only filters the local results. The only way to apply a server side filter is using Blizzards premade groups search bar. When using the search bar, all 50 search results are matching your query.
+Filtering is done locally, which means it is best to first narrow down your search using the default search bar (in the main LFG window provided by Blizzard). To be more precise: without search query, the LFG search from Blizzard returns up to 50 random matching results, even if there are more than 50 total results. This means a group is sometimes included in these 50 results, sometimes not. Since I cannot apply a filter on the server side, the addon only filters the local results. The only way to apply a server side filter is using Blizzards premade groups search bar. When using the search bar, all 50 search results are matching your search query.
 
 
 ### How can I search for mythic+ dungeons with a certain difficulty, e.g. +10?
