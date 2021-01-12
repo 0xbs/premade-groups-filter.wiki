@@ -1,8 +1,32 @@
-### My advanced expression sometimes shows false positives
+### My advanced expression sometimes shows false results
 If you are using `and` as well as `or` the problem is most likely the precedence of operators. Just like multiplication has higher precedence than addition in maths (1+2*3 is 7 and not 9), `and` has higher precedence than `or`.
 
-So `tos or mos and dps==2` is the same as `tos or ( mos and dps==2 )`.
-But you really want `( tos or mos ) and dps==2`.
+So `tos or mos and dps==2` is the same as `tos or ( tos and dps==2 )`.
+But you really want `( dos or top ) and dps==2`.
+
+
+### How can I search for specific dungeons?
+You can use e.g. `( dos or top or mots ) and not ( sd or hoa )` to include De Other Side, Theater of Pain and Mists of Tirna Scithe and to exclude Sanguine Depths and Halls of Atonement. Please also read the next FAQ why this can be unreliable.
+
+
+### Why are results sometimes disappearing when using the search/reload button multiple times?
+Filtering is done locally, which means it is best to first narrow down your search using the default search bar (in the main LFG window provided by Blizzard). To be more precise: without search query, the LFG search from Blizzard returns up to 50 random matching results, even if there are more than 50 total results. This means a group is sometimes included in these 50 results, sometimes not. Since I cannot apply a filter on the server side, the addon only filters the local results. The only way to apply a server side filter is using Blizzards premade groups search bar. When using the search bar, all 50 search results are matching your query.
+
+
+### How can I search for mythic+ dungeons with a certain difficulty, e.g. +10?
+Use the search bar above the group list and enter +10. The previous methods using name:find() and findnumber are no longer possible. Starting with the Battle for Azeroth Prepatch, the group name is protected by Blizzard and can no longer be evaluated by any addon.
+
+
+### How can I exclude groups with "WTS" or "Boost" in the name?
+This is no longer possible. Starting with the Battle for Azeroth Prepatch, the group name is protected by Blizzard and can no longer be evaluated by any addon.
+
+
+### Is there an option to filter out Warmode on/off groups?
+Unfortunately not, because there is no function to check if a player has Warmode on or off except when the player is already in your group and close to you (showing the phasing icon in the unit frames).
+
+
+### Is there a filter for Oceanic realms?
+Have a look at the addon [Premade Regions](https://www.curseforge.com/wow/addons/premade-regions). It show region indicators next to groups and group applicants and also provides information for the keywords `oce`, `usp`, `usm`, `usc`, `use`, `mex`, `bzl` and `region`.
 
 
 ### How can I e.g. search for groups that still need a healer?
@@ -27,18 +51,6 @@ No, they're not. The gray filter shows you the equivalent of the filters you sel
 3. Drag the macro to a bar and click it while the PremadeGroupsFilter window is visible.
 
 
-### How can I search for mythic+ dungeons with a certain difficulty, e.g. +10?
-Use the search bar above the group list and enter +10. The previous methods using name:find() and findnumber are no longer possible. Starting with the Battle for Azeroth Prepatch, the group name is protected by Blizzard and can no longer be evaluated by any addon.
-
-
-### How can I exclude groups with "WTS" or "Boost" in the name?
-This is no longer possible. Starting with the Battle for Azeroth Prepatch, the group name is protected by Blizzard and can no longer be evaluated by any addon.
-
-
-### Why are results sometimes disappearing when using the search/reload button multiple times?
-Filtering is done locally, which means it is best to first narrow down your search using the default search bar (in the main LFG window provided by Blizzard). To be more precise: the LFG search from Blizzard returns&nbsp;up to 50 random matching results, even if there are more than 50 total results. This means a group is sometimes included in these 50 results, sometimes not.&nbsp;Since I cannot apply a filter&nbsp;on the server side, the addon only filters the local results. The only way to apply a server side filter is using Blizzards premade groups search bar.
-
-
 ### Why do some groups have their name color in green/red?
 - green: new group in the listing (was not displayed in the last search result)
 - dark red: you recently applied for the group, but were declined
@@ -50,23 +62,6 @@ Filtering is done locally, which means it is best to first narrow down your sear
 - gray: default, does not means anything special
 
 
-### Is there a filter for Oceanic realms?
-Have a look at the addon [Premade Regions](https://www.curseforge.com/wow/addons/premade-regions). It show region indicators next to groups and group applicants and also provides information for the keywords `oce`, `usp`, `usm`, `usc`, `use`, `mex`, `bzl` and `region`.
-
-
 ### How can I turn off the "List classes already in raid" feature in the tooltip?
 
 The only way currently is to comment out the [hook on LFGListSearchEntry_OnEnter in Main.lua](https://github.com/0xbs/premade-groups-filter/blob/master/Main.lua#L327) and also the [hook in Dialog.lua](https://github.com/0xbs/premade-groups-filter/blob/master/Dialog/Dialog.lua#L190). Just add two dashes (--) at the beginning of the line. However your changes are lost with the next addon update.
-
-
-### Is there an option to filter out PvP realms?
-This is a pretty much unsolvable problem for two reasons:
-
-1. The realm you're landing on depends on the first player of the group that entered the specific world region. Read [this post from the Server Hop addon](https://wow.curseforge.com/projects/server-hop/pages/changes-to-cross-realm-in-legion) for more information. So while it could be possible for Blizzard to find out which region is associated with which realm, the addon cannot. It gets even more complicated if you're on your way to a quest zone and cross multiple regions.
-2. Let's assume you're already in the right region and only want to join a group. It is likely that the leader of the group flagged the region. In this case, we could find out the full name of the group leader that includes the realm name (e.g. Weirdo-Arthas). Using the realm name, we could find out if it is PvE or PvP server. Unfortunately, there is another problem: the name of the leader is not available when the group is listed for the first time. Also see [the FAQ about Oceanic realms](#title-11). So either you have false positives or false negatives in your listing.
-
-So you could build a filter like the oceanic one (see link above), but it would be very unreliable (and also very long). This is also the reason why I would prefer not to implement this kind of filter. A real solution would be to stay flagged as PvE when joining groups on PvP servers. Let's hope Blizzard implements this one day.
-
-**But World Quest Tracker has a setting named "Avoid PvP servers"**
-
-WQT filters for `not comment:find("@PVP") and not comment:find("#PVP")`. Won't help much if people don't set these flags (maybe addons do) and also because of my points above.
