@@ -1,14 +1,14 @@
 #### Table of contents
 
-[Names](#names)
-[Properties](#properties)
-[Lockouts](#lockouts)
-[Members](#members)
-[Raids](#raids)
-[Dungeons](#dungeons)
-[Premade Regions](#premade-regions)
-[Raider.IO](#raiderio)
-[Internals](#internals)
+[Names](#names)  
+[Properties](#properties)  
+[Lockouts](#lockouts)  
+[Members](#members)  
+[Raids](#raids)  
+[Dungeons](#dungeons)  
+[Premade Regions](#premade-regions)  
+[Raider.IO](#raiderio)  
+[Internals](#internals)  
 
 #### Names
 
@@ -142,11 +142,9 @@
 
 | Keyword                          | Type    | Description                                                                                                                                                                                                       | Example                                                                                           |
 |----------------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| `oce`                            | boolean | True if the region of the group leader is Oceanic                                                                                                                                                                 | `oce`                                                                                             |
-| `usp`                            | boolean | True if the region of the group leader is US Pacific                                                                                                                                                              | `usp`                                                                                             |
-| `usm`                            | boolean | True if the region of the group leader is US Mountain                                                                                                                                                             | `usm`                                                                                             |
-| `usc`                            | boolean | True if the region of the group leader is US Central                                                                                                                                                              | `usc`                                                                                             |
-| `use`                            | boolean | True if the region of the group leader is US East                                                                                                                                                                 | `use`                                                                                             |
+| `oce`                            | boolean | True if the datacenter region of the group leader is Oceanic (Sydney)                                                                                                                                                                 | `oce`                                                                                             |
+| `chi`                            | boolean | True if the datacenter region of the group leader is Chicago                                                                                                                                                              | `chi`                                                                                             |
+| `la`                            | boolean | True if the datacenter region of the group leader is Los Angeles                                                                                                                                                             | `la`                                                                                             |
 | `mex`                            | boolean | True if the region of the group leader is Mexico                                                                                                                                                                  | `mex`                                                                                             |
 | `bzl`                            | boolean | True if the region of the group leader is Brazil                                                                                                                                                                  | `bzl`                                                                                             |
 | `region`                         | string  | Region code of the group leader                                                                                                                                                                                   | `(region == nil or region == "mex")`                                                              |
