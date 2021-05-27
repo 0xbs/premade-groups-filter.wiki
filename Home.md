@@ -2,6 +2,14 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.1.2
+* Dummy release for testing new Github actions workflow to release to CurseForge and now also Wago
+
+### Version 2.1.1
+* Adapted to changes in premade regions addon: removed usp, usm, usc, use and added la and chi instead
+* Added synonym mists for mots (Mists of Tirna Scithe)
+* Bumped TOC to game version 9.0.5
+
 ### Version 2.0.2
 * New keywords `plate`/`mail`/`leather`/`cloth` for number of chars with this armor type in group
 * Fixed an issue with the `myrealm` keyword
