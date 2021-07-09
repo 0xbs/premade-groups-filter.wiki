@@ -2,6 +2,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.2.0
+* Support for Sanctum of Domination (keyword `sod`) and Tazavesh, the Veiled Market (keywords `taz`, `taza`, `ttvm` all work the same)
+
 ### Version 2.1.2
 * Dummy release for testing new Github actions workflow to release to CurseForge and now also Wago
 
