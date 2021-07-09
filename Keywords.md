@@ -111,6 +111,7 @@
 | `ete`/`tep`                      | boolean | True if the activity is the Eternal Palace raid                                                                                                                                                                   | `ete`/`tep`                                                                                       |
 | `nya`/`ny`                       | boolean | True if the activity is the Ny'alotha, the Waking City raid                                                                                                                                                       | `nya`/`ny`                                                                                        |
 | `cn`                             | boolean | True if the activity is the Castle Nathria raid                                                                                                                                                                   | `cn`                                                                                              |
+| `sod`                             | boolean | True if the activity is the Sanctum of Dominationraid                                                                                                                                                                   | `sod`                                                                                              |
 
 #### Dungeons
 
@@ -137,6 +138,7 @@
 | `soa`                            | boolean | True if the activity is the Spires of Ascension dungeon                                                                                                                                                           | `soa`                                                                                              |
 | `nw`                             | boolean | True if the activity is the The Necrotic Wake dungeon                                                                                                                                                             | `nw`                                                                                               |
 | `top`                            | boolean | True if the activity is the Theater of Pain dungeon                                                                                                                                                               | `top`                                                                                              |
+| `taz`                            | boolean | True if the activity is the Tazavesh, the Veiled Market dungeon. You may also use `taza` or `ttvm` as keywords.                                                                                                                                                              | `taz`                                                                                              |
 
 #### [Premade Regions](https://github.com/0xbs/premade-regions)
 
