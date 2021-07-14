@@ -2,6 +2,15 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.3.0
+* New boolean keyword `warmode` to check if the group leader has warmode on (true) or off (false)
+* New keyword `mprating` for the overall mythic+ dungeon rating
+* New keywords for the group's dungeon map score info
+  * `mpmaprating` - rating for the dungeon
+  * `mpmapname` - name of the dungeon
+  * `mpmapmaxkey` - highest level done
+  * `mpmapintime` - was completed successfully
+
 ### Version 2.2.0
 * Support for Sanctum of Domination (keyword `sod`) and Tazavesh, the Veiled Market (keywords `taz`, `taza`, `ttvm` all work the same)
 
