@@ -2,6 +2,7 @@
 
 [Names](#names)  
 [Properties](#properties)  
+[Rating](#rating)  
 [Lockouts](#lockouts)  
 [Members](#members)  
 [Raids](#raids)  
@@ -33,6 +34,19 @@
 | `autoinv`                        | boolean | True if the group automatically accepts invites.                                                                                                                                                                  | `autoinv`                                                                                         |
 | `declined`                       | boolean | True if the group declined you previously.                                                                                                                                                                        | `not declined`                                                                                    |
 | `partyfit`                       | boolean | True if there are spots in the group for all of your party member roles. Also works if you are alone.                                                                                                             | `partyfit`                                                                                        |
+| `warmode`                       | boolean | True if the dungeon leader has warmode enabled.                                                                                                             | `not warmode`                                                                                        |
+
+
+#### Rating
+
+| Keyword | Type | Description |
+|---------|------|-------------|
+| `mprating` | integer | overall mythic+ dungeon rating |
+| `mpmaprating` | integer | rating for the current dungeon |
+| `mpmapname` | string | name of the current dungeon |
+| `mpmapmaxkey` | integer | highest level done in the current dungeon |
+| `mpmapintime` | boolean | if current dungeon was completed successfully |
+
 
 #### Lockouts
 
