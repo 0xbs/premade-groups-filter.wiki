@@ -22,7 +22,8 @@ This is no longer possible. Starting with the Battle for Azeroth Prepatch, the g
 
 
 ### Is there an option to filter out Warmode on/off groups?
-Unfortunately not, because there is no function to check if a player has Warmode on or off except when the player is already in your group and close to you (showing the phasing icon in the unit frames).
+Yes you may now use `warmode` to filter for groups where the leader has warmode enabled (or `not warmode` for warmode off).
+~Unfortunately not, because there is no function to check if a player has Warmode on or off except when the player is already in your group and close to you (showing the phasing icon in the unit frames).~
 
 
 ### Is there a filter for Oceanic realms?
