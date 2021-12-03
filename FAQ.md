@@ -18,7 +18,7 @@ Use the search bar above the group list and enter +10. The previous methods usin
 
 
 ### How can I exclude groups with "WTS" or "Boost" in the name?
-This is no longer possible. Starting with the Battle for Azeroth Prepatch, the group name is protected by Blizzard and can no longer be evaluated by any addon.
+This is no longer possible. Starting with the Battle for Azeroth Prepatch, the group name and comment is protected by Blizzard and can no longer be evaluated by any addon.
 
 
 ### Is there an option to filter out Warmode on/off groups?
