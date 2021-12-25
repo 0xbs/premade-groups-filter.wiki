@@ -35,6 +35,20 @@
 | `declined`      | boolean | True if the group declined you previously.                                                                 | `not declined`          |
 | `partyfit`      | boolean | True if there are spots in the group for all of your party member roles. Also works if you are alone.      | `partyfit`              |
 | `warmode`       | boolean | True if the dungeon leader has warmode enabled.                                                            | `not warmode`           |
+| `playstyle`     | integer | Playstyle enumeration, see table below for detailed meaning per activity.                                  | `playstyle == 3`        |
+| `earnconq`      | boolean | Equivalent to `playstyle == 1`, see table below for detailed meaning per activity.                         | `earnconq`              |
+| `learning`      | boolean | Equivalent to `playstyle == 2`, see table below for detailed meaning per activity.                         | `learning`              |
+| `beattimer`     | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                         | `beattimer`             |
+| `push`          | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                         | `push`                  |
+
+**Playstyle**
+Playstyle corresponds to the index in the goal dropdown when creating a new group and depends on the activity.
+
+| `playstyle` | Dungeon    | Raids                | PvP             |
+|-------------|------------|----------------------|-----------------|
+| 1           | Standard   | Standard             | Earn Conquest   |
+| 2           | Completion | Learning/Progression | Learning        |
+| 3           | Beat Timer | Quick Clear          | Increase Rating |
 
 
 #### Rating
@@ -51,13 +65,13 @@
 
 **PvP**
 
-| Keyword           | Type    | Description                               |
-|-------------------|---------|-------------------------------------------|
-| `pvprating`       | integer | PvP rating of group leader                |
+| Keyword           | Type    | Description                                              |
+|-------------------|---------|----------------------------------------------------------|
+| `pvprating`       | integer | PvP rating of group leader                               |
 | `pvptier`         | integer | PvP tier enumeration of group leader (normalized values) |
-| `pvptierx`        | integer | PvP tier enumeration of group leader (internal values) |
-| `pvptiername`     | string  | translated name of PvP tier               |
-| `pvpactivityname` | string  | name of current PvP activity              |
+| `pvptierx`        | integer | PvP tier enumeration of group leader (internal values)   |
+| `pvptiername`     | string  | translated name of PvP tier                              |
+| `pvpactivityname` | string  | name of current PvP activity                             |
 
 **PvP Tier**
 The following table shows the relation between tier, tierx, tier name and rating.

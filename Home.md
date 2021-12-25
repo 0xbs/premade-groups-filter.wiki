@@ -3,19 +3,20 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 ## Change Log
 
 ### Version 2.5.0
-* New keywords for the group leader's PvP rating info
-  * `pvpactivityname` - PvP rating of group leader
-  * `pvprating` - PvP tier enumeration of group leader
-  * `pvptier` - translated name of PvP tier
-  * `pvptiername` - name of current PvP activity
+* New keywords to filter by playstyle/goal:
+  * `playstyle` - playstyle enumeration value (1-3)
+  * `earnconq` - goal *Earn Conquest*, eq. `playstyle==1`
+  * `learning` - goal *Completion/Learning/Progress*, eq. `playstyle==2`
+  * `beattimer`/`push` - goal *Beat Timer/Increase Rating*, eq. `playstyle==3`
+* New keywords for the group leader's PvP rating info:
+  * `pvprating` - PvP rating of group leader
+  * `pvptier` - PvP tier enumeration of group leader (0-8)
+  * `pvptiername` - translated name of PvP tier
+  * `pvpactivityname` - name of current PvP activity
 
 ### Version 2.4.0
 * Re-added keywords for legion dungeons because of time walking
-* New keywords to filter dungeons and raid by expansion
-  * `wod` - Warlords of Draenor
-  * `legion` - Legion
-  * `bfa` - Battle for Azeroth
-  * `sl` - Shadowlands
+* New keywords to filter dungeons and raid by expansion: `wod`, `legion`, `bfa`, `sl`
 
 ### Version 2.3.0
 * New boolean keyword `warmode` to check if the group leader has warmode on (true) or off (false)
