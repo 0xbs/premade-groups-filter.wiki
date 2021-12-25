@@ -1,17 +1,4 @@
-#### Table of contents
-
-[Names](#names)  
-[Properties](#properties)  
-[Rating](#rating)  
-[Lockouts](#lockouts)  
-[Members](#members)  
-[Raids](#raids)  
-[Dungeons](#dungeons)  
-[Premade Regions](#premade-regions)  
-[Raider.IO](#raiderio)  
-[Internals](#internals)  
-
-#### Names
+# Names
 
 | Keyword        | Type    | Description  | Example |
 |----------------|---------|--------------|---------|
@@ -19,7 +6,7 @@
 | `voicechat`    | string  | Name of the voice chat technology used. Also see the voice keyword.               | `voicechat:find("discord") ~= nil`   |
 | `leader`       | string  | Name of the leader of the group (lowercased). This value is empty for new groups. | `leader:find("arthas") ~= nil`       |
 
-#### Properties
+# Properties
 
 | Keyword         | Type    | Description | Example |
 |-----------------|---------|-------------|---------|
@@ -41,7 +28,7 @@
 | `beattimer`     | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                         | `beattimer`             |
 | `push`          | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                         | `push`                  |
 
-**Playstyle**
+## Playstyle
 Playstyle corresponds to the index in the goal dropdown when creating a new group and depends on the activity.
 
 | `playstyle` | Dungeon    | Raids                | PvP             |
@@ -51,9 +38,8 @@ Playstyle corresponds to the index in the goal dropdown when creating a new grou
 | 3           | Beat Timer | Quick Clear          | Increase Rating |
 
 
-#### Rating
-
-**PvE/Mythic+**
+# Rating
+## PvE/Mythic+
 
 | Keyword       | Type    | Description                                   |
 |---------------|---------|-----------------------------------------------|
@@ -63,7 +49,7 @@ Playstyle corresponds to the index in the goal dropdown when creating a new grou
 | `mpmapintime` | boolean | if current dungeon was completed successfully |
 | `mpmapname`   | string  | name of the current dungeon                   |
 
-**PvP**
+## PvP
 
 | Keyword           | Type    | Description                                              |
 |-------------------|---------|----------------------------------------------------------|
@@ -73,7 +59,7 @@ Playstyle corresponds to the index in the goal dropdown when creating a new grou
 | `pvptiername`     | string  | translated name of PvP tier                              |
 | `pvpactivityname` | string  | name of current PvP activity                             |
 
-**PvP Tier**
+### PvP Tier
 The following table shows the relation between tier, tierx, tier name and rating.
 
 | `pvptiername` (English) | `pvptier`  | `pvptierx` | Rating |
@@ -88,7 +74,7 @@ The following table shows the relation between tier, tierx, tier name and rating
 | Duelist                 | 7          | 4          | 2100   |
 | Elite                   | 8          | 5          | 2400   |
 
-#### Lockouts
+# Lockouts
 
 | Keyword          | Type    | Description  | Example |
 |------------------|---------|--------------|---------|
@@ -102,7 +88,7 @@ The following table shows the relation between tier, tierx, tier name and rating
 | `bossesahead`    | integer | The number of bosses which the group has defeated, but you don't. Example: you defeated A,B. The group defeated A,B,C. Then bossesahead is 1 because the group killed C (is one boss ahead of you).               | `bossesahead < 1`       |
 | `bossesbehind`   | integer | The number of bosses which you have defeated, but not the group. Example: you defeated A,B,C. The group defeated A,C. Then bossesbehind is 1 because you killed C, but not the group (it is one boss behind you). | `bossesbehind < 1`      |
 
-#### Members
+# Members
 
 | Keyword                          | Type    | Description                                                                                                                                  | Example              |
 |----------------------------------|---------|----------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
@@ -136,7 +122,7 @@ The following table shows the relation between tier, tierx, tier name and rating
 | `paladin_heals or heal_paladins` | integer | Current number of paladins with healer role in the group. Also works for all other classes.                                                  | `paladin_heals == 0` |
 | `paladin_tanks or tank_paladins` | integer | Current number of paladins with protection role in the group. Also works for all other classes.                                              | `paladin_tanks == 0` |
 
-#### Difficulty
+# Difficulty
 
 | Keyword        | Type    | Difficulty            |
 |----------------|---------|-----------------------|
@@ -169,11 +155,11 @@ the group listing is a better filter. It applies a server side filter instead of
 | `cn`           | boolean | Shadowlands | Castle Nathria                          |
 | `sod`          | boolean | Shadowlands | Sanctum of Domination                   |
 
-#### Dungeons
+# Dungeons
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
 
-**Shadowlands**
+## Shadowlands
 
 | Keyword        | Type    | Dungeon                                 |
 |----------------|---------|-----------------------------------------|
@@ -205,7 +191,7 @@ the group listing is a better filter. It applies a server side filter instead of
 | `opmj`, `yard` | boolean | Operation: Mechagon - Junkyard          |
 | `opmw`, `work` | boolean | Operation: Mechagon - Workshop          |
 
-**Legion**
+## Legion
 
 | Keyword        | Type    | Dungeon                                 |
 |----------------|---------|-----------------------------------------|
@@ -217,7 +203,7 @@ the group listing is a better filter. It applies a server side filter instead of
 | `cos`          | boolean | Court of Stars                          |   
 
 
-#### Expansions
+# Expansions
 Filter by dungeons and raids of a specific expansion.
 
 | Keyword             | Type    | Expansion           |
@@ -227,7 +213,7 @@ Filter by dungeons and raids of a specific expansion.
 | `bfa`               | boolean | Battle for Azeroth  |
 | `sl`                | boolean | Shadowlands         |
 
-#### [Premade Regions](https://github.com/0xbs/premade-regions)
+# [Premade Regions](https://github.com/0xbs/premade-regions)
 
 | Keyword        | Type    | Description                                                                         |
 |----------------|---------|-------------------------------------------------------------------------------------|
@@ -238,7 +224,7 @@ Filter by dungeons and raids of a specific expansion.
 | `bzl`          | boolean | True if the region of the group leader is Brazil                                    |
 | `region`       | string  | Region code of the group leader, use with e.g. `(region == nil or region == "mex")` |
 
-#### Raider.IO
+# Raider.IO
 
 | Keyword             | Type    | Description  | Example |
 |---------------------|---------|--------------|---------|
@@ -262,7 +248,7 @@ Filter by dungeons and raids of a specific expansion.
 | `riomythickills`    | table   | A table that contains the number of kills for each boss on mythic difficulty                                                        | `riomythickills[3] > 0` means third boss killed at least once                                     |
 | `rioraidbosscount`  | integer | Number of bosses in the current raid                                                                                                | `rionormalkills[rioraidbosscount] > 0` means last boss in the raid killed at least once on normal |
 
-#### Internals
+# Internals
 
 | Keyword        | Type    | Description                              |
 |----------------|---------|------------------------------------------|
