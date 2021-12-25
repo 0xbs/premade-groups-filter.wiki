@@ -98,61 +98,94 @@
 
 #### Difficulty
 
-| Keyword        | Type    | Description                                     |
-|----------------|---------|-------------------------------------------------|
-| `normal`       | boolean | True if the activity is a normal activity       |
-| `heroic`       | boolean | True if the activity is a heroic activity       |
-| `mythic`       | boolean | True if the activity is a mythic activity       |
-| `mythicplus`   | boolean | True if the activity is a mythicplus activity   |
-| `arena2v2`     | boolean | True if the activity is a 2v2 arena or skirmish |
-| `arena3v3`     | boolean | True if the activity is a 3v3 arena or skirmish |
+| Keyword        | Type    | Difficulty            |
+|----------------|---------|-----------------------|
+| `normal`       | boolean | normal                |
+| `heroic`       | boolean | heroic                |
+| `mythic`       | boolean | mythic                |
+| `mythicplus`   | boolean | mythicplus            |
+| `arena2v2`     | boolean | 2v2 arena or skirmish |
+| `arena3v3`     | boolean | 3v3 arena or skirmish |
 
 #### Raids
+Filter by specific dungeons. Please note that when searching for a single raid, the default search bar above
+the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
 
-| Keyword        | Type    | Description                                                   |
-|----------------|---------|---------------------------------------------------------------|
-| `hm`           | boolean | True if the activity is the Highmaul raid                     |
-| `brf`          | boolean | True if the activity is the Blackrock Foundry raid            |
-| `hfc`          | boolean | True if the activity is the Hellfire Citadel raid             |
-| `en`           | boolean | True if the activity is The Emerald Nightmare raid            |
-| `nh`           | boolean | True if the activity is The Nighthold raid                    |
-| `tov`          | boolean | True if the activity is the Trial of Valor raid               |
-| `tosg`         | boolean | True if the activity is the Tomb of Sargeras raid (was `tos`) |
-| `atbt`         | boolean | True if the activity is the Antorus, the Burning Throne raid  |
-| `uldir`        | boolean | True if the activity is the Uldir raid                        |
-| `bod`/`daz`    | boolean | True if the activity is the Battle of Dazar'alor raid         |
-| `cs`/`cru`     | boolean | True if the activity is the Crucible of Storms raid           |
-| `ete`/`tep`    | boolean | True if the activity is the Eternal Palace raid               |
-| `nya`/`ny`     | boolean | True if the activity is the Ny'alotha, the Waking City raid   |
-| `cn`           | boolean | True if the activity is the Castle Nathria raid               |
-| `sod`          | boolean | True if the activity is the Sanctum of Domination raid        |
+| Keyword        | Type    | Expansion   | Raid                                    |
+|----------------|---------|-------------|-----------------------------------------|
+| `hm`           | boolean | WoD         | Highmaul                                |
+| `brf`          | boolean | WoD         | Blackrock Foundry                       |
+| `hfc`          | boolean | WoD         | Hellfire Citadel                        |
+| `en`           | boolean | Legion      | Emerald Nightmare                       |
+| `nh`           | boolean | Legion      | Nighthold                               |
+| `tov`          | boolean | Legion      | Trial of Valor                          |
+| `tosg`         | boolean | Legion      | Tomb of Sargeras raid (was `tos`)       |
+| `atbt`         | boolean | Legion      | Antorus, the Burning Throne             |
+| `uldir`        | boolean | BfA         | Uldir                                   |
+| `bod`/`daz`    | boolean | BfA         | Battle of Dazar'alor                    |
+| `cs`/`cru`     | boolean | BfA         | Crucible of Storms                      |
+| `ete`/`tep`    | boolean | BfA         | Eternal Palace                          |
+| `nya`/`ny`     | boolean | BfA         | Ny'alotha, the Waking City              |
+| `cn`           | boolean | Shadowlands | Castle Nathria                          |
+| `sod`          | boolean | Shadowlands | Sanctum of Domination                   |
 
 #### Dungeons
+Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
+the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
 
-| Keyword        | Type    | Description                                                             |
-|----------------|---------|-------------------------------------------------------------------------|
-| `ad`           | boolean | True if the activity is the Atal'Dazar dungeon                          |
-| `fh`           | boolean | True if the activity is the Freehold dungeon                            |
-| `kr`           | boolean | True if the activity is the Kings' Rest dungeon                         |
-| `sob`, `siege` | boolean | True if the activity is the Siege of Boralus dungeon                    |
-| `sots`         | boolean | True if the activity is the Shrine of the Storm dungeon                 |
-| `td`           | boolean | True if the activity is the Tol Dagor dungeon                           |
-| `tml`, `ml`    | boolean | True if the activity is the The MOTHERLODE dungeon                      |
-| `tos`, `tosl`  | boolean | True if the activity is the Temple of Sethraliss dungeon                |
-| `tur`, `undr`  | boolean | True if the activity is the The Underrot dungeon                        |
-| `wm`           | boolean | True if the activity is the Waycrest Manor dungeon                      |
-| `opm`          | boolean | True if the activity is the Operation: Mechagon dungeon                 |
-| `opmj`, `yard` | boolean | True if the activity is the Operation: Mechagon - Junkyard dungeon      |
-| `opmw`, `work` | boolean | True if the activity is the Operation: Mechagon - Workshop dungeon      |
-| `pf`           | boolean | True if the activity is the Plaguefall dungeon                          |
-| `dos`          | boolean | True if the activity is the De Other Side dungeon                       |
-| `hoa`          | boolean | True if the activity is the Halls of Atonement dungeon                  |
-| `mots`         | boolean | True if the activity is the Mists of Tirna Scithe dungeon               |
-| `sd`           | boolean | True if the activity is the Sanguine Depths dungeon                     |
-| `soa`          | boolean | True if the activity is the Spires of Ascension dungeon                 |
-| `nw`           | boolean | True if the activity is the The Necrotic Wake dungeon                   |
-| `top`          | boolean | True if the activity is the Theater of Pain dungeon                     |
-| `taz`, `taza`, `ttvm` | boolean | True if the activity is the Tazavesh, the Veiled Market dungeon. |
+**Shadowlands**
+
+| Keyword        | Type    | Dungeon                                 |
+|----------------|---------|-----------------------------------------|
+| `pf`           | boolean | Plaguefall                              |
+| `dos`          | boolean | De Other Side                           |
+| `hoa`          | boolean | Halls of Atonement                      |
+| `mots`         | boolean | Mists of Tirna Scithe                   |
+| `sd`           | boolean | Sanguine Depths                         |
+| `soa`          | boolean | Spires of Ascension                     |
+| `nw`           | boolean | The Necrotic Wake                       |
+| `top`          | boolean | Theater of Pain                         |
+| `taz`, `taza`, `ttvm` | boolean | Tazavesh, the Veiled Market      |
+
+**Battle for Azeroth**
+
+| Keyword        | Type    | Dungeon                                 |
+|----------------|---------|-----------------------------------------|
+| `ad`           | boolean | Atal'Dazar                              |
+| `fh`           | boolean | Freehold                                |
+| `kr`           | boolean | Kings' Rest                             |
+| `sob`, `siege` | boolean | Siege of Boralus                        |
+| `sots`         | boolean | Shrine of the Storm                     |
+| `td`           | boolean | Tol Dagor                               |
+| `tml`, `ml`    | boolean | The MOTHERLODE                          |
+| `tos`, `tosl`  | boolean | Temple of Sethraliss                    |
+| `tur`, `undr`  | boolean | The Underrot                            |
+| `wm`           | boolean | Waycrest Manor                          |
+| `opm`          | boolean | Operation: Mechagon                     |
+| `opmj`, `yard` | boolean | Operation: Mechagon - Junkyard          |
+| `opmw`, `work` | boolean | Operation: Mechagon - Workshop          |
+
+**Legion**
+
+| Keyword        | Type    | Dungeon                                 |
+|----------------|---------|-----------------------------------------|
+| eoa            | boolean | Eye of Azshara                          |   
+| dht            | boolean | Darkheart Thicket                       |   
+| nl             | boolean | Neltharion's Lair                       |    
+| brh            | boolean | Black Rook Hold                         |   
+| votw           | boolean | Vault of the Wardens                    |    
+| cos            | boolean | Court of Stars                          |   
+
+
+#### Expansions
+Filter by dungeons and raids of a specific expansion.
+
+| Keyword             | Type    | Expansion           |
+|---------------------|---------|---------------------|
+| `wod`               | boolean | Warlords of Draenor |
+| `legion`            | boolean | Legion              |
+| `bfa`               | boolean | Battle for Azeroth  |
+| `sl`                | boolean | Shadowlands         |
 
 #### [Premade Regions](https://github.com/0xbs/premade-regions)
 
