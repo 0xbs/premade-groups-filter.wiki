@@ -2,10 +2,25 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.5.0
+* New keywords for the group leader's PvP rating info
+  * `pvpactivityname` - PvP rating of group leader
+  * `pvprating` - PvP tier enumeration of group leader
+  * `pvptier` - translated name of PvP tier
+  * `pvptiername` - name of current PvP activity
+
+### Version 2.4.0
+* Re-added keywords for legion dungeons because of time walking
+* New keywords to filter dungeons and raid by expansion
+  * `wod` - Warlords of Draenor
+  * `legion` - Legion
+  * `bfa` - Battle for Azeroth
+  * `sl` - Shadowlands
+
 ### Version 2.3.0
 * New boolean keyword `warmode` to check if the group leader has warmode on (true) or off (false)
-* New keyword `mprating` for the overall mythic+ dungeon rating
-* New keywords for the group's dungeon map score info
+* New keyword `mprating` for the group leaders overall mythic+ dungeon rating
+* New keywords for the group leader's dungeon map score info
   * `mpmaprating` - rating for the dungeon
   * `mpmapname` - name of the dungeon
   * `mpmapmaxkey` - highest level done

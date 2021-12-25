@@ -39,14 +39,40 @@
 
 #### Rating
 
+**PvE/Mythic+**
+
 | Keyword       | Type    | Description                                   |
 |---------------|---------|-----------------------------------------------|
 | `mprating`    | integer | overall mythic+ dungeon rating                |
 | `mpmaprating` | integer | rating for the current dungeon                |
-| `mpmapname`   | string  | name of the current dungeon                   |
 | `mpmapmaxkey` | integer | highest level done in the current dungeon     |
 | `mpmapintime` | boolean | if current dungeon was completed successfully |
+| `mpmapname`   | string  | name of the current dungeon                   |
 
+**PvP**
+
+| Keyword           | Type    | Description                               |
+|-------------------|---------|-------------------------------------------|
+| `pvprating`       | integer | PvP rating of group leader                |
+| `pvptier`         | integer | PvP tier enumeration of group leader (normalized values) |
+| `pvptierx`        | integer | PvP tier enumeration of group leader (internal values) |
+| `pvptiername`     | string  | translated name of PvP tier               |
+| `pvpactivityname` | string  | name of current PvP activity              |
+
+**PvP Tier**
+The following table shows the relation between tier, tierx, tier name and rating.
+
+| `pvptiername` (English) | `pvptier`  | `pvptierx` | Rating |
+|-------------------------|------------|------------|--------|
+| Unranked                | 0          | 0          | -      |
+| Combatant I             | 1          | 1          | 1000   |
+| Combatant II            | 2          | 6          | 1200   |
+| Challenger I            | 3          | 2          | 1400   |
+| Challenger II           | 4          | 7          | 1600   |
+| Rival I                 | 5          | 3          | 1800   |
+| Rival II                | 6          | 8          | 1950   |
+| Duelist                 | 7          | 4          | 2100   |
+| Elite                   | 8          | 5          | 2400   |
 
 #### Lockouts
 
@@ -169,12 +195,12 @@ the group listing is a better filter. It applies a server side filter instead of
 
 | Keyword        | Type    | Dungeon                                 |
 |----------------|---------|-----------------------------------------|
-| eoa            | boolean | Eye of Azshara                          |   
-| dht            | boolean | Darkheart Thicket                       |   
-| nl             | boolean | Neltharion's Lair                       |    
-| brh            | boolean | Black Rook Hold                         |   
-| votw           | boolean | Vault of the Wardens                    |    
-| cos            | boolean | Court of Stars                          |   
+| `eoa`          | boolean | Eye of Azshara                          |   
+| `dht`          | boolean | Darkheart Thicket                       |   
+| `nl`           | boolean | Neltharion's Lair                       |    
+| `brh`          | boolean | Black Rook Hold                         |   
+| `votw`         | boolean | Vault of the Wardens                    |    
+| `cos`          | boolean | Court of Stars                          |   
 
 
 #### Expansions
