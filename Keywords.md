@@ -1,15 +1,15 @@
 # Names
 
-| Keyword        | Type    | Description  | Example |
-|----------------|---------|--------------|---------|
-| `activityname` | string  | Name of the activity (lowercased)                                                 | `activityname:find("arcway") ~= nil` |
-| `voicechat`    | string  | Name of the voice chat technology used. Also see the voice keyword.               | `voicechat:find("discord") ~= nil`   |
-| `leader`       | string  | Name of the leader of the group (lowercased). This value is empty for new groups. | `leader:find("arthas") ~= nil`       |
+| Keyword        | Type   | Description                                                                       | Example                              |
+|----------------|--------|-----------------------------------------------------------------------------------|--------------------------------------|
+| `activityname` | string | Name of the activity (lowercased)                                                 | `activityname:find("arcway") ~= nil` |
+| `voicechat`    | string | Name of the voice chat technology used. Also see the voice keyword.               | `voicechat:find("discord") ~= nil`   |
+| `leader`       | string | Name of the leader of the group (lowercased). This value is empty for new groups. | `leader:find("arthas") ~= nil`       |
 
 # Properties
 
-| Keyword         | Type    | Description | Example |
-|-----------------|---------|-------------|---------|
+| Keyword         | Type    | Description                                                                                                | Example                 |
+|-----------------|---------|------------------------------------------------------------------------------------------------------------|-------------------------|
 | `age`           | integer | Age of the group listing in minutes, rounded to the next smaller integer (floored)                         | `age <= 5`              |
 | `ilvl`          | integer | Required minimum PvE or PvP item level (depending on activity) as specified by the group leader            | `ilvl >= 370`           |
 | `myilvl`        | integer | My current item level                                                                                      | `ilvl >= (myilvl - 10)` |
@@ -63,30 +63,30 @@ Playstyle corresponds to the index in the goal dropdown when creating a new grou
 The following table shows the relation between tier, tierx, tier name and rating.
 
 | `pvptiername` (English) | `pvptier`  | `pvptierx` | Rating |
-|-------------------------|------------|------------|--------|
-| Unranked                | 0          | 0          | -      |
-| Combatant I             | 1          | 1          | 1000   |
-| Combatant II            | 2          | 6          | 1200   |
-| Challenger I            | 3          | 2          | 1400   |
-| Challenger II           | 4          | 7          | 1600   |
-| Rival I                 | 5          | 3          | 1800   |
-| Rival II                | 6          | 8          | 1950   |
-| Duelist                 | 7          | 4          | 2100   |
-| Elite                   | 8          | 5          | 2400   |
+|-------------------------|:----------:|:----------:|-------:|
+| Unranked                |     0      |     0      |      - |
+| Combatant I             |     1      |     1      |   1000 |
+| Combatant II            |     2      |     6      |   1200 |
+| Challenger I            |     3      |     2      |   1400 |
+| Challenger II           |     4      |     7      |   1600 |
+| Rival I                 |     5      |     3      |   1800 |
+| Rival II                |     6      |     8      |   1950 |
+| Duelist                 |     7      |     4      |   2100 |
+| Elite                   |     8      |     5      |   2400 |
 
 # Lockouts
 
-| Keyword          | Type    | Description  | Example |
-|------------------|---------|--------------|---------|
-| `defeated`       | integer | Number of defeated raid bosses (works only for raid listings)                                                                                                                                                     | `defeated == 0`         |
-| `noid`           | boolean | True if you don't have a lockout on this activity (killed no bosses, did not complete the dungeon). Also see fullid, partialid.                                                                                   | `noid`                  |
-| `partialid`      | boolean | True if you have a partial (or full) lockout on this activity (cleared at least some bosses). Also see fullid, noid.                                                                                              | `partialid`             |
-| `fullid`         | boolean | True if you have a full lockout on this activity (cleared all bosses). Also see partialid, noid.                                                                                                                  | `fullid`                |
-| `matchingid`     | boolean | True if the group has defeated exactly the same bosses as you.                                                                                                                                                    | `matchingid`            |
+| Keyword          | Type    | Description                                                                                                                                                                                                       | Example                                                                                                                                                                                                                                                                                                                                                                   |
+|------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `defeated`       | integer | Number of defeated raid bosses (works only for raid listings)                                                                                                                                                     | `defeated == 0`                                                                                                                                                                                                                                                                                                                                                           |
+| `noid`           | boolean | True if you don't have a lockout on this activity (killed no bosses, did not complete the dungeon). Also see fullid, partialid.                                                                                   | `noid`                                                                                                                                                                                                                                                                                                                                                                    |
+| `partialid`      | boolean | True if you have a partial (or full) lockout on this activity (cleared at least some bosses). Also see fullid, noid.                                                                                              | `partialid`                                                                                                                                                                                                                                                                                                                                                               |
+| `fullid`         | boolean | True if you have a full lockout on this activity (cleared all bosses). Also see partialid, noid.                                                                                                                  | `fullid`                                                                                                                                                                                                                                                                                                                                                                  |
+| `matchingid`     | boolean | True if the group has defeated exactly the same bosses as you.                                                                                                                                                    | `matchingid`                                                                                                                                                                                                                                                                                                                                                              |
 | `boss`           | table   | A table that maps the localized boss name to a bool (true if encounter has been completed, false otherwise). This matches exactly the red colored encounter names in the group tooltip.                           | `not boss["wrathion"]` for groups where Wrathion is not yet defeated (using an English client) or e.g. `boss["Il'gynoth, die Wiedergeborene Verderbnis"]` for groups where Il'gynoth is down (using a German client). Make sure you use straight quotation marks, not the curly ones from Word. You may type the name all-lowercase or exactly like in the group tooltip. |
-| `bossesmatching` | integer | The number of matching defeated bosses. Example: you defeated A,B,C. The group defeated A,C,D. Then bossesmatching is 2 because you both killed A and C.                                                          | `bossesmatching >= 3`   |
-| `bossesahead`    | integer | The number of bosses which the group has defeated, but you don't. Example: you defeated A,B. The group defeated A,B,C. Then bossesahead is 1 because the group killed C (is one boss ahead of you).               | `bossesahead < 1`       |
-| `bossesbehind`   | integer | The number of bosses which you have defeated, but not the group. Example: you defeated A,B,C. The group defeated A,C. Then bossesbehind is 1 because you killed C, but not the group (it is one boss behind you). | `bossesbehind < 1`      |
+| `bossesmatching` | integer | The number of matching defeated bosses. Example: you defeated A,B,C. The group defeated A,C,D. Then bossesmatching is 2 because you both killed A and C.                                                          | `bossesmatching >= 3`                                                                                                                                                                                                                                                                                                                                                     |
+| `bossesahead`    | integer | The number of bosses which the group has defeated, but you don't. Example: you defeated A,B. The group defeated A,B,C. Then bossesahead is 1 because the group killed C (is one boss ahead of you).               | `bossesahead < 1`                                                                                                                                                                                                                                                                                                                                                         |
+| `bossesbehind`   | integer | The number of bosses which you have defeated, but not the group. Example: you defeated A,B,C. The group defeated A,C. Then bossesbehind is 1 because you killed C, but not the group (it is one boss behind you). | `bossesbehind < 1`                                                                                                                                                                                                                                                                                                                                                        |
 
 # Members
 
@@ -161,17 +161,17 @@ the group listing is a better filter. It applies a server side filter instead of
 
 ## Shadowlands
 
-| Keyword        | Type    | Dungeon                                 |
-|----------------|---------|-----------------------------------------|
-| `pf`           | boolean | Plaguefall                              |
-| `dos`          | boolean | De Other Side                           |
-| `hoa`          | boolean | Halls of Atonement                      |
-| `mots`         | boolean | Mists of Tirna Scithe                   |
-| `sd`           | boolean | Sanguine Depths                         |
-| `soa`          | boolean | Spires of Ascension                     |
-| `nw`           | boolean | The Necrotic Wake                       |
-| `top`          | boolean | Theater of Pain                         |
-| `taz`, `taza`, `ttvm` | boolean | Tazavesh, the Veiled Market      |
+| Keyword             | Type    | Dungeon                     |
+|---------------------|---------|-----------------------------|
+| `pf`                | boolean | Plaguefall                  |
+| `dos`               | boolean | De Other Side               |
+| `hoa`               | boolean | Halls of Atonement          |
+| `mots`              | boolean | Mists of Tirna Scithe       |
+| `sd`                | boolean | Sanguine Depths             |
+| `soa`               | boolean | Spires of Ascension         |
+| `nw`                | boolean | The Necrotic Wake           |
+| `top`               | boolean | Theater of Pain             |
+| `taz`/`taza`/`ttvm` | boolean | Tazavesh, the Veiled Market |
 
 **Battle for Azeroth**
 
@@ -226,8 +226,8 @@ Filter by dungeons and raids of a specific expansion.
 
 # Raider.IO
 
-| Keyword             | Type    | Description  | Example |
-|---------------------|---------|--------------|---------|
+| Keyword             | Type    | Description                                                                                                                         | Example                                                                                           |
+|---------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
 | `hasrio`            | boolean | True if the group leader has a raider.io profile                                                                                    | `hasrio`                                                                                          |
 | `norio`             | boolean | True if the the group leader does not have a raider.io profile                                                                      | `( norio or rio > 500 )`                                                                          |
 | `rio`               | integer | Raider.io ranking of the group leader                                                                                               | `rio > 500`                                                                                       |
