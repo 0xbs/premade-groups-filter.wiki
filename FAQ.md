@@ -67,6 +67,6 @@ No, they're not. The gray filter shows you the equivalent of the filters you sel
 
 The only way currently is to comment out the [hook on LFGListSearchEntry_OnEnter in Main.lua](https://github.com/0xbs/premade-groups-filter/blob/master/Main.lua#L327) and also the [hook in Dialog.lua](https://github.com/0xbs/premade-groups-filter/blob/master/Dialog/Dialog.lua#L190). Just add two dashes (--) at the beginning of the line. However your changes are lost with the next addon update.
 
-### I am using ElvUI with Project Azriloka and keep getting LUA errors
+### I am using ElvUI with Project Azilroka and keep getting LUA errors
 
-It looks like ElvUI with Project Azriloka is not compatible with PGF, resulting in error messages like `PremadeGroupsFilter\Dialog\Dialog.lua:52: attempt to index local 'model' (a nil value)`.
+It looks like ElvUI with Project Azilroka is not compatible with PGF, resulting in error messages like `PremadeGroupsFilter\Dialog\Dialog.lua:52: attempt to index local 'model' (a nil value)`.
