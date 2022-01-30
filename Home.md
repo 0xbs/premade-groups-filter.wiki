@@ -2,6 +2,14 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.6.1
+* Expert mode now features sorting by multiple arbitrary fields in ascending or descending order
+* Info button (help tooltip) is now visible in expert mode as well
+
+### Version 2.5.1
+* Fixed "attempt to compare number with nil" with new keywords, they are now properly initialized
+* Added new keywords to help tooltip and removed some less-used ones
+
 ### Version 2.5.0
 * New keywords to filter by playstyle/goal:
   * `playstyle` - playstyle enumeration value (1-3)
