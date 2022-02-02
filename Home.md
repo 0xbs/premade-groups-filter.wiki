@@ -2,6 +2,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.6.2
+* Fixed ADDON_ACTION_BLOCKED due to protected function GetPlaystyleString() by overwriting some of Blizzard's functions. This breaks automatic group title generation.
+
 ### Version 2.6.1
 * Expert mode now features sorting by multiple arbitrary fields in ascending or descending order
 * Info button (help tooltip) is now visible in expert mode as well
