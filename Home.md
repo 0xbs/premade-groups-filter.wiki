@@ -2,6 +2,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.7.0
+* Added keywords `sfo` (Sepulcher of the First Ones), `tazs` (Tazavesh: Streets of Wonder) and `tazg` (Tazavesh: So'leah's Gambit)
+* Internal code improvements: Switched from C_LFGList.GetActivityInfo to C_LFGList.GetActivityInfoTable, updated copyright year
+
 ### Version 2.6.2
 * Fixed ADDON_ACTION_BLOCKED due to protected function GetPlaystyleString() by overwriting some of Blizzard's functions. This breaks automatic group title generation.
 
