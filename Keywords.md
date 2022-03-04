@@ -137,23 +137,24 @@ The following table shows the relation between tier, tierx, tier name and rating
 Filter by specific dungeons. Please note that when searching for a single raid, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
 
-| Keyword        | Type    | Expansion   | Raid                                    |
-|----------------|---------|-------------|-----------------------------------------|
-| `hm`           | boolean | WoD         | Highmaul                                |
-| `brf`          | boolean | WoD         | Blackrock Foundry                       |
-| `hfc`          | boolean | WoD         | Hellfire Citadel                        |
-| `en`           | boolean | Legion      | Emerald Nightmare                       |
-| `nh`           | boolean | Legion      | Nighthold                               |
-| `tov`          | boolean | Legion      | Trial of Valor                          |
-| `tosg`         | boolean | Legion      | Tomb of Sargeras raid (was `tos`)       |
-| `atbt`         | boolean | Legion      | Antorus, the Burning Throne             |
-| `uldir`        | boolean | BfA         | Uldir                                   |
-| `bod`/`daz`    | boolean | BfA         | Battle of Dazar'alor                    |
-| `cs`/`cru`     | boolean | BfA         | Crucible of Storms                      |
-| `ete`/`tep`    | boolean | BfA         | Eternal Palace                          |
-| `nya`/`ny`     | boolean | BfA         | Ny'alotha, the Waking City              |
-| `cn`           | boolean | Shadowlands | Castle Nathria                          |
-| `sod`          | boolean | Shadowlands | Sanctum of Domination                   |
+| Keyword     | Type    | Expansion   | Raid                              |
+|-------------|---------|-------------|-----------------------------------|
+| `hm`        | boolean | WoD         | Highmaul                          |
+| `brf`       | boolean | WoD         | Blackrock Foundry                 |
+| `hfc`       | boolean | WoD         | Hellfire Citadel                  |
+| `en`        | boolean | Legion      | Emerald Nightmare                 |
+| `nh`        | boolean | Legion      | Nighthold                         |
+| `tov`       | boolean | Legion      | Trial of Valor                    |
+| `tosg`      | boolean | Legion      | Tomb of Sargeras raid (was `tos`) |
+| `atbt`      | boolean | Legion      | Antorus, the Burning Throne       |
+| `uldir`     | boolean | BfA         | Uldir                             |
+| `bod`/`daz` | boolean | BfA         | Battle of Dazar'alor              |
+| `cs`/`cru`  | boolean | BfA         | Crucible of Storms                |
+| `ete`/`tep` | boolean | BfA         | Eternal Palace                    |
+| `nya`/`ny`  | boolean | BfA         | Ny'alotha, the Waking City        |
+| `cn`        | boolean | Shadowlands | Castle Nathria                    |
+| `sod`       | boolean | Shadowlands | Sanctum of Domination             |
+| `sfo`       | boolean | Shadowlands | Sepulcher of the First Ones       |
 
 # Dungeons
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
@@ -172,6 +173,8 @@ the group listing is a better filter. It applies a server side filter instead of
 | `nw`                | boolean | The Necrotic Wake           |
 | `top`               | boolean | Theater of Pain             |
 | `taz`/`taza`/`ttvm` | boolean | Tazavesh, the Veiled Market |
+| `tazs`              | boolean | Tazavesh: Streets of Wonder |
+| `tazg`              | boolean | Tazavesh: So'leah's Gambit  |
 
 **Battle for Azeroth**
 
