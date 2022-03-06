@@ -2,6 +2,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.7.1
+* Fix some locale errors in zhCN
+* Added keyword `agesecs` for the group age in seconds (`age` is minutes)
+
 ### Version 2.7.0
 * Added keywords `sfo` (Sepulcher of the First Ones), `tazs` (Tazavesh: Streets of Wonder) and `tazg` (Tazavesh: So'leah's Gambit)
 * Internal code improvements: Switched from C_LFGList.GetActivityInfo to C_LFGList.GetActivityInfoTable, updated copyright year
