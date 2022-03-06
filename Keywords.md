@@ -11,6 +11,7 @@
 | Keyword         | Type    | Description                                                                                                | Example                 |
 |-----------------|---------|------------------------------------------------------------------------------------------------------------|-------------------------|
 | `age`           | integer | Age of the group listing in minutes, rounded to the next smaller integer (floored)                         | `age <= 5`              |
+| `agesecs`       | integer | Age of the group listing in seconds                                                                        | `agesecs <= 5`          |
 | `ilvl`          | integer | Required minimum PvE or PvP item level (depending on activity) as specified by the group leader            | `ilvl >= 370`           |
 | `myilvl`        | integer | My current item level                                                                                      | `ilvl >= (myilvl - 10)` |
 | `suggestedilvl` | integer | Suggested item level for this activity as specified by Blizzard                                            | `suggestedilvl >= 400`  |
