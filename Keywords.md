@@ -163,19 +163,19 @@ the group listing is a better filter. It applies a server side filter instead of
 
 ## Shadowlands
 
-| Keyword             | Type    | Dungeon                     |
-|---------------------|---------|-----------------------------|
-| `pf`                | boolean | Plaguefall                  |
-| `dos`               | boolean | De Other Side               |
-| `hoa`               | boolean | Halls of Atonement          |
-| `mots`              | boolean | Mists of Tirna Scithe       |
-| `sd`                | boolean | Sanguine Depths             |
-| `soa`               | boolean | Spires of Ascension         |
-| `nw`                | boolean | The Necrotic Wake           |
-| `top`               | boolean | Theater of Pain             |
-| `taz`/`taza`/`ttvm` | boolean | Tazavesh, the Veiled Market |
-| `tazs`              | boolean | Tazavesh: Streets of Wonder |
-| `tazg`              | boolean | Tazavesh: So'leah's Gambit  |
+| Keyword         | Type    | Dungeon                     |
+|-----------------|---------|-----------------------------|
+| `pf`            | boolean | Plaguefall                  |
+| `dos`           | boolean | De Other Side               |
+| `hoa`           | boolean | Halls of Atonement          |
+| `mots`, `mists` | boolean | Mists of Tirna Scithe       |
+| `sd`            | boolean | Sanguine Depths             |
+| `soa`           | boolean | Spires of Ascension         |
+| `nw`            | boolean | The Necrotic Wake           |
+| `top`           | boolean | Theater of Pain             |
+| `taz`           | boolean | Tazavesh, the Veiled Market |
+| `tazs`, `strt`  | boolean | Tazavesh: Streets of Wonder |
+| `tazg`, `gmbt`  | boolean | Tazavesh: So'leah's Gambit  |
 
 **Battle for Azeroth**
 
