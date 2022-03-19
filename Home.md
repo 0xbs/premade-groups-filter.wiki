@@ -2,6 +2,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.7.2
+* Added aliases `strt` and `gmbt`
+
 ### Version 2.7.1
 * Fix some locale errors in zhCN
 * Added keyword `agesecs` for the group age in seconds (`age` is minutes)
