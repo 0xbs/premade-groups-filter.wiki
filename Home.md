@@ -2,6 +2,16 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.8.0
+* Implemented keywords for information about the players affix and dungeon ratings:
+  * `myaffixrating`: Current player's score of the current affix (tyrannical or fortified) of the listed dungeon. This can be used to e.g. filter all dungeons where you have a rating less than 125 which would be the required affix rating average for the keystone master achievement.
+  * `mydungeonrating`: Current player's score of the listed dungeon. This can be used to e.g. filter all dungeons where you have a rating less than 250 which would be the required rating average for the keystone master achievement.
+  * `myavgaffixrating`: Mean of current player's score of the current affix (tyrannical or fortified) of all mythic plus dungeons.
+  * `mymedianaffixrating`: Median of current player's score of the current affix (tyrannical or fortified) of all mythic plus dungeons.
+  * `myavgdungeonrating`: Mean of current player's score of all mythic plus dungeons.
+  * `mymediandungeonrating`: Median of current player's score of all mythic plus dungeons.
+* Added `myilvlpvp` for current player's PvP item level
+
 ### Version 2.7.2
 * Added aliases `strt` and `gmbt`
 

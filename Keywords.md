@@ -13,7 +13,6 @@
 | `age`           | integer | Age of the group listing in minutes, rounded to the next smaller integer (floored)                         | `age <= 5`              |
 | `agesecs`       | integer | Age of the group listing in seconds                                                                        | `agesecs <= 5`          |
 | `ilvl`          | integer | Required minimum PvE or PvP item level (depending on activity) as specified by the group leader            | `ilvl >= 370`           |
-| `myilvl`        | integer | My current item level                                                                                      | `ilvl >= (myilvl - 10)` |
 | `suggestedilvl` | integer | Suggested item level for this activity as specified by Blizzard                                            | `suggestedilvl >= 400`  |
 | `minlvl`        | integer | Minimum character level (not item level) needed for this activity as specified by Blizzard                 | `minlvl >= 110`         |
 | `hlvl`          | integer | Required minimum honor level as specified by the group leader                                              | `hlvl == 0`             |
@@ -29,6 +28,30 @@
 | `beattimer`     | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                         | `beattimer`             |
 | `push`          | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                         | `push`                  |
 
+### Player info
+This section is about variables that are primarily related to the current player - you - and not just the group itself.
+The variables can be used to compare group stats with your stats or to select dungeons where you have a specific rating.
+
+For example, you could use `myilvl >= ilvl` to select all groups where you do fulfill the item level requirement.
+
+Or you could use `mydungeonrating < 250` to select all groups running a mythic plus dungeon where your dungeon rating
+is less than 250, which is the required average for the keystone master achievement granting you a mount.
+To be more precise, you could also use `myaffixrating < 125` instead which filters for groups running a mythic plus
+dungeon where your affix rating of this week's affix (tyrannical or fortified) is less than 125. You total dungeon
+rating is calculated by: `(better affix rating) * 1.5 + (worse affix rating) * 0.5`. That means if you scored 100
+in the tyrannical week and 50 in the fortified week, your total rating (`mydungeonrating`) is `100 * 1.5 + 50 * 0.5 = 175`.
+
+| Keyword                 | Type   | Description                                                                                                  |
+|-------------------------|--------|--------------------------------------------------------------------------------------------------------------|
+| `myilvl`                | number | My current item level                                                                                        |
+| `mypvpilvl`             | number | My current PvP item level                                                                                    |
+| `myaffixrating`         | number | Current player's score of the current affix (tyrannical or fortified) of the listed dungeon.                 |
+| `mydungeonrating`       | number | Current player's score of the listed dungeon.                                                                |
+| `myavgaffixrating`      | number | Mean of current player's score of the current affix (tyrannical or fortified) of all mythic plus dungeons.   |
+| `mymedianaffixrating`   | number | Median of current player's score of the current affix (tyrannical or fortified) of all mythic plus dungeons. |
+| `myavgdungeonrating`    | number | Mean of current player's score of all mythic plus dungeons.                                                  |
+| `mymediandungeonrating` | number | Median of current player's score of all mythic plus dungeons.                                                |
+
 ## Playstyle
 Playstyle corresponds to the index in the goal dropdown when creating a new group and depends on the activity.
 
@@ -40,6 +63,8 @@ Playstyle corresponds to the index in the goal dropdown when creating a new grou
 
 
 # Rating
+The ratings in this section are about the group leader and not about you.
+
 ## PvE/Mythic+
 
 | Keyword       | Type    | Description                                   |
