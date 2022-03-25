@@ -1,8 +1,21 @@
-### My advanced expression sometimes shows false results
-If you are using `and` as well as `or` the problem is most likely the precedence of operators. Just like multiplication has higher precedence than addition in maths (1+2*3 is 7 and not 9), `and` has higher precedence than `or`.
+### Duplicated groups I signed up for
+If you press the reload or search button after signing up for a group, it shows up twice. This is a known Blizzard bug and has got nothing to do with PGF. See [Stanzilla/WoWUIBugs#224](https://github.com/Stanzilla/WoWUIBugs/issues/224) for a temporary workaround.
 
-So `tos or mos and dps==2` is the same as `tos or ( tos and dps==2 )`.
-But you really want `( dos or top ) and dps==2`.
+
+### Automatic group titles do no longer work
+The problem is that I can't fix both issue [#64](https://github.com/0xbs/premade-groups-filter/issues/64) (ADDON_ACTION_BLOCKED due to protected function GetPlaystyleString()) and this issue. Most people seem to be happier to see the play style in the tooltip and do not need the auto text. Feel free to delete the content of `FixGetPlaystyleString.lua` (but keep the file) which will fix your issue but you will have to live with tainting errors. Ultimately only Blizzard can fix this by unprotecting `GetPlaystyleString()`. Also see [Stanzilla/WoWUIBugs#195](https://github.com/Stanzilla/WoWUIBugs/issues/195).
+
+
+### How can I filter groups by name (e.g. exlude "WTS")?
+This is no longer possible. Starting with the Battle for Azeroth Prepatch, the group name and comment is protected by Blizzard and can no longer be evaluated by any addon.
+
+
+### How can I filter by mythic+ key level?
+The only source for the key level is the group name, which cannot be read or filtered by addons (see above). However, Blizzard's default search bar above the group listing does allow some kind of filtering:
+
+* Entering `7` or `+7` will search for groups with plus/minus 1 key level, i.e. 6, 7, 8
+* Entering `6 7 8` will search for groups with 7 only
+* Entering `mists 7` will search for Mists of Tirna Scithe keystone levels 6, 7, 8
 
 
 ### How can I search for specific dungeons?
@@ -13,12 +26,23 @@ You can use e.g. `( dos or top or mots ) and not ( sd or hoa )` to include De Ot
 Filtering is done locally, which means it is best to first narrow down your search using the default search bar (in the main LFG window provided by Blizzard). To be more precise: without search query, the LFG search from Blizzard returns up to 50 random matching results, even if there are more than 50 total results. This means a group is sometimes included in these 50 results, sometimes not. Since I cannot apply a filter on the server side, the addon only filters the local results. The only way to apply a server side filter is using Blizzards premade groups search bar. When using the search bar, all 50 search results are matching your search query.
 
 
-### How can I search for mythic+ dungeons with a certain difficulty, e.g. +10?
-Use the search bar above the group list and enter +10. The previous methods using name:find() and findnumber are no longer possible. Starting with the Battle for Azeroth Prepatch, the group name is protected by Blizzard and can no longer be evaluated by any addon.
+### My advanced expression sometimes shows false results
+If you are using `and` as well as `or` the problem is most likely the precedence of operators. Just like multiplication has higher precedence than addition in maths (1+2*3 is 7 and not 9), `and` has higher precedence than `or`.
+
+So `tos or mos and dps==2` is the same as `tos or ( tos and dps==2 )`.
+But you really want `( dos or top ) and dps==2`.
 
 
-### How can I exclude groups with "WTS" or "Boost" in the name?
-This is no longer possible. Starting with the Battle for Azeroth Prepatch, the group name and comment is protected by Blizzard and can no longer be evaluated by any addon.
+### Why do some groups have their name color in green/red?
+- green: new group in the listing (was not displayed in the last search result)
+- dark red: you recently applied for the group, but were declined
+
+
+### Why do some groups have the instance name colored in red/white/gray?
+- red: you have cleared all bosses and cannot receive loot until the next reset
+- white: the group has exactly the same bosses as you
+- gray: default, does not means anything special
+
 
 
 ### Is there an option to filter out Warmode on/off groups?
@@ -50,17 +74,6 @@ No, they're not. The gray filter shows you the equivalent of the filters you sel
 1. Create a macro with `/run PremadeGroupsFilter.Macro(" expression ")`
 2. Replace the word expression with your advanced expression. If you use quotes (`"`) then you have to escape it by placing a backslash (`\`) in front of it. Example: `/run PremadeGroupsFilter.Macro("leader:find(\"arthas\")")`
 3. Drag the macro to a bar and click it while the PremadeGroupsFilter window is visible.
-
-
-### Why do some groups have their name color in green/red?
-- green: new group in the listing (was not displayed in the last search result)
-- dark red: you recently applied for the group, but were declined
-
-
-### Why do some groups have the instance name colored in red/white/gray?
-- red: you have cleared all bosses and cannot receive loot until the next reset
-- white: the group has exactly the same bosses as you
-- gray: default, does not means anything special
 
 
 ### How can I turn off the "List classes already in raid" feature in the tooltip?
