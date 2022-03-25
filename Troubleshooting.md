@@ -1,5 +1,5 @@
 Do you have problems with Premade Groups Filter?  
-Please consider doing the following steps before opening a bug ticket:
+Please consider doing the following steps before opening an issue:
 
 ## 1. Click the reset button and try a simple filter
 Go to premade dungeons groups. Click the reset button. Then filter dungeon groups for min 1 tank. You should only see groups with at least one tank. Try another filter if there currently aren't any groups with tanks.
