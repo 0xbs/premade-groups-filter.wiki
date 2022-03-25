@@ -2,6 +2,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.8.1
+* Fixed "attempt to index local 'affixIDs' (a nil value)" which can happen if mythic plus info was not yet loaded from the server (resolves #84)
+
 ### Version 2.8.0
 * Implemented keywords for information about the players affix and dungeon ratings:
   * `myaffixrating`: Current player's score of the current affix (tyrannical or fortified) of the listed dungeon. This can be used to e.g. filter all dungeons where you have a rating less than 125 which would be the required affix rating average for the keystone master achievement.
