@@ -28,7 +28,17 @@
 | `beattimer`     | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                         | `beattimer`             |
 | `push`          | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                         | `push`                  |
 
-### Player info
+## Playstyle
+Playstyle corresponds to the index in the goal dropdown when creating a new group and depends on the activity.
+
+| `playstyle` | Dungeon    | Raids                | PvP             |
+|-------------|------------|----------------------|-----------------|
+| 1           | Standard   | Standard             | Earn Conquest   |
+| 2           | Completion | Learning/Progression | Learning        |
+| 3           | Beat Timer | Quick Clear          | Increase Rating |
+
+
+# Player info
 This section is about variables that are primarily related to the current player - you - and not just the group itself.
 The variables can be used to compare group stats with your stats or to select dungeons where you have a specific rating.
 
@@ -51,15 +61,6 @@ in the tyrannical week and 50 in the fortified week, your total rating (`mydunge
 | `mymedianaffixrating`   | number | Median of current player's score of the current affix (tyrannical or fortified) of all mythic plus dungeons. |
 | `myavgdungeonrating`    | number | Mean of current player's score of all mythic plus dungeons.                                                  |
 | `mymediandungeonrating` | number | Median of current player's score of all mythic plus dungeons.                                                |
-
-## Playstyle
-Playstyle corresponds to the index in the goal dropdown when creating a new group and depends on the activity.
-
-| `playstyle` | Dungeon    | Raids                | PvP             |
-|-------------|------------|----------------------|-----------------|
-| 1           | Standard   | Standard             | Earn Conquest   |
-| 2           | Completion | Learning/Progression | Learning        |
-| 3           | Beat Timer | Quick Clear          | Increase Rating |
 
 
 # Rating
