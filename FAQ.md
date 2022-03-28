@@ -1,4 +1,4 @@
-### Duplicated groups I signed up for
+### Groups I signed up for appear twice (duplicate groups)
 If you press the reload or search button after signing up for a group, it shows up twice. This is a known Blizzard bug and has got nothing to do with PGF. See [Stanzilla/WoWUIBugs#224](https://github.com/Stanzilla/WoWUIBugs/issues/224) for a temporary workaround.
 
 
