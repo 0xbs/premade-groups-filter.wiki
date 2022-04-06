@@ -2,7 +2,7 @@
 If you press the reload or search button after signing up for a group, it shows up twice. This is a known Blizzard bug and has got nothing to do with PGF. See [Stanzilla/WoWUIBugs#224](https://github.com/Stanzilla/WoWUIBugs/issues/224) for a temporary workaround.
 
 
-### Automatic group titles do no longer work
+### Automatic group titles do no longer work (no authenticator)
 The problem is that I can't fix both issue [#64](https://github.com/0xbs/premade-groups-filter/issues/64) (ADDON_ACTION_BLOCKED due to protected function GetPlaystyleString()) and this issue. Most people seem to be happier to see the play style in the tooltip and do not need the auto text. Feel free to delete the content of `FixGetPlaystyleString.lua` (but keep the file) which will fix your issue but you will have to live with tainting errors. Ultimately only Blizzard can fix this by unprotecting `GetPlaystyleString()`. Also see [Stanzilla/WoWUIBugs#195](https://github.com/Stanzilla/WoWUIBugs/issues/195).
 
 
