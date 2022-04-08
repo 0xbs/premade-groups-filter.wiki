@@ -2,6 +2,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.8.2
+* Restored auto group text for players that do not have an authenticator attached to their account (fixes #86)
+
 ### Version 2.8.1
 * Fixed "attempt to index local 'affixIDs' (a nil value)" which can happen if mythic plus info was not yet loaded from the server (resolves #84)
 
