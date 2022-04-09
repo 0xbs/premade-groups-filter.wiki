@@ -2,8 +2,12 @@
 If you press the reload or search button after signing up for a group, it shows up twice. This is a known Blizzard bug and has got nothing to do with PGF. See [Stanzilla/WoWUIBugs#224](https://github.com/Stanzilla/WoWUIBugs/issues/224) for a temporary workaround.
 
 
-### Automatic group titles do no longer work (no authenticator)
-If you do not have an authenticator attached to your account, you might find yourself unable to create groups. The problem is that I can't fix both issue [#64](https://github.com/0xbs/premade-groups-filter/issues/64) (ADDON_ACTION_BLOCKED due to protected function GetPlaystyleString()) and this issue. Most people seem to be happier to see the play style in the tooltip and do not need the auto text. Feel free to delete the content of `FixGetPlaystyleString.lua` (but keep the file) which will fix your issue but you will have to live with tainting errors. Ultimately only Blizzard can fix this by unprotecting `GetPlaystyleString()`. Also see [Stanzilla/WoWUIBugs#195](https://github.com/Stanzilla/WoWUIBugs/issues/195).
+### Automatic group titles do no longer work
+The problem is that I can't fix both issue [#64](https://github.com/0xbs/premade-groups-filter/issues/64) (ADDON_ACTION_BLOCKED due to protected function GetPlaystyleString()) and this issue. Most people seem to be happier to see the play style in the tooltip and do not need the auto text. Feel free to delete the content of `FixGetPlaystyleString.lua` (but keep the file) which will fix your issue but you will have to live with tainting errors. Ultimately only Blizzard can fix this by unprotecting `GetPlaystyleString()`. Also see [Stanzilla/WoWUIBugs#195](https://github.com/Stanzilla/WoWUIBugs/issues/195).
+
+
+### [ADDON_ACTION_BLOCKED] AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'
+This should only happen if your Battle.net account is not fully secured, i.e. e-mail verified, authenticator enabled, SMS protect enabled. In this case, you are not able to create premade mythic plus groups with a custom name but Blizzard sets the name automatically. If I 'fix' this bug by reimplementing the protected function GetPlaystyleString(), you would loose the ability to create groups. See [#88](https://github.com/0xbs/premade-groups-filter/issues/88)
 
 
 ### How can I filter groups by name (e.g. exlude "WTS")?
