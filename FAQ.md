@@ -7,7 +7,7 @@ The problem is that I can't fix both issue [#64](https://github.com/0xbs/premade
 
 
 ### [ADDON_ACTION_BLOCKED] AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'
-This should only happen if your Battle.net account is not fully secured, i.e. e-mail verified, authenticator enabled, SMS protect enabled. In this case, you are not able to create premade mythic plus groups with a custom name but Blizzard sets the name automatically. If I 'fix' this bug by reimplementing the protected function GetPlaystyleString(), you would loose the ability to create groups. See [#88](https://github.com/0xbs/premade-groups-filter/issues/88) and also the previous question.
+This should only happen if your Battle.net account is not fully secured, i.e. e-mail verified, authenticator enabled, SMS protect enabled. In this case, you are not able to create premade mythic plus groups with a custom name but Blizzard sets the name automatically. If I 'fix' this bug by reimplementing the protected function `GetPlaystyleString()`, you would loose the ability to create groups. See [#88](https://github.com/0xbs/premade-groups-filter/issues/88) and also the previous question.
 
 
 ### How can I filter groups by name (e.g. exlude "WTS")?
