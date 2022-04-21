@@ -2,6 +2,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.8.3
+* Fixed an issue where the fix for tainting issues regarding GetPlaystyleString() was sometimes applied before player authentication data was fully available. Also now prints a message when the fix is not applied with hints how to resolve the issue.
+
 ### Version 2.8.2
 * Restored auto group text for players that do not have an authenticator attached to their account (fixes #86)
 

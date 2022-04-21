@@ -3,11 +3,22 @@ If you press the reload or search button after signing up for a group, it shows 
 
 
 ### Automatic group titles do no longer work
-The problem is that I can't fix both issue [#64](https://github.com/0xbs/premade-groups-filter/issues/64) (ADDON_ACTION_BLOCKED due to protected function GetPlaystyleString()) and this issue. Most people seem to be happier to see the play style in the tooltip and do not need the auto text. Feel free to delete the content of `FixGetPlaystyleString.lua` (but keep the file) which will fix your issue but you will have to live with tainting errors. Ultimately only Blizzard can fix this by unprotecting `GetPlaystyleString()`. Also see [Stanzilla/WoWUIBugs#195](https://github.com/Stanzilla/WoWUIBugs/issues/195).
+Automatic groups titles are disabled by PGF in order to fix issue [#64](https://github.com/0xbs/premade-groups-filter/issues/64) 
+("Interface action failed because of an AddOn" or "\[ADDON_ACTION_BLOCKED] AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'").
+Most people seem to be happier to see the playstyle in the tooltip and do not need the auto text. 
+Feel free to remove the call to [PGF.FixGetPlaystyleStringIfPlayerAuthenticated() in Init.lua line 185](https://github.com/0xbs/premade-groups-filter/blob/50ce2cd4a1f1fc9a7453669ab7bcf615295bd671/Init.lua#L185) 
+which will re-enable automatic group titles, but you will have to live with tainting errors.
+Ultimately only Blizzard can fix this by unprotecting `GetPlaystyleString()`. 
+Also see [Stanzilla/WoWUIBugs#195](https://github.com/Stanzilla/WoWUIBugs/issues/195).
 
 
-### [ADDON_ACTION_BLOCKED] AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'
-This should only happen if your Battle.net account is not fully secured, i.e. e-mail verified, authenticator enabled, SMS protect enabled. In this case, you are not able to create premade mythic plus groups with a custom name but Blizzard sets the name automatically. If I 'fix' this bug by reimplementing the protected function `GetPlaystyleString()`, you would loose the ability to create groups. See [#88](https://github.com/0xbs/premade-groups-filter/issues/88) and also the previous question.
+### Message "Will not apply fix for 'Interface action failed because of an AddOn' ..." on login
+The addon detected that your Battle.net/Blizzard account is not fully secured (email verified, authenticator attached, phone number verified). 
+Insecure (unauthenticated) accounts are not able to create premade groups with a custom name or comment.
+Unfortunately, the fix for the LUA errors
+("Interface action failed because of an AddOn" or "\[ADDON_ACTION_BLOCKED] AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'")
+disables automatic group titles. This means you would be unable to create custom groups. Hence, the fix is not applied.
+To resolve the issue, simply fully secure your account.
 
 
 ### How can I filter groups by name (e.g. exlude "WTS")?
