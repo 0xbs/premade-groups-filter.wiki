@@ -2,6 +2,12 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.9.0
+* New keywords regarding cross faction groups:
+  * `horde` if group is a Horde group (leader is Horde)
+  * `alliance` if group is an Alliance group (leader is Alliance)
+  * `crossfaction` if group allows players from the other faction (only Horde/Alliance checkbox not ticked)
+
 ### Version 2.8.5
 * Fixed an issue regarding UI scaling with other addons
 * Bumped toc for patch 9.2.5
