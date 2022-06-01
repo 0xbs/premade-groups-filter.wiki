@@ -2,6 +2,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.8.4
+* Fixed an issue regarding UI scaling with other addons
+* Bumped toc for patch 9.2.5
+
 ### Version 2.8.3
 * Fixed an issue where the fix for tainting issues regarding GetPlaystyleString() was sometimes applied before player authentication data was fully available. Also now prints a message when the fix is not applied with hints how to resolve the issue.
 
