@@ -2,6 +2,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.9.1
+* Fixed Raider.IO keywords (by juliana-zh)
+
 ### Version 2.9.0
 * New keywords regarding cross faction groups:
   * `horde` if group is a Horde group (leader is Horde)
