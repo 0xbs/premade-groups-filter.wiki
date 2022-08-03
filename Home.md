@@ -2,6 +2,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 2.9.2
+* Added new mythic plus dungeons
+* Added keywords `gd`, `id`, `lkara`/`lowr`, `ukara`/`uppr`, `sls4` (all season 4 dungeons)
+
 ### Version 2.9.1
 * Fixed Raider.IO keywords (by juliana-zh)
 
