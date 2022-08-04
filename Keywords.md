@@ -190,6 +190,20 @@ the group listing is a better filter. It applies a server side filter instead of
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
 
+## Shadowlands Season 4 Mythic+
+
+| Keyword         | Type    | Dungeon                        |
+|-----------------|---------|--------------------------------|
+| `gd`            | boolean | Grimrail Depot                 |
+| `id`            | boolean | Iron Docks                     |
+| `lkara`, `lowr` | boolean | Lower Karazhan                 |
+| `ukara`, `uppr` | boolean | Upper Karazhan                 |
+| `opmj`, `yard`  | boolean | Operation: Mechagon - Junkyard |
+| `opmw`, `work`  | boolean | Operation: Mechagon - Workshop |
+| `tazs`, `strt`  | boolean | Tazavesh: Streets of Wonder    |
+| `tazg`, `gmbt`  | boolean | Tazavesh: So'leah's Gambit     |
+| `sls4`          | boolean | Any season 4 dungeon           |
+
 ## Shadowlands
 
 | Keyword         | Type    | Dungeon                     |
@@ -206,7 +220,7 @@ the group listing is a better filter. It applies a server side filter instead of
 | `tazs`, `strt`  | boolean | Tazavesh: Streets of Wonder |
 | `tazg`, `gmbt`  | boolean | Tazavesh: So'leah's Gambit  |
 
-**Battle for Azeroth**
+## Battle for Azeroth
 
 | Keyword        | Type    | Dungeon                                 |
 |----------------|---------|-----------------------------------------|
