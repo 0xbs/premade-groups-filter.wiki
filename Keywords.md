@@ -167,28 +167,56 @@ The following table shows the relation between tier, tierx, tier name and rating
 Filter by specific dungeons. Please note that when searching for a single raid, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
 
-| Keyword     | Type    | Expansion   | Raid                              |
-|-------------|---------|-------------|-----------------------------------|
-| `hm`        | boolean | WoD         | Highmaul                          |
-| `brf`       | boolean | WoD         | Blackrock Foundry                 |
-| `hfc`       | boolean | WoD         | Hellfire Citadel                  |
-| `en`        | boolean | Legion      | Emerald Nightmare                 |
-| `nh`        | boolean | Legion      | Nighthold                         |
-| `tov`       | boolean | Legion      | Trial of Valor                    |
-| `tosg`      | boolean | Legion      | Tomb of Sargeras raid (was `tos`) |
-| `atbt`      | boolean | Legion      | Antorus, the Burning Throne       |
-| `uldir`     | boolean | BfA         | Uldir                             |
-| `bod`/`daz` | boolean | BfA         | Battle of Dazar'alor              |
-| `cs`/`cru`  | boolean | BfA         | Crucible of Storms                |
-| `ete`/`tep` | boolean | BfA         | Eternal Palace                    |
-| `nya`/`ny`  | boolean | BfA         | Ny'alotha, the Waking City        |
-| `cn`        | boolean | Shadowlands | Castle Nathria                    |
-| `sod`       | boolean | Shadowlands | Sanctum of Domination             |
-| `sfo`       | boolean | Shadowlands | Sepulcher of the First Ones       |
+| Keyword     | Type    | Expansion    | Raid                              |
+|-------------|---------|--------------|-----------------------------------|
+| `hm`        | boolean | WoD          | Highmaul                          |
+| `brf`       | boolean | WoD          | Blackrock Foundry                 |
+| `hfc`       | boolean | WoD          | Hellfire Citadel                  |
+| `en`        | boolean | Legion       | Emerald Nightmare                 |
+| `nh`        | boolean | Legion       | Nighthold                         |
+| `tov`       | boolean | Legion       | Trial of Valor                    |
+| `tosg`      | boolean | Legion       | Tomb of Sargeras raid (was `tos`) |
+| `atbt`      | boolean | Legion       | Antorus, the Burning Throne       |
+| `uldir`     | boolean | BfA          | Uldir                             |
+| `bod`/`daz` | boolean | BfA          | Battle of Dazar'alor              |
+| `cs`/`cru`  | boolean | BfA          | Crucible of Storms                |
+| `ete`/`tep` | boolean | BfA          | Eternal Palace                    |
+| `nya`/`ny`  | boolean | BfA          | Ny'alotha, the Waking City        |
+| `cn`        | boolean | Shadowlands  | Castle Nathria                    |
+| `sod`       | boolean | Shadowlands  | Sanctum of Domination             |
+| `sfo`       | boolean | Shadowlands  | Sepulcher of the First Ones       |
+| `voti`      | boolean | Dragonflight | Vault of the Incarnates           |
 
 # Dungeons
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
+
+## Dragonflight Season 1 Mythic+
+
+| Keyword | Type    | Dungeon                               |
+|---------|---------|---------------------------------------|
+| `aa`    | boolean | Algeth'ar Academy                     |
+| `av`    | boolean | The Azure Vault                       |
+| `no`    | boolean | The Nokhud Offensive                  |
+| `rlp`   | boolean | Ruby Life Pools                       |
+| `hov`   | boolean | Halls of Valor (Legion)               |
+| `cos`   | boolean | Court of Stars (Legion)               |
+| `sbg`   | boolean | Shadowmoon Burial Grounds (Warlords)  |
+| `tjs`   | boolean | Temple of the Jade Serpent (Warlords) |
+| `dfs1`  | boolean | Any season 1 dungeon                  |
+
+## Dragonflight
+
+| Keyword | Type    | Dungeon                |
+|---------|---------|------------------------|
+| `aa`    | boolean | Algeth'ar Academy      |
+| `av`    | boolean | The Azure Vault        |
+| `bh`    | boolean | Brackenhide Hollow     |
+| `hoi`   | boolean | Halls of Infusion      |
+| `lot`   | boolean | Uldaman: Legacy of Tyr |
+| `no`    | boolean | The Nokhud Offensive   |
+| `nt`    | boolean | Neltharus              |
+| `rlp`   | boolean | Ruby Life Pools        |
 
 ## Shadowlands Season 4 Mythic+
 
