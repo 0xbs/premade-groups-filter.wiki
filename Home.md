@@ -9,8 +9,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
   * [Dragonflight Dungeons](https://github.com/0xbs/premade-groups-filter/wiki/Keywords#dragonflight)
   * [Dragonflight Season 1 Mythic+](https://github.com/0xbs/premade-groups-filter/wiki/Keywords#dragonflight-season-1-mythic)
 * Replaced item level with Mythic+ and PVP rating
+* Added a confirm dialog when clicking the Reset button
 * Improved styling of dialog
-  * Removed lock button, window is unlocked by default, can be moved via the title bar and reset by right-clicking on it
+  * Removed lock button, window is unlocked by default and can be reset by right-clicking on it
 
 ### Version 2.9.2
 * Added new mythic plus dungeons
