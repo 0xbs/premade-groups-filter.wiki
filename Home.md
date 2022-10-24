@@ -4,6 +4,13 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ### Version 3.0.0
 * Updated for Dragonflight
+* New keywords for Dragonflight dungeons
+  * `voti` for *Vault of the Incarnates*
+  * [Dragonflight Dungeons](https://github.com/0xbs/premade-groups-filter/wiki/Keywords#dragonflight)
+  * [Dragonflight Season 1 Mythic+](https://github.com/0xbs/premade-groups-filter/wiki/Keywords#dragonflight-season-1-mythic)
+* Replaced item level with Mythic+ and PVP rating
+* Improved styling of dialog
+  * Removed lock button, window is unlocked by default, can be moved via the title bar and reset by right-clicking on it
 
 ### Version 2.9.2
 * Added new mythic plus dungeons

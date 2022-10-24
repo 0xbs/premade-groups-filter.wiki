@@ -163,7 +163,9 @@ The following table shows the relation between tier, tierx, tier name and rating
 | `arena2v2`     | boolean | 2v2 arena or skirmish |
 | `arena3v3`     | boolean | 3v3 arena or skirmish |
 
-#### Raids
+
+# Raids
+
 Filter by specific dungeons. Please note that when searching for a single raid, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
 
@@ -187,7 +189,9 @@ the group listing is a better filter. It applies a server side filter instead of
 | `sfo`       | boolean | Shadowlands  | Sepulcher of the First Ones       |
 | `voti`      | boolean | Dragonflight | Vault of the Incarnates           |
 
+
 # Dungeons
+
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
 

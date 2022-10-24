@@ -30,11 +30,18 @@ The only source for the key level is the group name, which cannot be read or fil
 
 * Entering `7` or `+7` will search for groups with plus/minus 1 key level, i.e. 6, 7, 8
 * Entering `6 7 8` will search for groups with 7 only
-* Entering `mists 7` will search for Mists of Tirna Scithe keystone levels 6, 7, 8
+* Entering `academy 7` will search for *Algeth'ar Academy* keystone levels 6, 7, 8
+* Entering `azure ruby 7` will search for *Azure Vault* and *Ruby Life Pools* with keystone levels 6, 7, 8
 
 
-### How can I search for specific dungeons?
-You can use e.g. `( dos or top or mots ) and not ( sd or hoa )` to include De Other Side, Theater of Pain and Mists of Tirna Scithe and to exclude Sanguine Depths and Halls of Atonement. Please also read the next FAQ why this can be unreliable.
+### Can you add checkboxes for each dungeon?
+The reason why I hesitate to implement this feature is that it will give a rather unreliable search experience. Typing parts of the names like `azure ruby 7` in Blizzard's default search box is way better, because it sets up a server side filter, meaning that all 50 search results already do match your search. PGF can only do client side filtering, meaning that it can only filter the 50 random search results from the server which might sometimes contain more or less of your desired groups.
+
+For excluding dungeons, I found a simple expression like `not hov and not cos` always faster than checkboxes.
+
+
+### How can I search for specific dungeons using PGF only?
+You can use e.g. `( dos or top or mots ) and not ( sd or hoa )` to include De Other Side, Theater of Pain and Mists of Tirna Scithe and to exclude Sanguine Depths and Halls of Atonement. Please also read the previous and next FAQ why this can be unreliable.
 
 
 ### Why are results sometimes disappearing when using the search/reload button multiple times?
