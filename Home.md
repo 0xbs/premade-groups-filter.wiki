@@ -2,6 +2,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.0.1
+* Updated and added translations
+* Info button is now clickable and shows a link to the list of keywords
+
 ### Version 3.0.0
 * Updated for Dragonflight
 * New keywords for Dragonflight dungeons
