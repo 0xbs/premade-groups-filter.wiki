@@ -2,6 +2,13 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.1.0
+* Added account-wide options
+* Add class indicators for dungeons groups (see options)
+* Add leader indicator (default off, see options)
+* Add leader Mythic+ and PvP rating to rated activities
+* Updated screenshots
+
 ### Version 3.0.1
 * Updated and added translations
 * Info button is now clickable and shows a link to the list of keywords
