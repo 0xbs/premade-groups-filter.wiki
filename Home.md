@@ -3,6 +3,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 ## Change Log
 
 ### Version 3.1.4
+* Added support for the Evoker class
+
+### Version 3.1.4
 * Fixed a potential Lua error when determining the rating color
 * Tried to reduce the amount of UI taints via StaticPopups
 
