@@ -285,12 +285,13 @@ the group listing is a better filter. It applies a server side filter instead of
 # Expansions
 Filter by dungeons and raids of a specific expansion.
 
-| Keyword             | Type    | Expansion           |
-|---------------------|---------|---------------------|
-| `wod`               | boolean | Warlords of Draenor |
-| `legion`            | boolean | Legion              |
-| `bfa`               | boolean | Battle for Azeroth  |
-| `sl`                | boolean | Shadowlands         |
+| Keyword  | Type    | Expansion           |
+|----------|---------|---------------------|
+| `wod`    | boolean | Warlords of Draenor |
+| `legion` | boolean | Legion              |
+| `bfa`    | boolean | Battle for Azeroth  |
+| `sl`     | boolean | Shadowlands         |
+| `df`     | boolean | Dragonflight        |
 
 # [Premade Regions](https://github.com/0xbs/premade-regions)
 
