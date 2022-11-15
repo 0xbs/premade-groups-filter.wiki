@@ -2,6 +2,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.3.1
+* Added new option 'Sign Up On Enter' which will focus the application note text box and confirm the application on enter
+* Updated translations
+
 ### Version 3.3.0
 * Persists the 'note to the group leader' when signing up to different groups (can be disabled in options)
 * Updated translations
