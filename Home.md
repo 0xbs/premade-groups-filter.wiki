@@ -2,6 +2,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.3.0
+* Persists the 'note to the group leader' when signing up to different groups (can be disabled in options)
+* Updated translations
+
 ### Version 3.2.0
 * Added one click sign up to groups (can be disabled in options)
 * Role indicators and rating info are now hidden if text is shown
