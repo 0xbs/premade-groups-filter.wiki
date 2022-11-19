@@ -2,6 +2,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.3.2
+* Updated translations
+
 ### Version 3.3.1
 * Added new option 'Sign Up On Enter' which will focus the application note text box and confirm the application on enter
 * Updated translations
