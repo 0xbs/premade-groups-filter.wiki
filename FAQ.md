@@ -92,6 +92,19 @@ Yes. The simple min/max filters and checkboxes are combined via logical AND with
 No, they're not. The gray filter shows you the equivalent of the filters you selected above, but in the advanced expression format. It is meant to help you understand how to build advanced expressions. When you start typing, these filters are still there because the checkboxes above are still checked. The expression in the box is combined with the filters above (which are the same as the now hidden gray expression) via logical AND.
 
 
+### How can I comment out a line in the advanced expression box?
+Since you are actually writing a Lua expression, you may simply use [Lua comments](https://www.lua.org/pil/1.3.html) starting with two dashes:
+```Lua
+tanks == 1
+--and heals == 1
+and dps == 3
+```
+Or even in-line:
+```Lua
+tanks == 1 --[[ and heals == 1 ]] and dps == 3
+```
+
+
 ### How can I switch between multiple configurations on a single char?
 1. Create a macro with `/run PremadeGroupsFilter.Macro(" expression ")`
 2. Replace the word expression with your advanced expression. If you use quotes (`"`) then you have to escape it by placing a backslash (`\`) in front of it. Example: `/run PremadeGroupsFilter.Macro("leader:find(\"arthas\")")`
