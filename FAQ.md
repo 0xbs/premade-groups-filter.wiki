@@ -31,7 +31,6 @@ The only source for the key level is the group name, which cannot be read or fil
 * Entering `7` or `+7` will search for groups with plus/minus 1 key level, i.e. 6, 7, 8
 * Entering `6 7 8` will search for groups with 7 only
 * Entering `academy 7` will search for *Algeth'ar Academy* keystone levels 6, 7, 8
-* Entering `azure ruby 7` will search for *Azure Vault* and *Ruby Life Pools* with keystone levels 6, 7, 8
 
 
 ### Can you add checkboxes for each dungeon?
