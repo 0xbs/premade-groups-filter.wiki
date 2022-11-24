@@ -2,6 +2,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.3.4
+* Updated translations
+
 ### Version 3.3.3
 * New option to skip the sign-up dialog
 * Updates for Dragonflight Mythic+ Season 1
