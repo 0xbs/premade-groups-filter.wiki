@@ -328,6 +328,16 @@ Filter by dungeons and raids of a specific expansion.
 | `riomythickills`    | table   | A table that contains the number of kills for each boss on mythic difficulty                                                        | `riomythickills[3] > 0` means third boss killed at least once                                     |
 | `rioraidbosscount`  | integer | Number of bosses in the current raid                                                                                                | `rionormalkills[rioraidbosscount] > 0` means last boss in the raid killed at least once on normal |
 
+
+# Application Status
+
+| Keyword         | Type    | Description                                                                                                                         | Possible values                                                                                                        |
+|-----------------|---------|-------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
+| `appstatus`     | string  | Application status, usually `"none"` when not applied to the group.                                                                 | none, cancelled, failed, declined, declined_full, declined_delisted, timedout, invited, inviteaccepted, invitedeclined |
+| `pendingstatus` | string  | Pending status (only set if waiting for all players in group to select a role and confirm sign up).                                 | (nil), applied, cancelled                                                                                              |
+| `appduration`   | integer | Number of seconds remaining until your application times out. Useful for sorting applied groups to the top with `appduration desc`. | 0-300                                                                                                                  |
+
+
 # Internals
 
 | Keyword        | Type    | Description                              |
