@@ -34,7 +34,7 @@ The only source for the key level is the group name, which cannot be read or fil
 
 
 ### Can you add checkboxes for each dungeon?
-The reason why I hesitate to implement this feature is that it will give a rather unreliable search experience. Typing parts of the names like `azure ruby 7` in Blizzard's default search box is way better, because it sets up a server side filter, meaning that all 50 search results already do match your search. PGF can only do client side filtering, meaning that it can only filter the 50 random search results from the server which might sometimes contain more or less of your desired groups.
+The reason why I hesitate to implement this feature is that it will give a rather unreliable search experience. Typing parts of the names like `ruby 7` in Blizzard's default search box is way better, because it sets up a server side filter, meaning that all 50 search results already do match your search. PGF can only do client side filtering, meaning that it can only filter the 50 random search results from the server which might sometimes contain more or less of your desired groups.
 
 For excluding dungeons, I found a simple expression like `not hov and not cos` always faster than checkboxes.
 
@@ -62,7 +62,7 @@ But you really want `( dos or top ) and dps==2`.
 ### Why do some groups have the instance name colored in red/white/gray?
 - red: you have cleared all bosses and cannot receive loot until the next reset
 - white: the group has exactly the same bosses as you
-- gray: default, does not means anything special
+- gray: default, does not mean anything special
 
 
 
