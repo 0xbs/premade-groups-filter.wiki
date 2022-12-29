@@ -331,11 +331,11 @@ Filter by dungeons and raids of a specific expansion.
 
 # Application Status
 
-| Keyword         | Type    | Description                                                                                                                         | Possible values                                                                                                        |
-|-----------------|---------|-------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
-| `appstatus`     | string  | Application status, usually `"none"` when not applied to the group.                                                                 | none, cancelled, failed, declined, declined_full, declined_delisted, timedout, invited, inviteaccepted, invitedeclined |
-| `pendingstatus` | string  | Pending status (only set if waiting for all players in group to select a role and confirm sign up).                                 | (nil), applied, cancelled                                                                                              |
-| `appduration`   | integer | Number of seconds remaining until your application times out. Useful for sorting applied groups to the top with `appduration desc`. | 0-300                                                                                                                  |
+| Keyword         | Type    | Description                                                                                                                         | Possible values                                                                                                                 |
+|-----------------|---------|-------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| `appstatus`     | string  | Application status, usually `"none"` when not applied to the group.                                                                 | none, applied, cancelled, failed, declined, declined_full, declined_delisted, timedout, invited, inviteaccepted, invitedeclined |
+| `pendingstatus` | string  | Pending status (only set if waiting for all players in group to select a role and confirm sign up).                                 | (nil), applied, cancelled                                                                                                       |
+| `appduration`   | integer | Number of seconds remaining until your application times out. Useful for sorting applied groups to the top with `appduration desc`. | 0-300                                                                                                                           |
 
 
 # Internals

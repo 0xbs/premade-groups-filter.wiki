@@ -2,6 +2,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.4.1
+* Fixed possible error when queuing with multiple players (fixes #131)
+
 ### Version 3.4.0
 * Groups you applied to are now sorted to the top by default
 * Added [application status keywords](https://github.com/0xbs/premade-groups-filter/wiki/Keywords#application-status) `appstatus`, `pendingstatus`, `appduration`
