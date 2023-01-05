@@ -1,7 +1,3 @@
-### Groups I signed up for appear twice (duplicate groups)
-If you press the reload or search button after signing up for a group, it shows up twice. This is a known Blizzard bug and has got nothing to do with PGF. See [Stanzilla/WoWUIBugs#224](https://github.com/Stanzilla/WoWUIBugs/issues/224) for a temporary workaround.
-
-
 ### Automatic group titles do no longer work
 Automatic groups titles are disabled by PGF in order to fix issue [#64](https://github.com/0xbs/premade-groups-filter/issues/64) 
 ("Interface action failed because of an AddOn" or "\[ADDON_ACTION_BLOCKED] AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'").
