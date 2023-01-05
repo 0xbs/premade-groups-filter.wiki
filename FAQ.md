@@ -21,8 +21,8 @@ disables automatic group titles. This means you would be unable to create custom
 To resolve the issue, simply fully secure your account.
 
 
-### How can I filter groups by name (e.g. exlude "WTS")?
-This is no longer possible. Starting with the Battle for Azeroth Prepatch, the group name and comment is protected by Blizzard and can no longer be evaluated by any addon.
+### How can I filter groups by name (e.g. search for key levels or exclude "WTS")?
+This is no longer possible. Since the Battle for Azeroth Prepatch, the group name and comment are protected by Blizzard and cannot longer be evaluated by any addon.
 
 
 ### How can I filter by mythic+ key level?
