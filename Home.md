@@ -2,8 +2,13 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
-### Version 3.4.1
-* Fixed possible error when queuing with multiple players (fixes #131)
+### Version 3.5.0
+* Add keywords `haslust`/`hasbl`/`hashero` to check if a group has Bloodlust/Heroism or similar (fixes #128)
+* Prevent accidental one-click-sign-up when not the leader (fixes #138)
+* Redirect report advertisement to the standard report dialog (fixes #95)
+
+### Version 3.4.1 and 3.4.2-beta
+* Fixed possible error when queuing with multiple players (fixes #131 and #135)
 
 ### Version 3.4.0
 * Groups you applied to are now sorted to the top by default
