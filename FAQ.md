@@ -17,6 +17,13 @@ disables automatic group titles. This means you would be unable to create custom
 To resolve the issue, simply fully secure your account.
 
 
+### How can I sort by mythic+ rating?
+Enter expert mode (click the minimize window button) and type `appduration desc, mprating desc` into the sorting box.
+This will sort all pending applications first, then by highest M+ rating first.
+
+**Tip:** If you put `partyfit` into the expression box, you will only see groups that match your current group's composition.
+
+
 ### How can I filter groups by name (e.g. search for key levels or exclude "WTS")?
 This is no longer possible. Since the Battle for Azeroth Prepatch, the group name and comment are protected by Blizzard and cannot longer be evaluated by any addon.
 
