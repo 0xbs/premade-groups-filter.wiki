@@ -21,7 +21,7 @@ Also see [Stanzilla/WoWUIBugs#237](https://github.com/Stanzilla/WoWUIBugs/issues
 The addon detected that your Battle.net/Blizzard account is not fully secured (email verified, authenticator attached, phone number verified). 
 Insecure (unauthenticated) accounts are not able to create premade groups with a custom name or comment.
 Unfortunately, the fix for the LUA errors
-("Interface action failed because of an AddOn" or "\[ADDON_ACTION_BLOCKED] AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'")
+("Interface action failed because of an AddOn" or "AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'")
 disables automatic group titles. This means you would be unable to create custom groups. Hence, the fix is not applied.
 To resolve the issue, simply fully secure your account.
 
