@@ -1,11 +1,20 @@
 ### Automatic group titles do no longer work
 Automatic groups titles are disabled by PGF in order to fix issue [#64](https://github.com/0xbs/premade-groups-filter/issues/64) 
-("Interface action failed because of an AddOn" or "\[ADDON_ACTION_BLOCKED] AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'").
+("AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'").
 Most people seem to be happier to see the playstyle in the tooltip and do not need the auto text. 
 Feel free to remove the call to [PGF.FixGetPlaystyleStringIfPlayerAuthenticated() in Init.lua line 185](https://github.com/0xbs/premade-groups-filter/blob/50ce2cd4a1f1fc9a7453669ab7bcf615295bd671/Init.lua#L185) 
 which will re-enable automatic group titles, but you will have to live with tainting errors.
 Ultimately only Blizzard can fix this by unprotecting `GetPlaystyleString()`. 
 Also see [Stanzilla/WoWUIBugs#195](https://github.com/Stanzilla/WoWUIBugs/issues/195).
+
+
+### Report advertisement shows the report dialog instead of directly reporting the group
+Automatic groups titles are disabled by PGF in order to fix issue [#95](https://github.com/0xbs/premade-groups-filter/issues/95)
+("AddOn 'PremadeGroupsFilter' tried to call the protected function 'SendReport()'").
+Filtering the group list taints the list itself, causing an error when trying to report an advertisement.
+To resolve this issue, _Report Advertisement_ now does the same as _Report Group_ and shows the reporting dialog.
+Please select reason "Inappropriate Communication" and detail "Advertisement" to get exactly the same functionality.
+Also see [Stanzilla/WoWUIBugs#237](https://github.com/Stanzilla/WoWUIBugs/issues/237).
 
 
 ### Message "Will not apply fix for 'Interface action failed because of an AddOn' ..." on login
