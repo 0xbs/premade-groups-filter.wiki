@@ -140,6 +140,7 @@ The following table shows the relation between tier, tierx, tier name and rating
 | `deathknights`                   | integer | Current number of deathknights in the group                                                                                                  | `deathknights == 0`  |
 | `demonhunters`                   | integer | Current number of demonhunters in the group                                                                                                  | `demonhunters == 0`  |
 | `druids`                         | integer | Current number of druids in the group                                                                                                        | `druids == 0`        |
+| `evokers`                        | integer | Current number of evokers in the group                                                                                                       | `evokers == 0`       |
 | `hunters`                        | integer | Current number of hunters in the group                                                                                                       | `hunters == 0`       |
 | `mages`                          | integer | Current number of mages in the group                                                                                                         | `mages == 0`         |
 | `monks`                          | integer | Current number of monks in the group                                                                                                         | `monks == 0`         |
@@ -149,7 +150,6 @@ The following table shows the relation between tier, tierx, tier name and rating
 | `shamans`                        | integer | Current number of shamans in the group                                                                                                       | `shamans == 0`       |
 | `warlocks`                       | integer | Current number of warlocks in the group                                                                                                      | `warlocks == 0`      |
 | `warriors`                       | integer | Current number of warriors in the group                                                                                                      | `warriors == 0`      |
-| `evokers`                        | integer | Current number of evokers in the group                                                                                                       | `evokers == 0`       |
 | `paladin_dps or dps_paladins`    | integer | Current number of paladins with damage dealer role in the group. Also works for all other classes.                                           | `dps_paladins == 0`  |
 | `paladin_heals or heal_paladins` | integer | Current number of paladins with healer role in the group. Also works for all other classes.                                                  | `paladin_heals == 0` |
 | `paladin_tanks or tank_paladins` | integer | Current number of paladins with protection role in the group. Also works for all other classes.                                              | `paladin_tanks == 0` |
