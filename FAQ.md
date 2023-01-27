@@ -51,12 +51,24 @@ The reason why I hesitate to implement this feature is that it will give a rathe
 For excluding dungeons, I found a simple expression like `not hov and not cos` always faster than checkboxes.
 
 
-### How can I search for specific dungeons using PGF only?
-You can use e.g. `( dos or top or mots ) and not ( sd or hoa )` to include De Other Side, Theater of Pain and Mists of Tirna Scithe and to exclude Sanguine Depths and Halls of Atonement. Please also read the previous and next FAQ why this can be unreliable.
+### How can I search specific dungeons?
+If you are looking for a single dungeon, please type the name (or just a part of it like `halls` for Halls of Valor) in the search bar above the group listing. It sets up a server side filter and you will get more results.
+
+If you want to filter for multiple dungeons, you can use e.g. `( dos or top or mots )` to include De Other Side, Theater of Pain and Mists of Tirna Scithe or `not ( sd or hoa )` to exclude Sanguine Depths and Halls of Atonement. Please also read the previous and next FAQ why this can be unreliable.
 
 
-### Why are results sometimes disappearing when using the search/reload button multiple times?
-Filtering is done locally, which means it is best to first narrow down your search using the default search bar (in the main LFG window provided by Blizzard). To be more precise: without search query, the LFG search from Blizzard returns up to 50 random matching results, even if there are more than 50 total results. This means a group is sometimes included in these 50 results, sometimes not. Since I cannot apply a filter on the server side, the addon only filters the local results. The only way to apply a server side filter is using Blizzards premade groups search bar. When using the search bar, all 50 search results are matching your search query.
+### Why do I only see a few groups when filtering for multiple dungeons?
+PGF can only do client-side filtering of the 50 search results returned by the server. So if you do not use the search box, you will get 50 random search results from the server, which are then narrowed down according to your PGF filters, even if there are more matching results on the server. Depending on your filters, it might be the case that only very little groups match the filter. A specific group might sometimes be randomly included in these 50 results, sometimes not.
+
+If you set up a server-side filter using the default search box, all 50 search results will already match the first filter, which will give you more matching results! However filtering via the default search box is limited to a single dungeon and a range of key levels.
+```
+┌────────────────────────────────────────────────────────────┐    ┌─────────────────────────────────────┐
+│ Server                                                     │    │ Client                              │
+│ ┌────────────┐ 9237 ┌───────────────────┐ 104 ┌──────────┐ │ 50 │  ┌────────────┐ 15 ┌──────────────┐ │
+│ │ All groups │----->│ Search box filter │---->│ Limit 50 │-│----│->│ PGF filter │--->│ Visible list │ │
+│ └────────────┘      └───────────────────┘     └──────────┘ │    │  └────────────┘    └──────────────┘ │
+└────────────────────────────────────────────────────────────┘    └─────────────────────────────────────┘
+```
 
 
 ### My advanced expression sometimes shows false results
@@ -64,10 +76,6 @@ If you are using `and` as well as `or` the problem is most likely the precedence
 
 So `tos or mos and dps==2` is the same as `tos or ( tos and dps==2 )`.
 But you really want `( dos or top ) and dps==2`.
-
-
-### My region filter `not oce` still shows some oce groups
-Filtering does work, but maybe not as you expect, because it usually won't work for new (green colored) groups. The reason is that your filter is a soft filter in the sense that it removes all entries where it is known that the region is oce or mex. We determine the region via the leader's realm, which we get from her/his character name suffix. For very new groups, the leader name is not immediately available but takes up to a second to load. At this time, filtering has already been done and the list is complete. We may however update entries in the list and put the correct region below the name. Removing them at this time requires more effort and might produce more tainting. You may however exclude unknown regions by using `not (oce or mex or region==nil)`. The other way would be to define a positive (strong) filter like `(la or chi or bzl)` which always excludes groups with unknown region.
 
 
 ### Why do some groups have their name color in green/red?
@@ -88,6 +96,10 @@ Yes you may now use `warmode` to filter for groups where the leader has warmode 
 
 ### Is there a filter for Oceanic realms?
 Have a look at the addon [Premade Regions](https://www.curseforge.com/wow/addons/premade-regions). It show region indicators next to groups and group applicants and also provides information for the keywords `oce`, `usp`, `usm`, `usc`, `use`, `mex`, `bzl` and `region`.
+
+
+### My region filter `not oce` still shows some oce groups
+Filtering does work, but maybe not as you expect, because it usually won't work for new (green colored) groups. The reason is that your filter is a soft filter in the sense that it removes all entries where it is known that the region is oce or mex. We determine the region via the leader's realm, which we get from her/his character name suffix. For very new groups, the leader name is not immediately available but takes up to a second to load. At this time, filtering has already been done and the list is complete. We may however update entries in the list and put the correct region below the name. Removing them at this time requires more effort and might produce more tainting. You may however exclude unknown regions by using `not (oce or mex or region==nil)`. The other way would be to define a positive (strong) filter like `(la or chi or bzl)` which always excludes groups with unknown region.
 
 
 ### How can I e.g. search for groups that still need a healer?
