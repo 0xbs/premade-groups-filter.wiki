@@ -51,7 +51,7 @@ The reason why I hesitate to implement this feature is that it will give a rathe
 For excluding dungeons, I found a simple expression like `not hov and not cos` always faster than checkboxes.
 
 
-### How can I search specific dungeons?
+### How can I search for specific dungeons?
 If you are looking for a single dungeon, please type the name (or just a part of it like `halls` for Halls of Valor) in the search bar above the group listing. It sets up a server side filter and you will get more results.
 
 If you want to filter for multiple dungeons, you can use e.g. `( dos or top or mots )` to include De Other Side, Theater of Pain and Mists of Tirna Scithe or `not ( sd or hoa )` to exclude Sanguine Depths and Halls of Atonement. Please also read the previous and next FAQ why this can be unreliable.
