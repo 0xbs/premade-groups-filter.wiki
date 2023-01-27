@@ -5,7 +5,7 @@ partyfit and mprating > 500
 ---
 Mythic dungeon groups where the leader has a mythic plus rating of at least 2000, already have a tank and at least one member which provides Bloodlust/Heroism:
 ```lua
-mprating >= 2000 and tanks >= 1 and haslust
+mythicplus and mprating >= 2000 and tanks >= 1 and haslust
 ```
 ---
 Raider.io rating of current, last season, main char or main char last season is at least 1000 (requires addon Raider.io to be installed):
