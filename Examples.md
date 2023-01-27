@@ -28,6 +28,11 @@ Strictly no Oceanic groups (also removes new groups where region is not yet know
 not ( oce and region == nil )
 ```
 ---
+Strictly just Oceanic groups:
+```lua
+oce
+```
+---
 At least one group member wears mail armor, but group does not yet have a hunter
 ```lua
 mail >= 1 and hunters == 0
