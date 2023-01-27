@@ -18,7 +18,7 @@ Remove Ruby Life Pools and Algeth'ar Academy groups:
 not ( rlp or aa )
 ```
 ---
-Remove Oceanic groups (requires addon Premade Regions to be installed):
+Remove Oceanic groups (requires addon [Premade Regions](https://github.com/0xbs/premade-regions) to be installed):
 ```lua
 not oce
 ```
