@@ -10,7 +10,7 @@ mprating >= 2000 and tanks >= 1 and haslust
 ---
 Raider.io rating of current, last season, main char or main char last season is at least 1000 (requires addon Raider.io to be installed):
 ```lua
-rio > 1000 or rioprev > 1000 or riomain > 1000 or riomainprev > 1000
+( rio > 1000 or rioprev > 1000 or riomain > 1000 or riomainprev > 1000 )
 ```
 ---
 Remove Ruby Life Pools and Algeth'ar Academy groups:
