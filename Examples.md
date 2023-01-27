@@ -1,0 +1,56 @@
+# Examples
+
+Groups that still have a place for my role and a leader with a mythic plus rating of at least 500:
+```lua
+partyfit and mprating > 500
+```
+---
+Mythic dungeon groups where the leader has a mythic plus rating of at least 2000, that contain at least one tank and at least one member which provides Bloodlust:
+```lua
+mprating >= 2000 and tanks >= 1 and haslust
+```
+---
+Raider.io rating of current, last season, main char or main char last season is at least 1000 (requires addon Raider.io to be installed):
+```lua
+rio > 1000 or rioprev > 1000 or riomain > 1000 or riomainprev > 1000
+```
+---
+Remove Ruby Life Pools and Algeth'ar Academy groups:
+```lua
+not ( rlp or aa )
+```
+---
+Remove Oceanic groups (requires addon Premade Regions to be installed):
+```lua
+not oce
+```
+---
+Strictly no Oceanic groups (also removes new groups where region is not yet known):
+```lua
+not ( oce and region == nil )
+```
+---
+At least one group member wears mail armor:
+```lua
+mail >= 1
+```
+---
+Fresh raid groups that not have killed any bosses yet:
+```lua
+defeated == 0
+```
+---
+Raid groups did not defeat Terros:
+```lua
+not boss["terros"]
+```
+---
+PvP groups where the leader has a rating of at least 1500 and does not have an evoker:
+```lua
+pvprating > 1500 and evokers == 0
+```
+---
+Remove WTS groups:
+```lua
+age < 5 and members > 1
+```
