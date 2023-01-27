@@ -3,7 +3,7 @@ Groups that still have a place for my role and a leader with a mythic plus ratin
 partyfit and mprating > 500
 ```
 ---
-Mythic dungeon groups where the leader has a mythic plus rating of at least 2000, already have a tank or a heal and at least one member which provides Bloodlust/Heroism:
+Mythic+ dungeon groups where the leader has a mythic plus rating of at least 2000, already have a tank or a heal and at least one member which provides Bloodlust/Heroism:
 ```lua
 mythicplus and mprating >= 2000 and ( tanks >= 1 or heals >= 1 ) and haslust
 ```
