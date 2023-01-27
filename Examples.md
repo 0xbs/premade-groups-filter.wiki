@@ -38,7 +38,7 @@ Fresh raid groups that not have killed any bosses yet:
 defeated == 0
 ```
 ---
-Raid groups did not defeat Terros:
+Raid groups which did not defeat Terros:
 ```lua
 not boss["terros"]
 ```
@@ -46,6 +46,11 @@ not boss["terros"]
 PvP groups where the leader has a rating of at least 1500 and which do not contain an evoker:
 ```lua
 pvprating > 1500 and evokers == 0
+```
+---
+Arena 3 vs. 3 groups with a Druid or Evoker as healer:
+```lua
+arena3v3 and ( druid_heals >= 1 or evoker_heals >= 1 )
 ```
 ---
 Remove WTS groups:
