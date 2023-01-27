@@ -43,9 +43,9 @@ Fresh raid groups that not have killed any bosses yet:
 defeated == 0
 ```
 ---
-Raid groups which did not defeat Terros:
+Heroic raid groups which did not defeat Terros:
 ```lua
-not boss["terros"]
+heroic and not boss["terros"]
 ```
 ---
 PvP groups where the leader has a rating of at least 1500 and which do not contain an evoker:
