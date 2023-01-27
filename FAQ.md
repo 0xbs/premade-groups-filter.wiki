@@ -66,6 +66,10 @@ So `tos or mos and dps==2` is the same as `tos or ( tos and dps==2 )`.
 But you really want `( dos or top ) and dps==2`.
 
 
+### My region filter `not oce` still shows some oce groups
+Filtering does work, but maybe not as you expect, because it usually won't work for new (green colored) groups. The reason is that your filter is a soft filter in the sense that it removes all entries where it is known that the region is oce or mex. We determine the region via the leader's realm, which we get from her/his character name suffix. For very new groups, the leader name is not immediately available but takes up to a second to load. At this time, filtering has already been done and the list is complete. We may however update entries in the list and put the correct region below the name. Removing them at this time requires more effort and might produce more tainting. You may however exclude unknown regions by using `not (oce or mex or region==nil)`. The other way would be to define a positive (strong) filter like `(la or chi or bzl)` which always excludes groups with unknown region.
+
+
 ### Why do some groups have their name color in green/red?
 - green: new group in the listing (was not displayed in the last search result)
 - dark red: you recently applied for the group, but were declined
