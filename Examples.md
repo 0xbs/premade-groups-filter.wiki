@@ -43,7 +43,7 @@ Raid groups did not defeat Terros:
 not boss["terros"]
 ```
 ---
-PvP groups where the leader has a rating of at least 1500 and does not have an evoker:
+PvP groups where the leader has a rating of at least 1500 and which do not contain an evoker:
 ```lua
 pvprating > 1500 and evokers == 0
 ```
