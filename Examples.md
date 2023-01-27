@@ -23,7 +23,7 @@ Remove Oceanic groups (requires addon [Premade Regions](https://github.com/0xbs/
 not oce
 ```
 ---
-Strictly no Oceanic groups (also removes new groups where region is not yet known):
+Strictly no Oceanic groups (also removes new groups where region is not yet known; requires addon [Premade Regions](https://github.com/0xbs/premade-regions)):
 ```lua
 not ( oce and region == nil )
 ```
