@@ -58,6 +58,11 @@ Arena 3 vs. 3 groups with a Druid or Evoker as healer:
 arena3v3 and ( druid_heals >= 1 or evoker_heals >= 1 )
 ```
 ---
+Show only dungeons or raids where I do not yet have an ID:
+```lua
+noid
+```
+---
 Remove WTS groups:
 ```lua
 age < 5 and members > 1
