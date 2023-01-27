@@ -1,5 +1,3 @@
-# Examples
-
 Groups that still have a place for my role and a leader with a mythic plus rating of at least 500:
 ```lua
 partyfit and mprating > 500
