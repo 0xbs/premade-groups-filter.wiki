@@ -28,7 +28,7 @@ Strictly no Oceanic groups (also removes new groups where region is not yet know
 not ( oce and region == nil )
 ```
 ---
-Strictly just Oceanic groups:
+Strictly just Oceanic groups (requires addon [Premade Regions](https://github.com/0xbs/premade-regions) to be installed):
 ```lua
 oce
 ```
