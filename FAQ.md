@@ -36,7 +36,7 @@ This will sort all pending applications first, then by highest M+ rating first.
 ### How can I filter groups by name (e.g. search for key levels or exclude "WTS")?
 This is no longer possible. Since the Battle for Azeroth Prepatch, the group name and comment are protected by Blizzard and cannot longer be evaluated by any addon.
 
-For removing spam groups, expressions `age < 5` (group is less than 5 min old) or `members >= 2` have been proven effective, as spammers are usually alone and keep the entry up for a long time.
+For removing spam groups, expressions `age < 5` (group is less than 5 min old) and `members >= 2` have been proven effective, as spammers are usually alone and keep the entry up for a long time.
 
 
 ### How can I filter by mythic+ key level?
