@@ -19,7 +19,7 @@
 | `myrealm`                       | boolean | True if the leader of the group is from my realm. Does not work for new groups.                                             | `mythic`               |
 | `voice`                         | boolean | True if the group has voice chat, i.e. the voice chat string is not empty. Also see the voicechat keyword.                  | `voice`                |
 | `autoinv`                       | boolean | True if the group automatically accepts invites.                                                                            | `autoinv`              |
-| `declined`                      | boolean | True if the group hard-declined you previously, i.e. group leader clicked the X right to your name in the application list. | `not declined`         |
+| `declined` / `harddeclined`     | boolean | True if the group hard-declined you previously, i.e. group leader clicked the X right to your name in the application list. | `not declined`         |
 | `softdeclined`                  | boolean | True if the group soft-declined you previously, i.e. your application timed out or group was delisted and listed again.     | `not softdeclined`     |
 | `partyfit`                      | boolean | True if there are spots in the group for all of your party member roles. Also works if you are alone.                       | `partyfit`             |
 | `warmode`                       | boolean | True if the dungeon leader has warmode enabled.                                                                             | `not warmode`          |
