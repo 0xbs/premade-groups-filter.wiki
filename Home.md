@@ -2,6 +2,12 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.6.0
+* Added keyword `softdeclined`
+
+### Version 3.5.1
+* Bumped TOC
+
 ### Version 3.5.0
 * Add keywords `haslust`/`hasbl`/`hashero` to check if a group has Bloodlust/Heroism or similar (fixes #128)
 * Prevent accidental one-click-sign-up when not the leader (fixes #138)
