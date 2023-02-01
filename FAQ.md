@@ -74,7 +74,7 @@ If you set up a server-side filter using the default search box, all 50 search r
 
 
 ### My advanced expression sometimes shows false results
-If you are using `and` as well as `or` the problem is most likely the precedence of operators. Just like multiplication has higher precedence than addition in maths (1+2*3 is 7 and not 9), `and` has higher precedence than `or`.
+If you are using `and` as well as `or` the problem is most likely the [precedence](https://www.lua.org/manual/5.1/manual.html#2.5.6) of operators. Just like multiplication has higher precedence than addition in maths (1+2*3 is 7 and not 9), `and` has higher precedence than `or`.
 
 So `tos or mos and dps==2` is the same as `tos or ( tos and dps==2 )`.
 But you really want `( dos or top ) and dps==2`.
