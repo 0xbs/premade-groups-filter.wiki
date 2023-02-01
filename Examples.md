@@ -1,3 +1,5 @@
+## Filtering
+
 Groups that still have a place for my role (and the roles of my party members) and a leader with a mythic plus rating of at least 500:
 ```lua
 partyfit and mprating > 500
@@ -79,4 +81,27 @@ noid
 Remove WTS groups:
 ```lua
 age < 5 and members > 1
+```
+
+## Sorting
+Sorting is only available in expert mode (small window).
+
+Sort pending applications to top, then by Mythic+ rating descending:
+```
+appduration desc, mprating desc
+```
+---
+Sort pending applications to top, then by PvP rating descending:
+```
+appduration desc, pvprating desc
+```
+---
+Mythic+ dungeons where I have the lowest rating first, then by number of tanks and heals:
+```
+myaffixrating asc, tanks desc, heals desc
+```
+---
+Just by age, newest groups first:
+```
+agesecs asc
 ```
