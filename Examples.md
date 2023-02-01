@@ -85,7 +85,7 @@ age < 5 and members > 1
 
 ## Sorting
 Sorting is only available in expert mode (small window).
-
+---
 Sort pending applications to top, then by Mythic+ rating descending:
 ```
 appduration desc, mprating desc
