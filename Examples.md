@@ -46,6 +46,11 @@ At least one group member wears mail armor, but group does not yet have a hunter
 mail >= 1 and hunters == 0
 ```
 ---
+Not more than two hunters and shamans combined:
+```lua
+hunters + shamans <= 2
+```
+---
 Fresh raid groups that not have killed any bosses yet (see [Lockout Keywords](https://github.com/0xbs/premade-groups-filter/wiki/Keywords#lockouts)):
 ```lua
 defeated == 0
