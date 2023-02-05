@@ -1,8 +1,8 @@
 ## Filtering
 
-Groups that still have a place for my role (and the roles of my party members) and a leader with a mythic plus rating of at least 500:
+Groups that still have a place for my role (and the roles of my party members) and a leader with a mythic+ rating of at least my current mythic+ rating:
 ```lua
-partyfit and mprating > 500
+partyfit and mprating > mymprating
 ```
 ---
 Mythic+ dungeon groups where the leader has a mythic plus rating of at least 2000, already have a tank or a healer and at least one member which provides Bloodlust/Heroism (see [Property Keywords](https://github.com/0xbs/premade-groups-filter/wiki/Keywords#properties), [Rating Keywords](https://github.com/0xbs/premade-groups-filter/wiki/Keywords#rating) and [Member Keywords](https://github.com/0xbs/premade-groups-filter/wiki/Keywords#members)):

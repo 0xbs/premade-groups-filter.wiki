@@ -60,13 +60,13 @@ in the tyrannical week and 50 in the fortified week, your total rating (`mydunge
 |-------------------------|--------|--------------------------------------------------------------------------------------------------------------|
 | `myilvl`                | number | My current item level                                                                                        |
 | `mypvpilvl`             | number | My current PvP item level                                                                                    |
+| `mymprating`            | number | My current mythic+ rating                                                                                    |
 | `myaffixrating`         | number | Current player's score of the current affix (tyrannical or fortified) of the listed dungeon.                 |
 | `mydungeonrating`       | number | Current player's score of the listed dungeon.                                                                |
 | `myavgaffixrating`      | number | Mean of current player's score of the current affix (tyrannical or fortified) of all mythic plus dungeons.   |
 | `mymedianaffixrating`   | number | Median of current player's score of the current affix (tyrannical or fortified) of all mythic plus dungeons. |
 | `myavgdungeonrating`    | number | Mean of current player's score of all mythic plus dungeons.                                                  |
 | `mymediandungeonrating` | number | Median of current player's score of all mythic plus dungeons.                                                |
-
 
 # Rating
 The ratings in this section are about the group leader and not about you.

@@ -2,6 +2,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.7.0
+* Now shows applications in red if no slots left for role
+* Added keyword `mymprating` holding the current player's M+ rating
+
 ### Version 3.6.1
 * Updated French, merci Machou !
 
