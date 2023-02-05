@@ -1,6 +1,6 @@
 ## Filtering
 
-Groups that still have a place for my role (and the roles of my party members) and a leader with a mythic+ rating of at least my current mythic+ rating:
+Groups that still have a place for my role (and the roles of my party members) and a leader with a mythic+ rating of greater than my current mythic+ rating:
 ```lua
 partyfit and mprating > mymprating
 ```
