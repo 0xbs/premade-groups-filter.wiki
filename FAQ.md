@@ -92,6 +92,10 @@ But you really want `( dos or top ) and dps==2`.
 - gray: default, does not mean anything special
 
 
+## Why do groups I applied to have a red background?
+The background is red (instead of green) if the group has no slot left for your role. Currently only works for Mythic+ groups. This might happen if the group leader invited other players with the same role in the meantime but did not decline your application. Consider aborting your application in this case and gain back one of your five possible pending applications. Applications cannot be cancelled automatically, because the corresponding function is protected by Blizzard.
+
+
 ### Is there an option to filter out Warmode on/off groups?
 Yes you may now use `warmode` to filter for groups where the leader has warmode enabled (or `not warmode` for warmode off).
 
