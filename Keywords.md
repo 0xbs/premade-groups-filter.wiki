@@ -32,6 +32,7 @@
 | `alliance`                      | boolean | True if Alliance group (leader is from faction Alliance)                                                                    | `alliance`             |
 | `crossfaction`                  | boolean | True if group allows players from the other faction (only Horde/Alliance checkbox not ticked)                               | `crossfaction`         |
 | `haslust` / `hasbl` / `hashero` | boolean | True if group has at least one class that provides Bloodlust/Heroism.                                                       | `haslust`              |
+| `hasbr`                         | boolean | True if group has at least one class that provides a battle rezz.                                                           | `haslust`              |
 
 ## Playstyle
 Playstyle corresponds to the index in the goal dropdown when creating a new group and depends on the activity.
