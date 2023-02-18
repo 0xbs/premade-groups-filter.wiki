@@ -48,7 +48,7 @@ The only source for the key level is the group name, which cannot be read or fil
 
 
 ### Can you add checkboxes for each dungeon?
-The reason why I hesitate to implement this feature is that it will give a rather unreliable search experience. Typing parts of the names like `ruby 7` in Blizzard's default search box is way better, because it sets up a server side filter, meaning that all 50 search results already do match your search. PGF can only do client side filtering, meaning that it can only filter the 50 random search results from the server which might sometimes contain more or less of your desired groups.
+The reason why I hesitate to implement this feature is that it will give a rather unreliable search experience. Typing parts of the names like `ruby 7` in Blizzard's default search box is way better, because it sets up a server side filter, meaning that all 100 search results already do match your search. PGF can only do client side filtering, meaning that it can only filter the 100 random search results from the server which might sometimes contain more or less of your desired groups.
 
 For excluding dungeons, I found a simple expression like `not hov and not cos` always faster than checkboxes.
 
@@ -61,16 +61,16 @@ If you want to filter for multiple dungeons, you can use e.g. `( dos or top or m
 
 ### Why do I only see a few groups when filtering for multiple dungeons?
 ```
-┌────────────────────────────────────────────────────────────┐    ┌─────────────────────────────────────┐
-│ Server                                                     │    │ Client                              │
-│ ┌────────────┐ 9237 ┌───────────────────┐ 104 ┌──────────┐ │ 50 │  ┌────────────┐ 15 ┌──────────────┐ │
-│ │ All groups │----->│ Search box filter │---->│ Limit 50 │-│----│->│ PGF filter │--->│ Visible list │ │
-│ └────────────┘      └───────────────────┘     └──────────┘ │    │  └────────────┘    └──────────────┘ │
-└────────────────────────────────────────────────────────────┘    └─────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────┐     ┌─────────────────────────────────────┐
+│ Server                                                      │     │ Client                              │
+│ ┌────────────┐ 9237 ┌───────────────────┐ 214 ┌───────────┐ │ 100 │  ┌────────────┐ 15 ┌──────────────┐ │
+│ │ All groups │----->│ Search box filter │---->│ Limit 100 │-│-----│->│ PGF filter │--->│ Visible list │ │
+│ └────────────┘      └───────────────────┘     └───────────┘ │     │  └────────────┘    └──────────────┘ │
+└─────────────────────────────────────────────────────────────┘     └─────────────────────────────────────┘
 ```
-PGF can only do client-side filtering of the 50 search results returned by the server. So if you do not use the search box, you will get 50 random search results from the server, which are then narrowed down according to your PGF filters, even if there are more matching results on the server. Depending on your filters, it might be the case that only very little groups match the filter. A specific group might sometimes be randomly included in these 50 results, sometimes not.
+PGF can only do client-side filtering of the 100 search results returned by the server. So if you do not use the search box, you will get 100 random search results from the server, which are then narrowed down according to your PGF filters, even if there are more matching results on the server. Depending on your filters, it might be the case that only very little groups match the filter. A specific group might sometimes be randomly included in these 100 results, sometimes not.
 
-If you set up a server-side filter using the default search box, all 50 search results will already match the first filter, which will give you more matching results! However filtering via the default search box is limited to a single dungeon and a range of key levels.
+If you set up a server-side filter using the default search box, all 100 search results will already match the first filter, which will give you more matching results! However filtering via the default search box is limited to a single dungeon and a range of key levels.
 
 
 ### My advanced expression sometimes shows false results
