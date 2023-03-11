@@ -43,7 +43,8 @@ For removing spam groups, expressions `age < 5` (group is less than 5 min old) a
 The only source for the key level is the group name, which cannot be read or filtered by addons (see above). However, Blizzard's default search bar above the group listing does allow some kind of filtering:
 
 * Entering `7` or `+7` will search for groups with plus/minus 1 key level, i.e. 6, 7, 8
-* Entering `6 7 8` will search for groups with 7 only
+* Entering `6 7 8` or `7-7` will search for groups with 7 only
+* Entering `7 8` or `7-8` will search for groups with +7 or +8
 * Entering `academy 7` will search for *Algeth'ar Academy* keystone levels 6, 7, 8
 
 
