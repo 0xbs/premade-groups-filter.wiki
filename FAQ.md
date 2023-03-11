@@ -69,7 +69,7 @@ If you want to filter for multiple dungeons, you can use e.g. `( dos or top or m
 │ └────────────┘      └───────────────────┘     └───────────┘ │     │  └────────────┘    └──────────────┘ │
 └─────────────────────────────────────────────────────────────┘     └─────────────────────────────────────┘
 ```
-PGF can only do client-side filtering of the 100 search results returned by the server. So if you do not use the search box, you will get 100 random search results from the server, which are then narrowed down according to your PGF filters, even if there are more matching results on the server. Depending on your filters, it might be the case that only very little groups match the filter. A specific group might sometimes be randomly included in these 100 results, sometimes not.
+PGF can only do client-side filtering of the max. 100 search results returned by the server. So if you do not use the search box, you will get 100 random search results from the server, which are then narrowed down according to your PGF filters, even if there are more matching results on the server. Depending on your filters, it might be the case that only very little groups match the filter. A specific group might sometimes be randomly included in these 100 results, sometimes not.
 
 If you set up a server-side filter using the default search box, all 100 search results will already match the first filter, which will give you more matching results! However filtering via the default search box is limited to a single dungeon and a range of key levels.
 
