@@ -2,6 +2,11 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.7.2
+* Show class specialization in tooltip of premade dungeon groups
+* Show hint and number of results in tooltip of PGF checkbox
+* Update ruRU
+
 ### Version 3.7.1
 * Added keyword `hasbr` to check if a group has a battle rezz
 * Update ruRU
