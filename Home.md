@@ -2,6 +2,12 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.7.3
+* Dialog is now fixated to dungeon finder window if option "Dialog Movable" is disabled
+* Group leader is now shown in dungeon tooltips
+* Prepared code for Season 2
+* Update zhCN
+
 ### Version 3.7.2
 * Show class specialization in tooltip of premade dungeon groups
 * Show hint and number of results in tooltip of PGF checkbox
