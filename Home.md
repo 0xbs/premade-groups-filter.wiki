@@ -2,6 +2,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.7.4
+* Bumped TOC
+* Update ruRU
+
 ### Version 3.7.3
 * Dialog is now fixated to dungeon finder window if option "Dialog Movable" is disabled
 * Group leader is now shown in dungeon tooltips
