@@ -192,12 +192,27 @@ the group listing is a better filter. It applies a server side filter instead of
 | `sod`       | boolean | Shadowlands  | Sanctum of Domination             |
 | `sfo`       | boolean | Shadowlands  | Sepulcher of the First Ones       |
 | `voti`      | boolean | Dragonflight | Vault of the Incarnates           |
+| `asc`       | boolean | Dragonflight | Aberrus, the Shadowed Crucible    |
 
 
 # Dungeons
 
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
+
+## Dragonflight Season 2 Mythic+
+
+| Keyword | Type    | Dungeon                       |
+|---------|---------|-------------------------------|
+| `bh`    | boolean | Brackenhide Hollow            |
+| `hoi`   | boolean | Halls of Infusion             |
+| `nt`    | boolean | Neltharus                     |
+| `lot`   | boolean | Uldaman: Legacy of Tyr        |
+| `fh`    | boolean | Freehold (Battle for Azeroth) |
+| `tur`   | boolean | Underrot (Battle for Azeroth) |
+| `nl`    | boolean | Neltharion's Lair (Legion)    |
+| `vp`    | boolean | Vortex Pinnacle (Cataclysm)   |
+| `dfs2`  | boolean | Any season 2 dungeon          |
 
 ## Dragonflight Season 1 Mythic+
 

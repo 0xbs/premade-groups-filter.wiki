@@ -2,6 +2,11 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 3.8.0
+* Bumped TOC
+* Added keywords asc (Aberrus), vp (Vortex Pinnacle), dfs2
+* Added optional second parameter to macro function for sorting expression
+
 ### Version 3.7.4
 * Bumped TOC
 * Update ruRU

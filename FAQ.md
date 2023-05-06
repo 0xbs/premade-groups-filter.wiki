@@ -139,7 +139,7 @@ tanks == 1 --[[ and heals == 1 ]] and dps == 3
 
 
 ### How can I switch between multiple configurations on a single char?
-1. Create a macro with `/run PremadeGroupsFilter.Macro(" expression ")`
+1. Create a macro with `/run PremadeGroupsFilter.Macro(" expression ", " sorting expression ")` (second parameter is optional)
 2. Replace the word expression with your advanced expression. If you use quotes (`"`) then you have to escape it by placing a backslash (`\`) in front of it. Example: `/run PremadeGroupsFilter.Macro("leader:find(\"arthas\")")`
 3. Drag the macro to a bar and click it while the PremadeGroupsFilter window is visible.
 
