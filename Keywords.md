@@ -204,17 +204,17 @@ the group listing is a better filter. It applies a server side filter instead of
 
 ## Dragonflight Season 2 Mythic+
 
-| Keyword | Type    | Dungeon                       |
-|---------|---------|-------------------------------|
-| `bh`    | boolean | Brackenhide Hollow            |
-| `hoi`   | boolean | Halls of Infusion             |
-| `nt`    | boolean | Neltharus                     |
-| `lot`   | boolean | Uldaman: Legacy of Tyr        |
-| `fh`    | boolean | Freehold (Battle for Azeroth) |
-| `tur`   | boolean | Underrot (Battle for Azeroth) |
-| `nl`    | boolean | Neltharion's Lair (Legion)    |
-| `vp`    | boolean | Vortex Pinnacle (Cataclysm)   |
-| `dfs2`  | boolean | Any season 2 dungeon          |
+| Keyword      | Type    | Dungeon                       |
+|--------------|---------|-------------------------------|
+| `bh`         | boolean | Brackenhide Hollow            |
+| `hoi`        | boolean | Halls of Infusion             |
+| `nelt`/`nt`  | boolean | Neltharus                     |
+| `uld`/`lot`  | boolean | Uldaman: Legacy of Tyr        |
+| `fh`         | boolean | Freehold (Battle for Azeroth) |
+| `undr`/`tur` | boolean | Underrot (Battle for Azeroth) |
+| `nl`         | boolean | Neltharion's Lair (Legion)    |
+| `vp`         | boolean | Vortex Pinnacle (Cataclysm)   |
+| `dfs2`       | boolean | Any season 2 dungeon          |
 
 ## Dragonflight Season 1 Mythic+
 
