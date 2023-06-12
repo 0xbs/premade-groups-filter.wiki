@@ -2,6 +2,11 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 4.0.0
+* Suitable filter options for the respective premade category
+* Dungeons: Checkboxes for current season dungeons
+* Live filtering of search results without refreshing the list
+
 ### Version 3.8.0
 * Bumped TOC
 * Added keywords asc (Aberrus), vp (Vortex Pinnacle), dfs2
