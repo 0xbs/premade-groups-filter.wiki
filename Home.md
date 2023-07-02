@@ -2,10 +2,15 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
-### Version 4.0.0
+### Version 4.0.x
 * Suitable filter options for the respective premade category
 * Dungeons: Checkboxes for current season dungeons
+* Dungeons: Partyfit, BL Fit and BR Fit
 * Live filtering of search results without refreshing the list
+* Update locales
+
+<details>
+<summary>Version 3</summary>
 
 ### Version 3.8.0
 * Bumped TOC
@@ -119,6 +124,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 * Improved styling of dialog
   * Removed lock button, window is unlocked by default and can be reset by right-clicking on it
 
+</details>
+<details>
+<summary>Version 2</summary>
+
 ### Version 2.9.2
 * Added new mythic plus dungeons
 * Added keywords `gd`, `id`, `lkara`/`lowr`, `ukara`/`uppr`, `sls4` (all season 4 dungeons)
@@ -225,6 +234,10 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 * Fixed LUA error in Raider.IO plugin
 * Improved Russian translation
 
+</details>
+<details>
+<summary>Version 1</summary>
+
 ### Version 1.38
 * Compatibility with new Raider.IO interface
 
@@ -276,3 +289,5 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ### Version 1.25
 * Added keywords `bod`/`daz` for Battle of Dazar'alor and `cs`/`cru` for Crucible of Storms
+
+</details>
