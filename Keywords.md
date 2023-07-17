@@ -242,6 +242,7 @@ the group listing is a better filter. It applies a server side filter instead of
 | `no`    | boolean | The Nokhud Offensive   |
 | `nt`    | boolean | Neltharus              |
 | `rlp`   | boolean | Ruby Life Pools        |
+| `doti`  | boolean | Dawn of the Infinite   |
 
 ## Shadowlands Season 4 Mythic+
 
