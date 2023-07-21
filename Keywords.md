@@ -232,17 +232,19 @@ the group listing is a better filter. It applies a server side filter instead of
 
 ## Dragonflight
 
-| Keyword | Type    | Dungeon                |
-|---------|---------|------------------------|
-| `aa`    | boolean | Algeth'ar Academy      |
-| `av`    | boolean | The Azure Vault        |
-| `bh`    | boolean | Brackenhide Hollow     |
-| `hoi`   | boolean | Halls of Infusion      |
-| `lot`   | boolean | Uldaman: Legacy of Tyr |
-| `no`    | boolean | The Nokhud Offensive   |
-| `nt`    | boolean | Neltharus              |
-| `rlp`   | boolean | Ruby Life Pools        |
-| `doti`  | boolean | Dawn of the Infinite   |
+| Keyword | Type    | Dungeon                                |
+|---------|---------|----------------------------------------|
+| `aa`    | boolean | Algeth'ar Academy                      |
+| `av`    | boolean | The Azure Vault                        |
+| `bh`    | boolean | Brackenhide Hollow                     |
+| `hoi`   | boolean | Halls of Infusion                      |
+| `lot`   | boolean | Uldaman: Legacy of Tyr                 |
+| `no`    | boolean | The Nokhud Offensive                   |
+| `nt`    | boolean | Neltharus                              |
+| `rlp`   | boolean | Ruby Life Pools                        |
+| `doti`  | boolean | Dawn of the Infinite                   |
+| `fall`  | boolean | Dawn of the Infinite: Galakrond's Fall |
+| `rise`  | boolean | Dawn of the Infinite: Murozond's Rise  |
 
 ## Shadowlands Season 4 Mythic+
 
