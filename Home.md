@@ -2,6 +2,11 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 4.2.x
+* Fix error message on rio*kills
+* New keywords `fall` and `rise` for Dawn of the Infinite M+ split dungeons
+* Bumped TOC for 10.1.7
+
 ### Version 4.1.x
 * New keyword `doti` for Dawn of the Infinite
 * Bumped TOC for 10.1.5
