@@ -4,7 +4,9 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ### Version 4.2.x
 * Fix error message on rio*kills
-* New keywords `fall` and `rise` for Dawn of the Infinite M+ split dungeons
+* Keywords rio*progress and rio*kills now always refer to the advertised dungeon
+* New dungeon keywords `fall`, `rise`, `eb` and `tott`
+* New raid keyword `atdh` for Amirdrassil
 * Bumped TOC for 10.1.7
 
 ### Version 4.1.x
