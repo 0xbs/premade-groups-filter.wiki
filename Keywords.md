@@ -195,12 +195,27 @@ the group listing is a better filter. It applies a server side filter instead of
 | `sfo`       | boolean | Shadowlands  | Sepulcher of the First Ones       |
 | `voti`      | boolean | Dragonflight | Vault of the Incarnates           |
 | `asc`       | boolean | Dragonflight | Aberrus, the Shadowed Crucible    |
+| `atdh`      | boolean | Dragonflight | Amirdrassil, the Dream's Hope     |
 
 
 # Dungeons
 
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
+
+## Dragonflight Season 3 Mythic+
+
+| Keyword | Type    | Dungeon                                |
+|---------|---------|----------------------------------------|
+| `fall`  | boolean | Dawn of the Infinite: Galakrond's Fall |
+| `rise`  | boolean | Dawn of the Infinite: Murozond's Rise  |
+| `wm`    | boolean | Waycrest Manor (Battle for Azeroth)    |
+| `ad`    | boolean | Atal'Dazar (Battle for Azeroth)        |
+| `dht`   | boolean | Darkheart Thicket (Legion)             |
+| `brh`   | boolean | Black Rook Hold (Legion)               |
+| `eb`    | boolean | The Everbloom (Warlords of Draenor)    |
+| `tott`  | boolean | Throne of the Tides (Cataclysm)        |
+| `dfs3`  | boolean | Any season 3 dungeon                   |
 
 ## Dragonflight Season 2 Mythic+
 
