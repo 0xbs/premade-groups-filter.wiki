@@ -2,6 +2,13 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 
 ## Change Log
 
+### Version 5.0.x
+* Supports Wrath and Retail game versions
+* Refactored and rewritten a lot of code
+* New default 'role' panel shown on quests or custom premade groups
+* Automatically adapts to the current M+ season
+* Bumped TOC for 10.2.0
+
 ### Version 4.2.x
 * Fix error message on rio*kills
 * Keywords rio*progress and rio*kills now always refer to the advertised dungeon
