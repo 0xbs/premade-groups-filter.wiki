@@ -33,8 +33,9 @@
 | `horde`                         | boolean | True if Horde group (leader is from faction Horde)                                                                                                                                    | `horde`                |
 | `alliance`                      | boolean | True if Alliance group (leader is from faction Alliance)                                                                                                                              | `alliance`             |
 | `crossfaction`                  | boolean | True if group allows players from the other faction (only Horde/Alliance checkbox not ticked)                                                                                         | `crossfaction`         |
-| `haslust` / `hasbl` / `hashero` | boolean | True if group has at least one class that provides Bloodlust/Heroism.                                                                                                                 | `haslust`              |
-| `hasbr`                         | boolean | True if group has at least one class that provides a battle rezz.                                                                                                                     | `haslust`              |
+| `haslust` / `hasbl` / `hashero` | boolean | True if group has at least one class that provides Bloodlust/Heroism.                                                                                                                 | `hasbl`                |
+| `hasbr`                         | boolean | True if group has at least one class that provides a battle rezz.                                                                                                                     | `hasbr`                |
+| `dispells`                      | integer | Number of dispels available.                                                                                                                                                          | `dispells >= 3`        |
 
 ## Playstyle
 Playstyle corresponds to the index in the goal dropdown when creating a new group and depends on the activity.
@@ -196,6 +197,20 @@ the group listing is a better filter. It applies a server side filter instead of
 | `voti`      | boolean | Dragonflight | Vault of the Incarnates           |
 | `asc`       | boolean | Dragonflight | Aberrus, the Shadowed Crucible    |
 | `atdh`      | boolean | Dragonflight | Amirdrassil, the Dream's Hope     |
+
+
+### Wrath
+
+| Keyword | Type    | Expansion | Raid                  |
+|---------|---------|-----------|-----------------------|
+| `ony`   | boolean | Wrath     | Onyxia's Lair         |
+| `naxx`  | boolean | Wrath     | Naxxramas             |
+| `os`    | boolean | Wrath     | The Obsidian Sanctum  |
+| `eoe`   | boolean | Wrath     | The Eye of Eternity   |
+| `voa`   | boolean | Wrath     | Vault of Archavon     |
+| `icc`   | boolean | Wrath     | Icecrown Citadel      |
+| `toc`   | boolean | Wrath     | Trial of the Crusader |
+| `rs`    | boolean | Wrath     | Ruby Sanctum          |
 
 
 # Dungeons
