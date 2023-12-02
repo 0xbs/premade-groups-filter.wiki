@@ -36,6 +36,10 @@
 | `haslust` / `hasbl` / `hashero` | boolean | True if group has at least one class that provides Bloodlust/Heroism.                                                                                                                 | `hasbl`                |
 | `hasbr`                         | boolean | True if group has at least one class that provides a battle rezz.                                                                                                                     | `hasbr`                |
 | `dispells`                      | integer | Number of dispels available.                                                                                                                                                          | `dispells >= 3`        |
+| `dreadful`                      | integer | Number of players on the dreadful tier token.                                                                                                                                         | `dreadful <= 5`        |
+| `mystic`                        | integer | Numb of players on the mystic tier token.                                                                                                                                             | `mystic <= 5`          |
+| `venerated`                     | integer | Number  of players on the venerated tier token.                                                                                                                                       | `venerated <= 5`       |
+| `zenith`                        | integer | Numb of players on the zenith tier token.                                                                                                                                             | `zenith <= 5`          |
 
 ## Playstyle
 Playstyle corresponds to the index in the goal dropdown when creating a new group and depends on the activity.
