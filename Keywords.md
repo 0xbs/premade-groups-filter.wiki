@@ -209,6 +209,7 @@ the group listing is a better filter. It applies a server side filter instead of
 |---------|---------|-----------|-----------------------|
 | `ony`   | boolean | Wrath     | Onyxia's Lair         |
 | `naxx`  | boolean | Wrath     | Naxxramas             |
+| `uld`   | boolean | Wrath     | Ulduar                |
 | `os`    | boolean | Wrath     | The Obsidian Sanctum  |
 | `eoe`   | boolean | Wrath     | The Eye of Eternity   |
 | `voa`   | boolean | Wrath     | Vault of Archavon     |
