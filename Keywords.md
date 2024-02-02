@@ -137,11 +137,11 @@ The following table shows the relation between tier, tierx, tier name and rating
 | `tanks`       | integer | Current number of tanks in the group                                                                | `tanks == 0`       |
 | `heals`       | integer | Current number of heals in the group                                                                | `heals >= 1`       |
 | `dps`         | integer | Current number of damage dealers in the group                                                       | `dps < 3`          |
-| `melees` [^1] | integer | Number of possible melee DPS players in the group.                                                  | `melees < 3`       |
-| `ranged` [^1] | integer | Number of possible ranged DPS players in the group                                                  | `ranged < 3`       |
+| `melees` <sup>1</sup> | integer | Number of melee DPS players in the group.                                                  | `melees < 3`       |
+| `ranged` <sup>1</sup> | integer | Number of ranged DPS players in the group                                                  | `ranged < 3`       |
 | `maxplayers`  | integer | Maximum number of players that can be in a group or raid for this activity as specified by Blizzard | `maxplayers == 40` |
 
-[^1]: For the wrath version of this addon, there are two additional keywords `ranged_strict` and `melee_strict`,
+<sup>1</sup> For the wrath version of this addon, there are two additional keywords `ranged_strict` and `melee_strict`,
   which exclude hunters, druids and shamans as real specialization do not yet exist, and thus we can only detect
   ranged vs melee based on class and role, which is ambigous for said classes. On retail both keywords are the same.
 
@@ -188,7 +188,7 @@ The following table shows the relation between tier, tierx, tier name and rating
 > [!NOTE]
 > Specialization keywords are only available in the retail version of the addon.
 
-You can filter for specializations by using e.g. `vengeance_demonhunters <= 2` to show only grouos with
+You can filter for specializations by using e.g. `vengeance_demonhunters <= 2` to show only groups with
 less than or equal two Vengeance Demon Hunters. This works for any type of premade group (dungeon, raid, PvP, ...)
 even if the tooltip does not list the specializations.
 
