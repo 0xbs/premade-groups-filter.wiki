@@ -130,38 +130,112 @@ The following table shows the relation between tier, tierx, tier name and rating
 
 # Members
 
-| Keyword                          | Type    | Description                                                                                                                                  | Example              |
-|----------------------------------|---------|----------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
-| `members`                        | integer | Current number of group members                                                                                                              | `members >= 2`       |
-| `friends`                        | integer | Current number of Battle.net friends, character friends and guild mates in the group                                                         | `friends > 0`        |
-| `tanks`                          | integer | Current number of tanks in the group                                                                                                         | `tanks == 0`         |
-| `heals`                          | integer | Current number of heals in the group                                                                                                         | `heals >= 1`         |
-| `dps`                            | integer | Current number of damage dealers in the group                                                                                                | `dps < 3`            |
-| `melees`                         | integer | Number of possible melee DPS players in the group                                                                                            | `melees < 3`         |
-| `melees_strict`                  | integer | Number of melee DPS players in the group, exlcuding hunters, druids and shamans as it is not possible to detect if they are ranged or melee  | `melees_strict < 3`  |
-| `ranged`                         | integer | Number of possible ranged DPS players in the group                                                                                           | `ranged < 3`         |
-| `ranged_strict`                  | integer | Number of ranged DPS players in the group, exlcuding hunters, druids and shamans as it is not possible to detect if they are ranged or melee | `ranged_strict < 3`  |
-| `plate`                          | integer | Number of players with plate armor in the group                                                                                              | `plate < 3`          |
-| `mail`                           | integer | Number of players with mail armor in the group                                                                                               | `mail < 3`           |
-| `leather`                        | integer | Number of players with leather armor in the group                                                                                            | `leather == 1`       |
-| `cloth`                          | integer | Number of players with cloth armor in the group                                                                                              | `cloth >= 2`         |
-| `maxplayers`                     | integer | Maximum number of players that can be in a group or raid for this activity as specified by Blizzard                                          | `maxplayers == 40`   |
-| `deathknights`                   | integer | Current number of deathknights in the group                                                                                                  | `deathknights == 0`  |
-| `demonhunters`                   | integer | Current number of demonhunters in the group                                                                                                  | `demonhunters == 0`  |
-| `druids`                         | integer | Current number of druids in the group                                                                                                        | `druids == 0`        |
-| `evokers`                        | integer | Current number of evokers in the group                                                                                                       | `evokers == 0`       |
-| `hunters`                        | integer | Current number of hunters in the group                                                                                                       | `hunters == 0`       |
-| `mages`                          | integer | Current number of mages in the group                                                                                                         | `mages == 0`         |
-| `monks`                          | integer | Current number of monks in the group                                                                                                         | `monks == 0`         |
-| `paladins`                       | integer | Current number of paladins in the group                                                                                                      | `paladins == 0`      |
-| `priests`                        | integer | Current number of priests in the group                                                                                                       | `priests == 0`       |
-| `rogues`                         | integer | Current number of rogues in the group                                                                                                        | `rogues == 0`        |
-| `shamans`                        | integer | Current number of shamans in the group                                                                                                       | `shamans == 0`       |
-| `warlocks`                       | integer | Current number of warlocks in the group                                                                                                      | `warlocks == 0`      |
-| `warriors`                       | integer | Current number of warriors in the group                                                                                                      | `warriors == 0`      |
-| `paladin_dps or dps_paladins`    | integer | Current number of paladins with damage dealer role in the group. Also works for all other classes.                                           | `dps_paladins == 0`  |
-| `paladin_heals or heal_paladins` | integer | Current number of paladins with healer role in the group. Also works for all other classes.                                                  | `paladin_heals == 0` |
-| `paladin_tanks or tank_paladins` | integer | Current number of paladins with protection role in the group. Also works for all other classes.                                              | `paladin_tanks == 0` |
+| Keyword       | Type    | Description                                                                                         | Example            |
+|---------------|---------|-----------------------------------------------------------------------------------------------------|--------------------|
+| `members`     | integer | Current number of group members                                                                     | `members >= 2`     |
+| `friends`     | integer | Current number of Battle.net friends, character friends and guild mates in the group                | `friends > 0`      |
+| `tanks`       | integer | Current number of tanks in the group                                                                | `tanks == 0`       |
+| `heals`       | integer | Current number of heals in the group                                                                | `heals >= 1`       |
+| `dps`         | integer | Current number of damage dealers in the group                                                       | `dps < 3`          |
+| `melees` [^1] | integer | Number of possible melee DPS players in the group.                                                  | `melees < 3`       |
+| `ranged` [^1] | integer | Number of possible ranged DPS players in the group                                                  | `ranged < 3`       |
+| `maxplayers`  | integer | Maximum number of players that can be in a group or raid for this activity as specified by Blizzard | `maxplayers == 40` |
+
+[^1]: For the wrath version of this addon, there are two additional keywords `ranged_strict` and `melee_strict`,
+  which exclude hunters, druids and shamans as real specialization do not yet exist, and thus we can only detect
+  ranged vs melee based on class and role, which is ambigous for said classes. On retail both keywords are the same.
+
+
+## Armor
+
+| Keyword                          | Type    | Description                                                                                         | Example              |
+|----------------------------------|---------|-----------------------------------------------------------------------------------------------------|----------------------|
+| `plate`                          | integer | Number of players with plate armor in the group                                                     | `plate < 3`          |
+| `mail`                           | integer | Number of players with mail armor in the group                                                      | `mail < 3`           |
+| `leather`                        | integer | Number of players with leather armor in the group                                                   | `leather == 1`       |
+| `cloth`                          | integer | Number of players with cloth armor in the group                                                     | `cloth >= 2`         |
+
+## Classes
+
+| Keyword                          | Type    | Description                                 | Example             |
+|----------------------------------|---------|---------------------------------------------|---------------------|
+| `deathknights`                   | integer | Current number of deathknights in the group | `deathknights == 0` |
+| `demonhunters`                   | integer | Current number of demonhunters in the group | `demonhunters <= 4` |
+| `druids`                         | integer | Current number of druids in the group       | `druids == 0`       |
+| `evokers`                        | integer | Current number of evokers in the group      | `evokers == 1`      |
+| `hunters`                        | integer | Current number of hunters in the group      | `hunters == 0`      |
+| `mages`                          | integer | Current number of mages in the group        | `mages == 0`        |
+| `monks`                          | integer | Current number of monks in the group        | `monks == 0`        |
+| `paladins`                       | integer | Current number of paladins in the group     | `paladins == 0`     |
+| `priests`                        | integer | Current number of priests in the group      | `priests == 0`      |
+| `rogues`                         | integer | Current number of rogues in the group       | `rogues == 0`       |
+| `shamans`                        | integer | Current number of shamans in the group      | `shamans > 2`       |
+| `warlocks`                       | integer | Current number of warlocks in the group     | `warlocks == 0`     |
+| `warriors`                       | integer | Current number of warriors in the group     | `warriors == 0`     |
+
+## Class Roles
+
+| Keyword                                  | Type    | Description                                                                                          | Example                  |
+|------------------------------------------|---------|------------------------------------------------------------------------------------------------------|--------------------------|
+| `paladin_dps`, `dps_paladins`            | integer | Current number of paladins with damage dealer role in the group. Also works for all other classes.   | `dps_paladins == 0`      |
+| `paladin_heals`, `heal_paladins`         | integer | Current number of paladins with healer role in the group. Also works for all other classes.          | `paladin_heals == 0`     |
+| `paladin_tanks`, `tank_paladins`         | integer | Current number of paladins with protection role in the group. Also works for all other classes.      | `paladin_tanks == 0`     |
+| `deathknight_tanks`, `tank_deathknights` | integer | Current number of death knights with protection role in the group. Also works for all other classes. | `deathknight_tanks <= 2` |
+| `<class>_<role>s`, `<role>_<class>s`     | integer | Current number of <class> with <role> role in the group.                                             |                          |
+
+## Specializations
+
+> [!NOTE]
+> Specialization keywords are only available in the retail version of the addon.
+
+You can filter for specializations by using e.g. `vengeance_demonhunters <= 2` to show only grouos with
+less than or equal two Vengeance Demon Hunters. This works for any type of premade group (dungeon, raid, PvP, ...)
+even if the tooltip does not list the specializations.
+
+To remove groups with Augmentation Evokers, use `augs == 0`.
+
+| Keyword                        | Type    | Description                                    |
+|--------------------------------|---------|------------------------------------------------|
+| `blood_deathknights`           | integer | Number of Blood Deathknights in the group.     |
+| `frost_deathknights`           | integer | Number of Frost Deathknights in the group.     |
+| `unholy_deathknights`          | integer | Number of Unholy Deathknights in the group.    |
+| `havoc_demonhunters`           | integer | Number of Havoc Demonhunters in the group.     |
+| `vengeance_demonhunters`       | integer | Number of Vengeance Demonhunters in the group. |
+| `balance_druids`               | integer | Number of Balance Druids in the group.         |
+| `feral_druids`                 | integer | Number of Feral Druids in the group.           |
+| `guardian_druids`              | integer | Number of Guardian Druids in the group.        |
+| `restoration_druids`           | integer | Number of Restoration Druids in the group.     |
+| `devastation_evokers`          | integer | Number of Devastation Evokers in the group.    |
+| `preservation_evokers`         | integer | Number of Preservation Evokers in the group.   |
+| `augmentation_evokers`, `augs` | integer | Number of Augmentation Evokers in the group.   |
+| `beastmastery_hunters`         | integer | Number of Beastmastery Hunters in the group.   |
+| `marksmanship_hunters`         | integer | Number of Marksmanship Hunters in the group.   |
+| `survival_hunters`             | integer | Number of Survival Hunters in the group.       |
+| `holy_paladins`                | integer | Number of Holy Paladins in the group.          |
+| `protection_paladins`          | integer | Number of Protection Paladins in the group.    |
+| `retribution_paladins`         | integer | Number of Retribution Paladins in the group.   |
+| `discipline_priests`, `discs`  | integer | Number of Discipline Priests in the group.     |
+| `holy_priests`                 | integer | Number of Holy Priests in the group.           |
+| `shadow_priests`               | integer | Number of Shadow Priests in the group.         |
+| `arcane_mages`                 | integer | Number of Arcane Mages in the group.           |
+| `fire_mages`                   | integer | Number of Fire Mages in the group.             |
+| `frost_mages`                  | integer | Number of Frost Mages in the group.            |
+| `brewmaster_monks`             | integer | Number of Brewmaster Monks in the group.       |
+| `windwalker_monks`             | integer | Number of Windwalker Monks in the group.       |
+| `mistweaver_monks`             | integer | Number of Mistweaver Monks in the group.       |
+| `assassination_rogues`         | integer | Number of Assassination Rogues in the group.   |
+| `outlaw_rogues`                | integer | Number of Outlaw Rogues in the group.          |
+| `subtlety_rogues`              | integer | Number of Subtlety Rogues in the group.        |
+| `elemental_shamans`            | integer | Number of Elemental Shamans in the group.      |
+| `enhancement_shamans`          | integer | Number of Enhancement Shamans in the group.    |
+| `restoration_shamans`          | integer | Number of Restoration Shamans in the group.    |
+| `affliction_warlocks`          | integer | Number of Affliction Warlocks in the group.    |
+| `demonology_warlocks`          | integer | Number of Demonology Warlocks in the group.    |
+| `destruction_warlocks`         | integer | Number of Destruction Warlocks in the group.   |
+| `arms_warriors`                | integer | Number of Arms Warriors in the group.          |
+| `fury_warriors`                | integer | Number of Fury Warriors in the group.          |
+| `protection_warriors`          | integer | Number of Protection Warriors in the group.    |
+
 
 # Difficulty
 
