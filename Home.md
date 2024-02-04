@@ -1,4 +1,9 @@
-Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequently asked questions|FAQ]] or the [[full list of keywords|Keywords]].
+**Welcome to the Premade Groups Filter Wiki!**
+
+* :question: [[Frequently asked questions|FAQ]]
+* :bookmark_tabs: [[Full list of keywords|Keywords]]
+* :bulb: [[Examples|Examples]]
+* :dizzy_face: [[Troubleshooting|Troubleshooting]]
 
 ## Change Log
 
@@ -24,7 +29,7 @@ Welcome to the Premade Groups Filter Wiki. Please have a look at the [[frequentl
 * Bumped TOC for 10.2.0
 
 <details>
-<summary>Version 3</summary>
+<summary>Version 4</summary>
 
 **Version 4.2.x**
 * Fix error message on rio*kills
