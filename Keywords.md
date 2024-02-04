@@ -1,3 +1,7 @@
+> [!NOTE]
+> Many keywords only work in the retail version of this addon, for example specializations, ratings, warmode or mythic.
+> All keywords marked with <sup>R</sup> or within a section marked with <sup>R</sup> are retail-only.
+
 # Names
 
 | Keyword        | Type   | Description                                                                       | Example                              |
@@ -8,40 +12,36 @@
 
 # Properties
 
-| Keyword                         | Type    | Description                                                                                                                                                                           | Example                |
-|---------------------------------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
-| `age`                           | integer | Age of the group listing in minutes, rounded to the next smaller integer (floored)                                                                                                    | `age <= 5`             |
-| `agesecs`                       | integer | Age of the group listing in seconds                                                                                                                                                   | `agesecs <= 5`         |
-| `ilvl`                          | integer | Required minimum PvE or PvP item level (depending on activity) as specified by the group leader                                                                                       | `ilvl >= 370`          |
-| `suggestedilvl`                 | integer | Suggested item level for this activity as specified by Blizzard                                                                                                                       | `suggestedilvl >= 400` |
-| `minlvl`                        | integer | Minimum character level (not item level) needed for this activity as specified by Blizzard                                                                                            | `minlvl >= 110`        |
-| `hlvl`                          | integer | Required minimum honor level as specified by the group leader                                                                                                                         | `hlvl == 0`            |
-| `myrealm`                       | boolean | True if the leader of the group is from my realm. Does not work for new groups.                                                                                                       | `mythic`               |
-| `voice`                         | boolean | True if the group has voice chat, i.e. the voice chat string is not empty. Also see the voicechat keyword.                                                                            | `voice`                |
-| `autoinv`                       | boolean | True if the group automatically accepts invites.                                                                                                                                      | `autoinv`              |
-| `declined` / `harddeclined`     | boolean | True if the group hard-declined you previously, i.e. group leader clicked the X right to your name in the application list.                                                           | `not declined`         |
-| `softdeclined`                  | boolean | True if the group soft-declined you previously, i.e. your application timed out or group was delisted and listed again.                                                               | `not softdeclined`     |
-| `partyfit`                      | boolean | True if there are spots in the group for all of your party member roles. Also works if you are alone.                                                                                 | `partyfit`             |
-| `blfit`                         | boolean | True if somebody in the group has bloodlust/heroism, or somebody in my party has bloodlust, or after joining, there is still an open dps or healer slot. Also works if you are alone. | `blfit`                |
-| `brfit`                         | boolean | True if somebody in the group has battle rezz, or somebody in my party has battle rezz, or after joining, there is still an open slot. Also works if you are alone.                   | `brfit`                |
-| `warmode`                       | boolean | True if the dungeon leader has warmode enabled.                                                                                                                                       | `not warmode`          |
-| `playstyle`                     | integer | Playstyle enumeration, see table below for detailed meaning per activity.                                                                                                             | `playstyle == 3`       |
-| `earnconq`                      | boolean | Equivalent to `playstyle == 1`, see table below for detailed meaning per activity.                                                                                                    | `earnconq`             |
-| `learning`                      | boolean | Equivalent to `playstyle == 2`, see table below for detailed meaning per activity.                                                                                                    | `learning`             |
-| `beattimer`                     | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `beattimer`            |
-| `push`                          | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `push`                 |
-| `horde`                         | boolean | True if Horde group (leader is from faction Horde)                                                                                                                                    | `horde`                |
-| `alliance`                      | boolean | True if Alliance group (leader is from faction Alliance)                                                                                                                              | `alliance`             |
-| `crossfaction`                  | boolean | True if group allows players from the other faction (only Horde/Alliance checkbox not ticked)                                                                                         | `crossfaction`         |
-| `haslust` / `hasbl` / `hashero` | boolean | True if group has at least one class that provides Bloodlust/Heroism.                                                                                                                 | `hasbl`                |
-| `hasbr`                         | boolean | True if group has at least one class that provides a battle rezz.                                                                                                                     | `hasbr`                |
-| `dispells`                      | integer | Number of dispels available.                                                                                                                                                          | `dispells >= 3`        |
-| `dreadful`                      | integer | Number of players on the dreadful tier token.                                                                                                                                         | `dreadful <= 5`        |
-| `mystic`                        | integer | Numb of players on the mystic tier token.                                                                                                                                             | `mystic <= 5`          |
-| `venerated`                     | integer | Number  of players on the venerated tier token.                                                                                                                                       | `venerated <= 5`       |
-| `zenith`                        | integer | Numb of players on the zenith tier token.                                                                                                                                             | `zenith <= 5`          |
+| Keyword                     | Type    | Description                                                                                                                                                                           | Example                |
+|-----------------------------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
+| `age`                       | integer | Age of the group listing in minutes, rounded to the next smaller integer (floored)                                                                                                    | `age <= 5`             |
+| `agesecs`                   | integer | Age of the group listing in seconds                                                                                                                                                   | `agesecs <= 5`         |
+| `ilvl`                      | integer | Required minimum PvE or PvP item level (depending on activity) as specified by the group leader                                                                                       | `ilvl >= 370`          |
+| `suggestedilvl`             | integer | Suggested item level for this activity as specified by Blizzard                                                                                                                       | `suggestedilvl >= 400` |
+| `minlvl`                    | integer | Minimum character level (not item level) needed for this activity as specified by Blizzard                                                                                            | `minlvl >= 110`        |
+| `hlvl`                      | integer | Required minimum honor level as specified by the group leader                                                                                                                         | `hlvl == 0`            |
+| `myrealm`                   | boolean | True if the leader of the group is from my realm. Does not work for new groups.                                                                                                       | `mythic`               |
+| `voice`                     | boolean | True if the group has voice chat, i.e. the voice chat string is not empty. Also see the voicechat keyword.                                                                            | `voice`                |
+| `autoinv`                   | boolean | True if the group automatically accepts invites.                                                                                                                                      | `autoinv`              |
+| `declined` / `harddeclined` | boolean | True if the group hard-declined you previously, i.e. group leader clicked the X right to your name in the application list.                                                           | `not declined`         |
+| `softdeclined`              | boolean | True if the group soft-declined you previously, i.e. your application timed out or group was delisted and listed again.                                                               | `not softdeclined`     |
+| `partyfit` <sup>R</sup>     | boolean | True if there are spots in the group for all of your party member roles. Also works if you are alone.                                                                                 | `partyfit`             |
+| `blfit` <sup>R</sup>        | boolean | True if somebody in the group has bloodlust/heroism, or somebody in my party has bloodlust, or after joining, there is still an open dps or healer slot. Also works if you are alone. | `blfit`                |
+| `brfit` <sup>R</sup>        | boolean | True if somebody in the group has battle rezz, or somebody in my party has battle rezz, or after joining, there is still an open slot. Also works if you are alone.                   | `brfit`                |
+| `warmode` <sup>R</sup>      | boolean | True if the dungeon leader has warmode enabled.                                                                                                                                       | `not warmode`          |
+| `playstyle` <sup>R</sup>    | integer | Playstyle enumeration, see table below for detailed meaning per activity.                                                                                                             | `playstyle == 3`       |
+| `earnconq` <sup>R</sup>     | boolean | Equivalent to `playstyle == 1`, see table below for detailed meaning per activity.                                                                                                    | `earnconq`             |
+| `learning` <sup>R</sup>     | boolean | Equivalent to `playstyle == 2`, see table below for detailed meaning per activity.                                                                                                    | `learning`             |
+| `beattimer` <sup>R</sup>    | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `beattimer`            |
+| `push` <sup>R</sup>         | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `push`                 |
+| `horde` <sup>R</sup>        | boolean | True if Horde group (leader is from faction Horde)                                                                                                                                    | `horde`                |
+| `alliance` <sup>R</sup>     | boolean | True if Alliance group (leader is from faction Alliance)                                                                                                                              | `alliance`             |
+| `crossfaction` <sup>R</sup> | boolean | True if group allows players from the other faction (only Horde/Alliance checkbox not ticked)                                                                                         | `crossfaction`         |
+| `hasbl` <sup>R</sup>        | boolean | True if group has at least one class that provides Bloodlust/Heroism.ou may also use `haslust` or `hashero`.                                                                          | `hasbl`                |
+| `hasbr` <sup>R</sup>        | boolean | True if group has at least one class that provides a battle rezz.                                                                                                                     | `hasbr`                |
+| `dispells` <sup>R</sup>     | integer | Number of dispels available.                                                                                                                                                          | `dispells >= 3`        |
 
-## Playstyle
+## Playstyle <sup>R</sup>
 Playstyle corresponds to the index in the goal dropdown when creating a new group and depends on the activity.
 
 | `playstyle` | Dungeon    | Raids                | PvP             |
@@ -76,7 +76,7 @@ in the tyrannical week and 50 in the fortified week, your total rating (`mydunge
 | `myavgdungeonrating`    | number | Mean of current player's score of all mythic plus dungeons.                                                  |
 | `mymediandungeonrating` | number | Median of current player's score of all mythic plus dungeons.                                                |
 
-# Rating
+# Rating <sup>R</sup>
 The ratings in this section are about the group leader and not about you.
 
 ## PvE/Mythic+
@@ -130,16 +130,16 @@ The following table shows the relation between tier, tierx, tier name and rating
 
 # Members
 
-| Keyword       | Type    | Description                                                                                         | Example            |
-|---------------|---------|-----------------------------------------------------------------------------------------------------|--------------------|
-| `members`     | integer | Current number of group members                                                                     | `members >= 2`     |
-| `friends`     | integer | Current number of Battle.net friends, character friends and guild mates in the group                | `friends > 0`      |
-| `tanks`       | integer | Current number of tanks in the group                                                                | `tanks == 0`       |
-| `heals`       | integer | Current number of heals in the group                                                                | `heals >= 1`       |
-| `dps`         | integer | Current number of damage dealers in the group                                                       | `dps < 3`          |
-| `melees` <sup>1</sup> | integer | Number of melee DPS players in the group.                                                  | `melees < 3`       |
-| `ranged` <sup>1</sup> | integer | Number of ranged DPS players in the group                                                  | `ranged < 3`       |
-| `maxplayers`  | integer | Maximum number of players that can be in a group or raid for this activity as specified by Blizzard | `maxplayers == 40` |
+| Keyword               | Type    | Description                                                                                         | Example            |
+|-----------------------|---------|-----------------------------------------------------------------------------------------------------|--------------------|
+| `members`             | integer | Current number of group members                                                                     | `members >= 2`     |
+| `friends`             | integer | Current number of Battle.net friends, character friends and guild mates in the group                | `friends > 0`      |
+| `tanks`               | integer | Current number of tanks in the group                                                                | `tanks == 0`       |
+| `heals`               | integer | Current number of heals in the group                                                                | `heals >= 1`       |
+| `dps`                 | integer | Current number of damage dealers in the group                                                       | `dps < 3`          |
+| `melees` <sup>1</sup> | integer | Number of melee DPS players in the group.                                                           | `melees < 3`       |
+| `ranged` <sup>1</sup> | integer | Number of ranged DPS players in the group                                                           | `ranged < 3`       |
+| `maxplayers`          | integer | Maximum number of players that can be in a group or raid for this activity as specified by Blizzard | `maxplayers == 40` |
 
 <sup>1</sup> For the wrath version of this addon, there are two additional keywords `ranged_strict` and `melee_strict`,
   which exclude hunters, druids and shamans as real specialization do not yet exist, and thus we can only detect
@@ -154,6 +154,16 @@ The following table shows the relation between tier, tierx, tier name and rating
 | `mail`                           | integer | Number of players with mail armor in the group                                                      | `mail < 3`           |
 | `leather`                        | integer | Number of players with leather armor in the group                                                   | `leather == 1`       |
 | `cloth`                          | integer | Number of players with cloth armor in the group                                                     | `cloth >= 2`         |
+
+## Tier Token <sup>R</sup>
+
+| Keyword     | Type    | Description                                     | Example          |
+|-------------|---------|-------------------------------------------------|------------------|
+| `dreadful`  | integer | Number of players on the dreadful tier token.   | `dreadful <= 5`  |
+| `mystic`    | integer | Numb of players on the mystic tier token.       | `mystic <= 5`    |
+| `venerated` | integer | Number  of players on the venerated tier token. | `venerated <= 5` |
+| `zenith`    | integer | Numb of players on the zenith tier token.       | `zenith <= 5`    |
+
 
 ## Classes
 
@@ -183,10 +193,7 @@ The following table shows the relation between tier, tierx, tier name and rating
 | `deathknight_tanks`, `tank_deathknights` | integer | Current number of death knights with protection role in the group. Also works for all other classes. | `deathknight_tanks <= 2` |
 | `<class>_<role>s`, `<role>_<class>s`     | integer | Current number of <class> with <role> role in the group.                                             |                          |
 
-## Specializations
-
-> [!NOTE]
-> Specialization keywords are only available in the retail version of the addon.
+## Specializations <sup>R</sup>
 
 You can filter for specializations by using e.g. `vengeance_demonhunters <= 2` to show only groups with
 less than or equal two Vengeance Demon Hunters. This works for any type of premade group (dungeon, raid, PvP, ...)
@@ -426,7 +433,7 @@ Filter by dungeons and raids of a specific expansion.
 | `sl`     | boolean | Shadowlands         |
 | `df`     | boolean | Dragonflight        |
 
-# [Premade Regions](https://github.com/0xbs/premade-regions)
+# [Premade Regions](https://github.com/0xbs/premade-regions) <sup>R</sup>
 
 | Keyword        | Type    | Description                                                                         |
 |----------------|---------|-------------------------------------------------------------------------------------|
