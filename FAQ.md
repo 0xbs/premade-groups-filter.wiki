@@ -1,9 +1,11 @@
-### Automatic group titles do no longer work
-Automatic groups titles are disabled by PGF in order to fix issue [#64](https://github.com/0xbs/premade-groups-filter/issues/64)
-and to prevent your chat from being spammed with Lua errors:
-"AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'".
-Ultimately only Blizzard can fix this by unprotecting `GetPlaystyleString()`.
-Also see [Stanzilla/WoWUIBugs#195](https://github.com/Stanzilla/WoWUIBugs/issues/195).
+### How can I filter by mythic+ key level or show only keys which upgrade my rating?
+The only source for the key level is the group name, which is protected and cannot be read or filtered by addons.
+However, Blizzard's default search bar above the group listing does allow some kind of filtering:
+
+* Entering `7` or `+7` will search for groups with plus/minus 1 key level, i.e. 6, 7, 8
+* Entering `6 7 8` or `7-7` will search for groups with 7 only
+* Entering `7 8` or `7-8` will search for groups with +7 or +8
+* Entering `academy 7` will search for *Algeth'ar Academy* keystone levels 6, 7, 8
 
 
 ### Report advertisement shows the report dialog instead of directly reporting the group
@@ -13,6 +15,14 @@ Filtering the group list taints the list itself, causing an error when trying to
 To resolve this issue, _Report Advertisement_ now does the same as _Report Group_ and shows the reporting dialog.
 Please select reason "Inappropriate Communication" and detail "Advertisement" to get exactly the same functionality.
 Also see [Stanzilla/WoWUIBugs#237](https://github.com/Stanzilla/WoWUIBugs/issues/237).
+
+
+### Automatic group titles do no longer work
+Automatic groups titles are disabled by PGF in order to fix issue [#64](https://github.com/0xbs/premade-groups-filter/issues/64)
+and to prevent your chat from being spammed with Lua errors:
+"AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'".
+Ultimately only Blizzard can fix this by unprotecting `GetPlaystyleString()`.
+Also see [Stanzilla/WoWUIBugs#195](https://github.com/Stanzilla/WoWUIBugs/issues/195).
 
 
 ### Message "Will not apply fix for 'Interface action failed because of an AddOn' ..." on login
@@ -44,16 +54,6 @@ and cannot longer be evaluated by any addon.
 
 For removing spam groups, expressions `age < 5` (group is less than 5 min old) and `members >= 2` have been proven
 effective, as spammers are usually alone and keep the entry up for a long time.
-
-
-### How can I filter by mythic+ key level?
-The only source for the key level is the group name, which cannot be read or filtered by addons (see above). However, 
-Blizzard's default search bar above the group listing does allow some kind of filtering:
-
-* Entering `7` or `+7` will search for groups with plus/minus 1 key level, i.e. 6, 7, 8
-* Entering `6 7 8` or `7-7` will search for groups with 7 only
-* Entering `7 8` or `7-8` will search for groups with +7 or +8
-* Entering `academy 7` will search for *Algeth'ar Academy* keystone levels 6, 7, 8
 
 
 ### How can I search for specific dungeons?
