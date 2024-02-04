@@ -1,6 +1,6 @@
-**Welcome to the Premade Groups Filter Wiki!**
+Welcome to the Premade Groups Filter Wiki!
 
-* :question: [[Frequently asked questions|FAQ]]
+* :question: [[Frequently Asked Questions|FAQ]]
 * :bookmark_tabs: [[Full list of keywords|Keywords]]
 * :bulb: [[Examples|Examples]]
 * :dizzy_face: [[Troubleshooting|Troubleshooting]]
