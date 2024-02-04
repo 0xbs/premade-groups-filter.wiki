@@ -1,5 +1,10 @@
 ## Filtering
 
+Groups without augmentation evokers:
+```lua
+augs == 0
+```
+---
 Groups that still have a place for my role (and the roles of my party members) and a leader with a mythic+ rating of at least 1500:
 ```lua
 partyfit and mprating >= 1500
