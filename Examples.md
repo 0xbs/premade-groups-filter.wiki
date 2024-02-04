@@ -1,6 +1,6 @@
 ## Filtering
 
-Groups without augmentation evokers:
+Groups without augmentation evokers (assuming you are playing augmentation):
 ```lua
 augs == 0
 ```
@@ -24,6 +24,11 @@ Groups that match your or your party's role and did not previously hard- or soft
 ```lua
 partyfit and not ( declined or softdeclined )
 -- equivalent: partyfit and not declined and not softdeclined
+```
+---
+Groups that do not yet have Bloodlust/Heroism (assuming you are a mage or shaman):
+```lua
+not hasbl
 ```
 ---
 Raider.io rating of current, last season, main char or main char last season is at least 1000 (requires addon Raider.io to be installed; see [Raider.io Keywords](https://github.com/0xbs/premade-groups-filter/wiki/Keywords#raiderio)):
