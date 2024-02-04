@@ -1,6 +1,6 @@
 > [!NOTE]
-> Many keywords only work in the retail version of this addon, for example specializations, ratings, warmode or mythic.
-> All keywords marked with <sup>R</sup> or within a section marked with <sup>R</sup> are retail-only.
+> Many keywords only work in the retail version of this addon, for example
+> partyfit, specializations, ratings, playstyles, warmode or mythic.
 
 # Names
 
@@ -25,23 +25,31 @@
 | `autoinv`                   | boolean | True if the group automatically accepts invites.                                                                                                                                      | `autoinv`              |
 | `declined` / `harddeclined` | boolean | True if the group hard-declined you previously, i.e. group leader clicked the X right to your name in the application list.                                                           | `not declined`         |
 | `softdeclined`              | boolean | True if the group soft-declined you previously, i.e. your application timed out or group was delisted and listed again.                                                               | `not softdeclined`     |
-| `partyfit` <sup>R</sup>     | boolean | True if there are spots in the group for all of your party member roles. Also works if you are alone.                                                                                 | `partyfit`             |
-| `blfit` <sup>R</sup>        | boolean | True if somebody in the group has bloodlust/heroism, or somebody in my party has bloodlust, or after joining, there is still an open dps or healer slot. Also works if you are alone. | `blfit`                |
-| `brfit` <sup>R</sup>        | boolean | True if somebody in the group has battle rezz, or somebody in my party has battle rezz, or after joining, there is still an open slot. Also works if you are alone.                   | `brfit`                |
-| `warmode` <sup>R</sup>      | boolean | True if the dungeon leader has warmode enabled.                                                                                                                                       | `not warmode`          |
-| `playstyle` <sup>R</sup>    | integer | Playstyle enumeration, see table below for detailed meaning per activity.                                                                                                             | `playstyle == 3`       |
-| `earnconq` <sup>R</sup>     | boolean | Equivalent to `playstyle == 1`, see table below for detailed meaning per activity.                                                                                                    | `earnconq`             |
-| `learning` <sup>R</sup>     | boolean | Equivalent to `playstyle == 2`, see table below for detailed meaning per activity.                                                                                                    | `learning`             |
-| `beattimer` <sup>R</sup>    | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `beattimer`            |
-| `push` <sup>R</sup>         | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `push`                 |
-| `horde` <sup>R</sup>        | boolean | True if Horde group (leader is from faction Horde)                                                                                                                                    | `horde`                |
-| `alliance` <sup>R</sup>     | boolean | True if Alliance group (leader is from faction Alliance)                                                                                                                              | `alliance`             |
-| `crossfaction` <sup>R</sup> | boolean | True if group allows players from the other faction (only Horde/Alliance checkbox not ticked)                                                                                         | `crossfaction`         |
-| `hasbl` <sup>R</sup>        | boolean | True if group has at least one class that provides Bloodlust/Heroism.ou may also use `haslust` or `hashero`.                                                                          | `hasbl`                |
-| `hasbr` <sup>R</sup>        | boolean | True if group has at least one class that provides a battle rezz.                                                                                                                     | `hasbr`                |
-| `dispells` <sup>R</sup>     | integer | Number of dispels available.                                                                                                                                                          | `dispells >= 3`        |
 
-## Playstyle <sup>R</sup>
+:information_source: **Following keywords require Retail**
+
+| Keyword                     | Type    | Description                                                                                                                                                                           | Example                |
+|-----------------------------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
+| `partyfit`                  | boolean | True if there are spots in the group for all of your party member roles. Also works if you are alone.                                                                                 | `partyfit`             |
+| `blfit`                     | boolean | True if somebody in the group has bloodlust/heroism, or somebody in my party has bloodlust, or after joining, there is still an open dps or healer slot. Also works if you are alone. | `blfit`                |
+| `brfit`                     | boolean | True if somebody in the group has battle rezz, or somebody in my party has battle rezz, or after joining, there is still an open slot. Also works if you are alone.                   | `brfit`                |
+| `warmode`                   | boolean | True if the dungeon leader has warmode enabled.                                                                                                                                       | `not warmode`          |
+| `playstyle`                 | integer | Playstyle enumeration, see table below for detailed meaning per activity.                                                                                                             | `playstyle == 3`       |
+| `earnconq`                  | boolean | Equivalent to `playstyle == 1`, see table below for detailed meaning per activity.                                                                                                    | `earnconq`             |
+| `learning`                  | boolean | Equivalent to `playstyle == 2`, see table below for detailed meaning per activity.                                                                                                    | `learning`             |
+| `beattimer`                 | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `beattimer`            |
+| `push`                      | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `push`                 |
+| `horde`                     | boolean | True if Horde group (leader is from faction Horde)                                                                                                                                    | `horde`                |
+| `alliance`                  | boolean | True if Alliance group (leader is from faction Alliance)                                                                                                                              | `alliance`             |
+| `crossfaction`              | boolean | True if group allows players from the other faction (only Horde/Alliance checkbox not ticked)                                                                                         | `crossfaction`         |
+| `hasbl`                     | boolean | True if group has at least one class that provides Bloodlust/Heroism.ou may also use `haslust` or `hashero`.                                                                          | `hasbl`                |
+| `hasbr`                     | boolean | True if group has at least one class that provides a battle rezz.                                                                                                                     | `hasbr`                |
+| `dispells`                  | integer | Number of dispels available.                                                                                                                                                          | `dispells >= 3`        |
+
+## Playstyle
+
+:information_source: **Requires Retail**
+
 Playstyle corresponds to the index in the goal dropdown when creating a new group and depends on the activity.
 
 | `playstyle` | Dungeon    | Raids                | PvP             |
@@ -52,6 +60,9 @@ Playstyle corresponds to the index in the goal dropdown when creating a new grou
 
 
 # Player info
+
+:information_source: **Requires Retail**
+
 This section is about variables that are primarily related to the current player - you - and not just the group itself.
 The variables can be used to compare group stats with your stats or to select dungeons where you have a specific rating.
 
@@ -76,7 +87,10 @@ in the tyrannical week and 50 in the fortified week, your total rating (`mydunge
 | `myavgdungeonrating`    | number | Mean of current player's score of all mythic plus dungeons.                                                  |
 | `mymediandungeonrating` | number | Median of current player's score of all mythic plus dungeons.                                                |
 
-# Rating <sup>R</sup>
+# Rating
+
+:information_source: **Requires Retail**
+
 The ratings in this section are about the group leader and not about you.
 
 ## PvE/Mythic+
@@ -90,6 +104,8 @@ The ratings in this section are about the group leader and not about you.
 | `mpmapname`   | string  | name of the current dungeon                   |
 
 ## PvP
+
+:information_source: **Requires Retail**
 
 | Keyword           | Type    | Description                                              |
 |-------------------|---------|----------------------------------------------------------|
@@ -148,14 +164,16 @@ The following table shows the relation between tier, tierx, tier name and rating
 
 ## Armor
 
-| Keyword                          | Type    | Description                                                                                         | Example              |
-|----------------------------------|---------|-----------------------------------------------------------------------------------------------------|----------------------|
-| `plate`                          | integer | Number of players with plate armor in the group                                                     | `plate < 3`          |
-| `mail`                           | integer | Number of players with mail armor in the group                                                      | `mail < 3`           |
-| `leather`                        | integer | Number of players with leather armor in the group                                                   | `leather == 1`       |
-| `cloth`                          | integer | Number of players with cloth armor in the group                                                     | `cloth >= 2`         |
+| Keyword   | Type    | Description                                       | Example              |
+|-----------|---------|---------------------------------------------------|----------------------|
+| `plate`   | integer | Number of players with plate armor in the group   | `plate < 3`          |
+| `mail`    | integer | Number of players with mail armor in the group    | `mail < 3`           |
+| `leather` | integer | Number of players with leather armor in the group | `leather == 1`       |
+| `cloth`   | integer | Number of players with cloth armor in the group   | `cloth >= 2`         |
 
-## Tier Token <sup>R</sup>
+## Tier Token
+
+:information_source: **Requires Retail**
 
 | Keyword     | Type    | Description                                     | Example          |
 |-------------|---------|-------------------------------------------------|------------------|
@@ -167,21 +185,21 @@ The following table shows the relation between tier, tierx, tier name and rating
 
 ## Classes
 
-| Keyword                          | Type    | Description                                 | Example             |
-|----------------------------------|---------|---------------------------------------------|---------------------|
-| `deathknights`                   | integer | Current number of deathknights in the group | `deathknights == 0` |
-| `demonhunters`                   | integer | Current number of demonhunters in the group | `demonhunters <= 4` |
-| `druids`                         | integer | Current number of druids in the group       | `druids == 0`       |
-| `evokers`                        | integer | Current number of evokers in the group      | `evokers == 1`      |
-| `hunters`                        | integer | Current number of hunters in the group      | `hunters == 0`      |
-| `mages`                          | integer | Current number of mages in the group        | `mages == 0`        |
-| `monks`                          | integer | Current number of monks in the group        | `monks == 0`        |
-| `paladins`                       | integer | Current number of paladins in the group     | `paladins == 0`     |
-| `priests`                        | integer | Current number of priests in the group      | `priests == 0`      |
-| `rogues`                         | integer | Current number of rogues in the group       | `rogues == 0`       |
-| `shamans`                        | integer | Current number of shamans in the group      | `shamans > 2`       |
-| `warlocks`                       | integer | Current number of warlocks in the group     | `warlocks == 0`     |
-| `warriors`                       | integer | Current number of warriors in the group     | `warriors == 0`     |
+| Keyword        | Type    | Description                                 | Example             |
+|----------------|---------|---------------------------------------------|---------------------|
+| `deathknights` | integer | Current number of deathknights in the group | `deathknights == 0` |
+| `demonhunters` | integer | Current number of demonhunters in the group | `demonhunters <= 4` |
+| `druids`       | integer | Current number of druids in the group       | `druids == 0`       |
+| `evokers`      | integer | Current number of evokers in the group      | `evokers == 1`      |
+| `hunters`      | integer | Current number of hunters in the group      | `hunters == 0`      |
+| `mages`        | integer | Current number of mages in the group        | `mages == 0`        |
+| `monks`        | integer | Current number of monks in the group        | `monks == 0`        |
+| `paladins`     | integer | Current number of paladins in the group     | `paladins == 0`     |
+| `priests`      | integer | Current number of priests in the group      | `priests == 0`      |
+| `rogues`       | integer | Current number of rogues in the group       | `rogues == 0`       |
+| `shamans`      | integer | Current number of shamans in the group      | `shamans > 2`       |
+| `warlocks`     | integer | Current number of warlocks in the group     | `warlocks == 0`     |
+| `warriors`     | integer | Current number of warriors in the group     | `warriors == 0`     |
 
 ## Class Roles
 
@@ -193,7 +211,9 @@ The following table shows the relation between tier, tierx, tier name and rating
 | `deathknight_tanks`, `tank_deathknights` | integer | Current number of death knights with protection role in the group. Also works for all other classes. | `deathknight_tanks <= 2` |
 | `<class>_<role>s`, `<role>_<class>s`     | integer | Current number of <class> with <role> role in the group.                                             |                          |
 
-## Specializations <sup>R</sup>
+## Specialization
+
+:information_source: **Requires Retail**
 
 You can filter for specializations by using e.g. `vengeance_demonhunters <= 2` to show only groups with
 less than or equal two Vengeance Demon Hunters. This works for any type of premade group (dungeon, raid, PvP, ...)
@@ -433,7 +453,9 @@ Filter by dungeons and raids of a specific expansion.
 | `sl`     | boolean | Shadowlands         |
 | `df`     | boolean | Dragonflight        |
 
-# [Premade Regions](https://github.com/0xbs/premade-regions) <sup>R</sup>
+# [Premade Regions](https://github.com/0xbs/premade-regions)
+
+:information_source: **Requires Retail**
 
 | Keyword        | Type    | Description                                                                         |
 |----------------|---------|-------------------------------------------------------------------------------------|
