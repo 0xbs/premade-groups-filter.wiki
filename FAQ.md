@@ -45,8 +45,9 @@ Use custom filter expression `augs == 0`.
 
 
 ### How can I sort by mythic+ rating?
-Enter expert mode (click the minimize window button) and type `appduration desc, mprating desc` into the sorting box.
-This will sort all pending applications first, then by highest M+ rating first.
+Should already be the case when searching for dungeon groups.
+
+Here is how to do it manually: Enter expert mode (click the minimize window button) and type `appduration desc, mprating desc` into the sorting box. This will sort all pending applications first, then by highest M+ rating first.
 
 **Tip:** If you put `partyfit` into the expression box, you will only see groups that match your current group's composition.
 
