@@ -7,6 +7,10 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 5.4.x**
+* Dragonflight Season 4
+* Add italian translation from Grifo92
+
 **Version 5.3.x**
 * Support for specializations with keywords `<spec>_<class>s == 0` like `arms_warriors <= 2`
 * Short keywords `augs` for `augmentation_evokers` and `discs` for `discipline_priests`, use with e.g. `augs == 0`
