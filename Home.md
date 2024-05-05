@@ -7,6 +7,9 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 5.5.x**
+* Support for Cata game version
+
 **Version 5.4.x**
 * Dragonflight Season 4
 * Add italian translation from Grifo92

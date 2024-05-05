@@ -303,6 +303,12 @@ the group listing is a better filter. It applies a server side filter instead of
 | `asc`       | boolean | Dragonflight | Aberrus, the Shadowed Crucible    |
 | `atdh`      | boolean | Dragonflight | Amirdrassil, the Dream's Hope     |
 
+### Cata
+
+| Keyword | Type    | Expansion | Raid         |
+|---------|---------|-----------|--------------|
+| `bara`  | boolean | Cata      | Baradin Hold |
+
 
 ### Wrath
 
