@@ -7,6 +7,10 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 5.6.x**
+* Make use of new advanced filters to get more relevant results
+* Fixes for Cata game version
+
 **Version 5.5.x**
 * Support for Cata game version
 
