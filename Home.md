@@ -9,6 +9,10 @@ Welcome to the Premade Groups Filter Wiki!
 
 **Version 5.6.x**
 * Make use of new advanced filters to get more relevant results
+* Restore group age in tooltip
+* Remove options for class circle, class bars and leader crown as they use a different order than the new UI
+* Remove single dungeon warning, as it is now possible to search for a single dungeon and get relevant results
+* Remove duplicate spec enumeration in group tooltip
 * Fixes for Cata game version
 
 **Version 5.5.x**
