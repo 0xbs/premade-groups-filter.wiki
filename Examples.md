@@ -104,12 +104,12 @@ age < 5 and members > 1
 ---
 Sort pending applications to top, then by Mythic+ rating descending:
 ```
-appduration desc, mprating desc
+apporder desc, mprating desc
 ```
 ---
 Sort pending applications to top, then by PvP rating descending:
 ```
-appduration desc, pvprating desc
+apporder desc, pvprating desc
 ```
 ---
 Mythic+ dungeons where I have the lowest rating first, then by number of tanks and heals:

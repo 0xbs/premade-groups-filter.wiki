@@ -14,6 +14,7 @@ Welcome to the Premade Groups Filter Wiki!
 * Remove single dungeon warning, as it is now possible to search for a single dungeon and get relevant results
 * Remove duplicate spec enumeration in group tooltip
 * Fixes for Cata game version
+* Improve sorting of applications, keeping them in a stable order on top
 
 **Version 5.5.x**
 * Support for Cata game version
