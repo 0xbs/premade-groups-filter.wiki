@@ -7,6 +7,10 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 5.7.x**
+* Support Pandaria Remix,
+* Add keywords for old raids
+
 **Version 5.6.x**
 * Make use of new advanced filters to get more relevant results
 * Restore group age in tooltip
