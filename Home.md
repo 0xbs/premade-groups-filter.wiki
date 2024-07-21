@@ -7,8 +7,13 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 5.8.x**
+* Update for The War Within raids, dungeons and M+ season
+* Fix raids in Wrath version
+* Update Italian translation
+
 **Version 5.7.x**
-* Support Pandaria Remix,
+* Support Pandaria Remix
 * Add keywords for old raids
 
 **Version 5.6.x**
