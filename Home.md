@@ -7,6 +7,12 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 5.9.x**
+* Add option to show specialization icons instead of class colors for dungeon groups
+* Add option to show a crown above the leader for dungeon groups
+* Add option to show a role icon for each empty slot for dungeon groups
+* Update translations
+
 **Version 5.8.x**
 * Update for The War Within raids, dungeons and M+ season
 * Fix raids in Wrath version
