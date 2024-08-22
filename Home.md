@@ -7,10 +7,12 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
-**Version 5.9.x**
+**Version 6.0.x**
 * Add option to show specialization icons instead of class colors for dungeon groups
 * Add option to show a crown above the leader for dungeon groups
 * Add option to show a role icon for each empty slot for dungeon groups
+* Replace reset button with an icon
+* Add shortcut button to options panel
 * Update translations
 
 **Version 5.8.x**
