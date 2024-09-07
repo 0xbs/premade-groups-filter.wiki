@@ -496,12 +496,45 @@ the group listing is a better filter. It applies a server side filter instead of
 
 | Keyword        | Type    | Dungeon                                 |
 |----------------|---------|-----------------------------------------|
-| `eoa`          | boolean | Eye of Azshara                          |   
-| `dht`          | boolean | Darkheart Thicket                       |   
-| `nl`           | boolean | Neltharion's Lair                       |    
-| `brh`          | boolean | Black Rook Hold                         |   
-| `votw`         | boolean | Vault of the Wardens                    |    
-| `cos`          | boolean | Court of Stars                          |   
+| `eoa`          | boolean | Eye of Azshara                          |
+| `dht`          | boolean | Darkheart Thicket                       |
+| `nl`           | boolean | Neltharion's Lair                       |
+| `brh`          | boolean | Black Rook Hold                         |
+| `votw`         | boolean | Vault of the Wardens                    |
+| `cos`          | boolean | Court of Stars                          |
+
+## Mists of Pandaria
+
+| Keyword  | Type    | Dungeon                    |
+|----------|---------|----------------------------|
+| `gss`    | boolean | Gate of the Setting Sun    |
+| `msp`    | boolean | Mogu'shan Palace           |
+| `sch`    | boolean | Scarlet Halls              |
+| `scholo` | boolean | Scholomance                |
+| `scm`    | boolean | Scarlet Monastery          |
+| `snt`    | boolean | Siege of Niuzao Temple     |
+| `spm`    | boolean | Shado-Pan Monastery        |
+| `ssb`    | boolean | Stormstout Brewery         |
+| `tjs`    | boolean | Temple of the Jade Serpent |
+
+## Cataclysm
+
+| Keyword | Type    | Dungeon                  |
+|---------|---------|--------------------------|
+| `bc`    | boolean | Blackrock Caverns        |
+| `dm`    | boolean | Deadmines                |
+| `et`    | boolean | End Time                 |
+| `gb`    | boolean | Grim Batol               |
+| `hoo`   | boolean | Halls of Origination     |
+| `hot`   | boolean | Hour of Twilight         |
+| `sc`    | boolean | The Stonecore            |
+| `sfk`   | boolean | Shadowfang Keep          |
+| `tott`  | boolean | Throne of the Tides      |
+| `tv`    | boolean | Lost City of the Tol'vir |
+| `vp`    | boolean | Vortex Pinnacle          |
+| `woe`   | boolean | Well of Eternity         |
+| `za`    | boolean | Zul'Aman                 |
+| `zg`    | boolean | Zul'Gurub                |
 
 
 # Expansions
