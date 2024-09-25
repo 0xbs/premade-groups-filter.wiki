@@ -12,19 +12,20 @@
 
 # Properties
 
-| Keyword                     | Type    | Description                                                                                                                                                                           | Example                |
-|-----------------------------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
-| `age`                       | integer | Age of the group listing in minutes, rounded to the next smaller integer (floored)                                                                                                    | `age <= 5`             |
-| `agesecs`                   | integer | Age of the group listing in seconds                                                                                                                                                   | `agesecs <= 5`         |
-| `ilvl`                      | integer | Required minimum PvE or PvP item level (depending on activity) as specified by the group leader                                                                                       | `ilvl >= 370`          |
-| `suggestedilvl`             | integer | Suggested item level for this activity as specified by Blizzard                                                                                                                       | `suggestedilvl >= 400` |
-| `minlvl`                    | integer | Minimum character level (not item level) needed for this activity as specified by Blizzard                                                                                            | `minlvl >= 110`        |
-| `hlvl`                      | integer | Required minimum honor level as specified by the group leader                                                                                                                         | `hlvl == 0`            |
-| `myrealm`                   | boolean | True if the leader of the group is from my realm. Does not work for new groups.                                                                                                       | `mythic`               |
-| `voice`                     | boolean | True if the group has voice chat, i.e. the voice chat string is not empty. Also see the voicechat keyword.                                                                            | `voice`                |
-| `autoinv`                   | boolean | True if the group automatically accepts invites.                                                                                                                                      | `autoinv`              |
-| `declined` / `harddeclined` | boolean | True if the group hard-declined you previously, i.e. group leader clicked the X right to your name in the application list.                                                           | `not declined`         |
-| `softdeclined`              | boolean | True if the group soft-declined you previously, i.e. your application timed out or group was delisted and listed again.                                                               | `not softdeclined`     |
+| Keyword         | Type    | Description                                                                                                                 | Example                |
+|-----------------|---------|-----------------------------------------------------------------------------------------------------------------------------|------------------------|
+| `age`           | integer | Age of the group listing in minutes, rounded to the next smaller integer (floored)                                          | `age <= 5`             |
+| `agesecs`       | integer | Age of the group listing in seconds                                                                                         | `agesecs <= 5`         |
+| `ilvl`          | integer | Required minimum PvE or PvP item level (depending on activity) as specified by the group leader                             | `ilvl >= 370`          |
+| `suggestedilvl` | integer | Suggested item level for this activity as specified by Blizzard                                                             | `suggestedilvl >= 400` |
+| `minlvl`        | integer | Minimum character level (not item level) needed for this activity as specified by Blizzard                                  | `minlvl >= 110`        |
+| `hlvl`          | integer | Required minimum honor level as specified by the group leader                                                               | `hlvl == 0`            |
+| `myrealm`       | boolean | True if the leader of the group is from my realm. Does not work for new groups.                                             | `mythic`               |
+| `voice`         | boolean | True if the group has voice chat, i.e. the voice chat string is not empty. Also see the voicechat keyword.                  | `voice`                |
+| `autoinv`       | boolean | True if the group automatically accepts invites.                                                                            | `autoinv`              |
+| `harddeclined`  | boolean | True if the group hard-declined you previously, i.e. group leader clicked the X right to your name in the application list. | `not harddeclined`     |
+| `softdeclined`  | boolean | True if the group soft-declined you previously, i.e. your application timed out or group was delisted and listed again.     | `not softdeclined`     |
+| `declined`      | boolean | True if the group soft- or hard-declined you previously. Same as `(softdeclined or harddeclined)`.                          | `not declined`         |
 
 :information_source: **Following keywords require Retail**
 
