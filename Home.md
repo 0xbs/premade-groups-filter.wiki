@@ -7,6 +7,16 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 6.2.x**
+* Add option that allows to apply to declined groups
+* Improve options panel with section headers and screenshots
+* Fix hard declined groups being shown in yellow instead of red
+
+**Version 6.1.x**
+* Replace `blfit` and `brfit` checkboxes with a new `not declined` checkbox
+* Change meaning of `declined` to `(softdeclined or harddeclined)`
+* Fix text size of dungeon expression box
+
 **Version 6.0.x**
 * Add option to show specialization icons instead of class colors for dungeon groups
 * Add option to show a crown above the leader for dungeon groups
