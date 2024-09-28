@@ -7,6 +7,9 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 6.3.x**
+* Remove fix for GetPlaystyleString and the corresponding chat message
+
 **Version 6.2.x**
 * Add option that allows to apply to declined groups
 * Improve options panel with section headers and screenshots

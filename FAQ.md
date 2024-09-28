@@ -20,26 +20,6 @@ Please select reason "Inappropriate Communication" and detail "Advertisement" to
 Also see [Stanzilla/WoWUIBugs#237](https://github.com/Stanzilla/WoWUIBugs/issues/237).
 
 
-### Automatic group titles do no longer work
-Automatic groups titles are disabled by PGF in order to fix issue [#64](https://github.com/0xbs/premade-groups-filter/issues/64)
-and to prevent your chat from being spammed with Lua errors:
-"AddOn 'PremadeGroupsFilter' tried to call the protected function 'GetPlaystyleString()'".
-Ultimately only Blizzard can fix this by unprotecting `GetPlaystyleString()`.
-Also see [Stanzilla/WoWUIBugs#195](https://github.com/Stanzilla/WoWUIBugs/issues/195).
-
-
-### Message "Will not apply fix for 'Interface action failed because of an AddOn' ..." on login
-The addon detected that your Battle.net/Blizzard account is not fully secured (email verified, authenticator attached, 
-phone number verified). Insecure (unauthenticated) accounts are not able to create premade groups with a custom name 
-or comment.
-Unfortunately, the fix for the LUA errors ("Interface action failed because of an AddOn" or "AddOn 'PremadeGroupsFilter' 
-tried to call the protected function 'GetPlaystyleString()'") disables automatic group titles.
-This means you would be unable to create custom groups. Hence, the fix is not applied. The easiest way to resolve the 
-issue is to fully secure your account. If you cannot secure your account and never create groups yourself, 
-you may comment out [line 35 in FixGetPlaystyleString.lua](https://github.com/0xbs/premade-groups-filter/blob/5ad1f57936549a9b3a1160b9e5e6d38ef993f16b/Fixes/FixGetPlaystyleString.lua#L35) 
-to get rid of the error messages.
-
-
 ### How can I remove groups that already have an augmentation evoker?
 Use custom filter expression `augs == 0`.
 
