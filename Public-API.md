@@ -1,5 +1,3 @@
-
-
 ## Macro to set advanced expression
 
 ### API
