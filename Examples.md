@@ -22,8 +22,8 @@ mythicplus and mprating >= 2000 and ( tanks >= 1 or heals >= 1 ) and haslust
 ---
 Groups that match your or your party's role and did not previously hard- or soft-decline you (see [Property Keywords](https://github.com/0xbs/premade-groups-filter/wiki/Keywords#properties)):
 ```lua
-partyfit and not ( harddeclined or softdeclined )
--- equivalent: partyfit and not declined
+partyfit and not declined
+-- equivalent: partyfit and not ( harddeclined or softdeclined )
 ```
 ---
 Groups that do not yet have Bloodlust/Heroism (assuming you are a mage or shaman):
