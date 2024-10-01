@@ -68,6 +68,8 @@ If you set up a server-side filter using the default search box, all 100 search 
 filter, which will give you more matching results! However filtering via the default search box is limited to a single 
 dungeon and a range of key levels.
 
+Since late Dragonflight, searching for specific dungeons as well as filters like "needs tank" are now done on the server-side, which gives you much more relevant results.
+
 
 ### My advanced expression sometimes shows false results
 If you are using `and` as well as `or` the problem is most likely the [precedence](https://www.lua.org/manual/5.1/manual.html#2.5.6) of operators. Just like 
