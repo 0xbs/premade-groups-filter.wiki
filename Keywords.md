@@ -26,6 +26,7 @@
 | `harddeclined`  | boolean | True if the group hard-declined you previously, i.e. group leader clicked the X right to your name in the application list. | `not harddeclined`     |
 | `softdeclined`  | boolean | True if the group soft-declined you previously, i.e. your application timed out or group was delisted and listed again.     | `not softdeclined`     |
 | `declined`      | boolean | True if the group soft- or hard-declined you previously. Same as `(softdeclined or harddeclined)`.                          | `not declined`         |
+| `canceled`      | boolean | True if you canceled an application previously.                                                                             | `not canceled`         |
 
 :information_source: **Following keywords require Retail**
 

@@ -79,10 +79,11 @@ So `tos or mos and dps==2` is the same as `tos or ( tos and dps==2 )`.
 But you really want `( dos or top ) and dps==2`.
 
 
-### Why do some groups have their name color in green/orange/red?
+### Why do some groups have their name color in green/orange/red/pink?
 - green: new group in the listing (was not displayed in the last search result)
 - orange: you recently applied for the group, but were soft-declined (group re-listed or your application timed out)
 - red: you recently applied for the group, but were hard-declined (leader clicked X in applicant list)
+- pink: you recently canceled an application for the group (you clicked X while your application was running)
 
 
 ### Why do some groups have the instance name colored in red/white/gray?
