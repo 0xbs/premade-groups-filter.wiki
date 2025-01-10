@@ -340,12 +340,27 @@ the group listing is a better filter. It applies a server side filter instead of
 | `asc`       | boolean | Dragonflight   | Aberrus, the Shadowed Crucible    |
 | `atdh`      | boolean | Dragonflight   | Amirdrassil, the Dream's Hope     |
 | `np`        | boolean | The War Within | Nerub-ar Palace                   |
+| `lou`       | boolean | The War Within | Liberation of Undermine           |
 
 
 # Dungeons
 
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
+
+## The War Within Season 2 Mythic+
+
+| Keyword | Type    | Dungeon                        |
+|---------|---------|--------------------------------|
+| `brew`  | boolean | Cinderbrew Meadery             |
+| `dfc`   | boolean | Darkflame Cleft                |
+| `psf`   | boolean | Priory of the Sacred Flame     |
+| `rook`  | boolean | The Rookery                    |
+| `fg`    | boolean | Operation: Floodgate           |
+| `top`   | boolean | Theater of Pain                |
+| `ml`    | boolean | The MOTHERLODE!!               |
+| `work`  | boolean | Operation: Mechagon - Workshop |
+| `twws2` | boolean | Any season 2 dungeon           |
 
 ## The War Within Season 1 Mythic+
 
