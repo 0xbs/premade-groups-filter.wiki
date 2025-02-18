@@ -7,6 +7,19 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 6.6.x**
+* Preparation for patch 11.1.0
+* Update rio keywords
+
+**Version 6.5.x**
+* New option to apply to groups continuously by automatically canceling the oldest application
+* Fixes for changes in patch 11.0.7
+* Fix matchingid for Nerub-ar Palace
+* Update locales
+
+**Version 6.4.x**
+* Update locales
+
 **Version 6.3.x**
 * Remove fix for GetPlaystyleString and the corresponding chat message
 
