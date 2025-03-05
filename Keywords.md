@@ -356,7 +356,7 @@ the group listing is a better filter. It applies a server side filter instead of
 | `dfc`   | boolean | Darkflame Cleft                |
 | `psf`   | boolean | Priory of the Sacred Flame     |
 | `rook`  | boolean | The Rookery                    |
-| `fg`    | boolean | Operation: Floodgate           |
+| `fg` / `flood` | boolean | Operation: Floodgate           |
 | `top`   | boolean | Theater of Pain                |
 | `ml`    | boolean | The MOTHERLODE!!               |
 | `work`  | boolean | Operation: Mechagon - Workshop |
