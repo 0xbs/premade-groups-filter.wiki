@@ -30,23 +30,26 @@
 
 :information_source: **Following keywords require Retail**
 
-| Keyword                     | Type    | Description                                                                                                                                                                           | Example                |
-|-----------------------------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
-| `partyfit`                  | boolean | True if there are spots in the group for all of your party member roles. Also works if you are alone.                                                                                 | `partyfit`             |
-| `blfit`                     | boolean | True if somebody in the group has bloodlust/heroism, or somebody in my party has bloodlust, or after joining, there is still an open dps or healer slot. Also works if you are alone. | `blfit`                |
-| `brfit`                     | boolean | True if somebody in the group has battle rezz, or somebody in my party has battle rezz, or after joining, there is still an open slot. Also works if you are alone.                   | `brfit`                |
-| `warmode`                   | boolean | True if the dungeon leader has warmode enabled.                                                                                                                                       | `not warmode`          |
-| `playstyle`                 | integer | Playstyle enumeration, see table below for detailed meaning per activity.                                                                                                             | `playstyle == 3`       |
-| `earnconq`                  | boolean | Equivalent to `playstyle == 1`, see table below for detailed meaning per activity.                                                                                                    | `earnconq`             |
-| `learning`                  | boolean | Equivalent to `playstyle == 2`, see table below for detailed meaning per activity.                                                                                                    | `learning`             |
-| `beattimer`                 | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `beattimer`            |
-| `push`                      | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `push`                 |
-| `horde`                     | boolean | True if Horde group (leader is from faction Horde)                                                                                                                                    | `horde`                |
-| `alliance`                  | boolean | True if Alliance group (leader is from faction Alliance)                                                                                                                              | `alliance`             |
-| `crossfaction`              | boolean | True if group allows players from the other faction (only Horde/Alliance checkbox not ticked)                                                                                         | `crossfaction`         |
-| `hasbl`                     | boolean | True if group has at least one class that provides Bloodlust/Heroism.ou may also use `haslust` or `hashero`.                                                                          | `hasbl`                |
-| `hasbr`                     | boolean | True if group has at least one class that provides a battle rezz.                                                                                                                     | `hasbr`                |
-| `dispells`                  | integer | Number of dispels available.                                                                                                                                                          | `dispells >= 3`        |
+| Keyword        | Type    | Description                                                                                                                                                                           | Example          |
+|----------------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
+| `partyfit`     | boolean | True if there are spots in the group for all of your party member roles. Also works if you are alone.                                                                                 | `partyfit`       |
+| `blfit`        | boolean | True if somebody in the group has bloodlust/heroism, or somebody in my party has bloodlust, or after joining, there is still an open dps or healer slot. Also works if you are alone. | `blfit`          |
+| `brfit`        | boolean | True if somebody in the group has battle rezz, or somebody in my party has battle rezz, or after joining, there is still an open slot. Also works if you are alone.                   | `brfit`          |
+| `warmode`      | boolean | True if the dungeon leader has warmode enabled.                                                                                                                                       | `not warmode`    |
+| `playstyle`    | integer | Playstyle enumeration, see table below for detailed meaning per activity.                                                                                                             | `playstyle == 3` |
+| `earnconq`     | boolean | Equivalent to `playstyle == 1`, see table below for detailed meaning per activity.                                                                                                    | `earnconq`       |
+| `learning`     | boolean | Equivalent to `playstyle == 2`, see table below for detailed meaning per activity.                                                                                                    | `learning`       |
+| `beattimer`    | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `beattimer`      |
+| `push`         | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `push`           |
+| `horde`        | boolean | True if Horde group (leader is from faction Horde)                                                                                                                                    | `horde`          |
+| `alliance`     | boolean | True if Alliance group (leader is from faction Alliance)                                                                                                                              | `alliance`       |
+| `crossfaction` | boolean | True if group allows players from the other faction (only Horde/Alliance checkbox not ticked)                                                                                         | `crossfaction`   |
+| `hasbl`        | boolean | True if group has at least one class that provides Bloodlust/Heroism.ou may also use `haslust` or `hashero`.                                                                          | `hasbl`          |
+| `hasbr`        | boolean | True if group has at least one class that provides a battle rezz.                                                                                                                     | `hasbr`          |
+| `dispells`     | integer | Number of dispels available.                                                                                                                                                          | `dispells >= 3`  |
+| `hasmyspec`    | boolean | True if the group has at lease one player that has the same spec as myself.                                                                                                           | `hasmyspec`      |
+| `hasmyclass`   | boolean | True if the group has at lease one player that has the same class as myself.                                                                                                          | `hasmyclass`     |
+| `hasmyarmor`   | boolean | True if the group has at lease one player that has the same armor as myself.                                                                                                          | `hasmyarmor`     |
 
 ## Playstyle
 
@@ -350,17 +353,17 @@ the group listing is a better filter. It applies a server side filter instead of
 
 ## The War Within Season 2 Mythic+
 
-| Keyword | Type    | Dungeon                        |
-|---------|---------|--------------------------------|
-| `brew`  | boolean | Cinderbrew Meadery             |
-| `dfc`   | boolean | Darkflame Cleft                |
-| `psf`   | boolean | Priory of the Sacred Flame     |
-| `rook`  | boolean | The Rookery                    |
+| Keyword        | Type    | Dungeon                        |
+|----------------|---------|--------------------------------|
+| `brew`         | boolean | Cinderbrew Meadery             |
+| `dfc`          | boolean | Darkflame Cleft                |
+| `psf`          | boolean | Priory of the Sacred Flame     |
+| `rook`         | boolean | The Rookery                    |
 | `fg` / `flood` | boolean | Operation: Floodgate           |
-| `top`   | boolean | Theater of Pain                |
-| `ml`    | boolean | The MOTHERLODE!!               |
-| `work`  | boolean | Operation: Mechagon - Workshop |
-| `twws2` | boolean | Any season 2 dungeon           |
+| `top`          | boolean | Theater of Pain                |
+| `ml`           | boolean | The MOTHERLODE!!               |
+| `work`         | boolean | Operation: Mechagon - Workshop |
+| `twws2`        | boolean | Any season 2 dungeon           |
 
 ## The War Within Season 1 Mythic+
 
