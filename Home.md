@@ -7,6 +7,14 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 6.8.x**
+* Preparation for TWW Season 3
+* Support Mists of Pandaria and drop support for Cataclysm
+
+**Version 6.7.x**
+* Update locales
+* Fix Dragon Soul filter not working
+
 **Version 6.6.x**
 * Preparation for patch 11.1.0
 * Update rio keywords

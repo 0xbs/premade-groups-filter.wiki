@@ -344,12 +344,26 @@ the group listing is a better filter. It applies a server side filter instead of
 | `atdh`      | boolean | Dragonflight   | Amirdrassil, the Dream's Hope     |
 | `np`        | boolean | The War Within | Nerub-ar Palace                   |
 | `lou`       | boolean | The War Within | Liberation of Undermine           |
+| `mfo`       | boolean | The War Within | Manaforge Omega                   |
 
 
 # Dungeons
 
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
+
+## The War Within Season 3 Mythic+
+
+| Keyword        | Type    | Dungeon                    |
+|----------------|---------|----------------------------|
+| `eda`          | boolean | Eco-Dome Al'dani           |
+| `arak`         | boolean | Ara-Kara, City of Echoes   |
+| `dawn`         | boolean | The Dawnbreaker            |
+| `psf`          | boolean | Priory of the Sacred Flame |
+| `fg` / `flood` | boolean | Operation: Floodgate       |
+| `hoa`          | boolean | Halls of Atonement         |
+| `strt`         | boolean | Tazavesh Streets           |
+| `gmbt`         | boolean | Tazavesh Gambit            |
 
 ## The War Within Season 2 Mythic+
 
