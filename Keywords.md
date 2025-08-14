@@ -590,7 +590,7 @@ Filter by dungeons and raids of a specific expansion.
 
 # [Premade Regions](https://github.com/0xbs/premade-regions)
 
-:information_source: **Requires Retail**
+:information_source: **Requires Retail and the separate [Premade Regions addon](https://github.com/0xbs/premade-regions) to be installed**
 
 | Keyword        | Type    | Description                                                                         |
 |----------------|---------|-------------------------------------------------------------------------------------|
