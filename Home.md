@@ -10,6 +10,7 @@ Welcome to the Premade Groups Filter Wiki!
 **Version 6.9.x**
 * New delve filtering panel
 * New keyword `hasleaver`
+* New buttons to select all or none of the checkboxes
 
 **Version 6.8.x**
 * Preparation for TWW Season 3
