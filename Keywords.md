@@ -593,14 +593,23 @@ Filter by dungeons and raids of a specific expansion.
 
 :information_source: **Requires Retail and the separate [Premade Regions addon](https://github.com/0xbs/premade-regions) to be installed**
 
-| Keyword        | Type    | Description                                                                         |
-|----------------|---------|-------------------------------------------------------------------------------------|
-| `oce`          | boolean | True if the datacenter region of the group leader is Oceanic (Sydney)               |
-| `chi`          | boolean | True if the datacenter region of the group leader is Chicago                        |
-| `la`           | boolean | True if the datacenter region of the group leader is Los Angeles                    |
-| `mex`          | boolean | True if the region of the group leader is Mexico                                    |
-| `bzl`          | boolean | True if the region of the group leader is Brazil                                    |
-| `region`       | string  | Region code of the group leader, use with e.g. `(region == nil or region == "mex")` |
+Example: Use `not oce` to remove Oceanic groups.
+
+| Keyword  | Type    | Region  | Description                                                                         |
+|----------|---------|---------|-------------------------------------------------------------------------------------|
+| `oce`    | boolean | US only | True if the datacenter region of the group leader's realm is Oceanic (Sydney)       |
+| `chi`    | boolean | US only | True if the datacenter region of the group leader's realm is Chicago                |
+| `la`     | boolean | US only | True if the datacenter region of the group leader's realm is Los Angeles            |
+| `mex`    | boolean | US only | True if the datacenter region of the group leader's realm is Mexico                 |
+| `bzl`    | boolean | US only | True if the datacenter region of the group leader's realm is Brazil                 |
+| `eng`    | boolean | EU only | True if the primary language of the leader's realm is English                       |
+| `ger`    | boolean | EU only | True if the primary language of the leader's realm is German                        |
+| `fra`    | boolean | EU only | True if the primary language of the leader's realm is French                        |
+| `ita`    | boolean | EU only | True if the primary language of the leader's realm is Italian                       |
+| `spa`    | boolean | EU only | True if the primary language of the leader's realm is Spanish                       |
+| `por`    | boolean | EU only | True if the primary language of the leader's realm is Portuguese                    |
+| `rus`    | boolean | EU only | True if the primary language of the leader's realm is Russian                       |
+| `region` | string  | All     | Region code of the group leader, use with e.g. `(region == nil or region == "mex")` |
 
 # Raider.IO
 
