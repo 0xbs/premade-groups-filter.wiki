@@ -234,6 +234,7 @@ To remove groups with Augmentation Evokers, use `augs == 0`.
 | `unholy_deathknights`          | integer | Number of Unholy Deathknights in the group.    |
 | `havoc_demonhunters`           | integer | Number of Havoc Demonhunters in the group.     |
 | `vengeance_demonhunters`       | integer | Number of Vengeance Demonhunters in the group. |
+| `devourer_demonhunters`        | integer | Number of Devourer Demonhunters in the group.  |
 | `balance_druids`               | integer | Number of Balance Druids in the group.         |
 | `feral_druids`                 | integer | Number of Feral Druids in the group.           |
 | `guardian_druids`              | integer | Number of Guardian Druids in the group.        |
