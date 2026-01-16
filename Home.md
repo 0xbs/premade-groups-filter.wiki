@@ -7,6 +7,23 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 7.0.x**
+* Support for Midnight
+* Add support for Devourer Demonhunters
+
+**Version 6.13.x**
+* Add keywords eng, ger, fra, ita, spa, por, rus to filter for realm languages on EU realms
+
+**Version 6.12.x**
+* Update TOC
+
+**Version 6.11.x**
+* Update raid and dungeon list for Legion Remix and Midnight
+* Remove fix for report advertisement
+
+**Version 6.10.x**
+* Update TOC
+
 **Version 6.9.x**
 * New delve filtering panel
 * New keyword `hasleaver`
