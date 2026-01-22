@@ -36,11 +36,11 @@
 | `blfit`        | boolean | True if somebody in the group has bloodlust/heroism, or somebody in my party has bloodlust, or after joining, there is still an open dps or healer slot. Also works if you are alone. | `blfit`          |
 | `brfit`        | boolean | True if somebody in the group has battle rezz, or somebody in my party has battle rezz, or after joining, there is still an open slot. Also works if you are alone.                   | `brfit`          |
 | `warmode`      | boolean | True if the dungeon leader has warmode enabled.                                                                                                                                       | `not warmode`    |
-| `playstyle`    | integer | Playstyle enumeration, see table below for detailed meaning per activity.                                                                                                             | `playstyle == 3` |
-| `earnconq`     | boolean | Equivalent to `playstyle == 1`, see table below for detailed meaning per activity.                                                                                                    | `earnconq`       |
-| `learning`     | boolean | Equivalent to `playstyle == 2`, see table below for detailed meaning per activity.                                                                                                    | `learning`       |
-| `beattimer`    | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `beattimer`      |
-| `push`         | boolean | Equivalent to `playstyle == 3`, see table below for detailed meaning per activity.                                                                                                    | `push`           |
+| `playstyle`    | integer | Playstyle enumeration, see below for detailed meaning.                                                                                                                                | `playstyle == 3` |
+| `learning`     | boolean | Equivalent to `playstyle == 1`, if group is for beginners.                                                                                                                            | `earnconq`       |
+| `relaxed`      | boolean | Equivalent to `playstyle == 2`, if group has relaxed playstyle.                                                                                                                       | `learning`       |
+| `competitive`  | boolean | Equivalent to `playstyle == 3`, if group has competitive playstyle.                                                                                                                   | `beattimer`      |
+| `carry`        | boolean | Equivalent to `playstyle == 4`, if group is offering a (usually payed) carry/boost.                                                                                                   | `push`           |
 | `horde`        | boolean | True if Horde group (leader is from faction Horde)                                                                                                                                    | `horde`          |
 | `alliance`     | boolean | True if Alliance group (leader is from faction Alliance)                                                                                                                              | `alliance`       |
 | `crossfaction` | boolean | True if group allows players from the other faction (only Horde/Alliance checkbox not ticked)                                                                                         | `crossfaction`   |
@@ -51,18 +51,6 @@
 | `hasmyspec`    | boolean | True if the group has at lease one player that has the same spec as myself.                                                                                                           | `hasmyspec`      |
 | `hasmyclass`   | boolean | True if the group has at lease one player that has the same class as myself.                                                                                                          | `hasmyclass`     |
 | `hasmyarmor`   | boolean | True if the group has at lease one player that has the same armor as myself.                                                                                                          | `hasmyarmor`     |
-
-## Playstyle
-
-:information_source: **Requires Retail**
-
-Playstyle corresponds to the index in the goal dropdown when creating a new group and depends on the activity.
-
-| `playstyle` | Dungeon    | Raids                | PvP             |
-|-------------|------------|----------------------|-----------------|
-| 1           | Standard   | Standard             | Earn Conquest   |
-| 2           | Completion | Learning/Progression | Learning        |
-| 3           | Beat Timer | Quick Clear          | Increase Rating |
 
 
 # Player info
