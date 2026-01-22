@@ -9,6 +9,7 @@ Welcome to the Premade Groups Filter Wiki!
 
 **Version 7.1.x**
 * Add new option to make list entries more compact (hide the playstyle)
+* Rename playstyle keywords to learning, relaxed, competitive, carry
 
 **Version 7.0.x**
 * Support for Midnight
