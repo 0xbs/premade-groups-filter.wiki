@@ -7,6 +7,9 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 7.1.x**
+* Add new option to make list entries more compact (hide the playstyle)
+
 **Version 7.0.x**
 * Support for Midnight
 * Add support for Devourer Demonhunters
