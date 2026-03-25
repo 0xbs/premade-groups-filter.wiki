@@ -7,6 +7,12 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 7.3.x**
+* Improvements to avoid tainting issues
+
+**Version 7.2.x**
+* Midnight updates
+
 **Version 7.1.x**
 * Add new option to make list entries more compact (hide the playstyle)
 * Rename playstyle keywords to learning, relaxed, competitive, carry
