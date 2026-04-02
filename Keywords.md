@@ -335,12 +335,42 @@ the group listing is a better filter. It applies a server side filter instead of
 | `np`        | boolean | The War Within | Nerub-ar Palace                   |
 | `lou`       | boolean | The War Within | Liberation of Undermine           |
 | `mfo`       | boolean | The War Within | Manaforge Omega                   |
+| `vs`        | boolean | Midnight       | The Voidspire                     |
+| `moq`       | boolean | Midnight       | March on Quel'Danas               |
+| `dr`        | boolean | Midnight       | The Dreamrift                     |
 
 
 # Dungeons
 
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
+
+# Midnight Season 1 Mythic+
+
+| Keyword | Type    | Dungeon                    |
+|---------|---------|----------------------------|
+| `ws`    | boolean | Windrunner Spire           |
+| `mt`    | boolean | Magisters' Terrace         |
+| `mai`   | boolean | Maisara Caverns            |
+| `npx`   | boolean | Nexus-Point Xenas          |
+| `pos`   | boolean | Pit of Saron               |
+| `sr`    | boolean | Skyreach                   |
+| `seat`  | boolean | Seat of the Triumvirate    |
+| `aa`    | boolean | Algeth'ar Academy          |
+| `mns1`  | boolean | Any season 1 dungeon       |
+
+## Midnight
+
+| Keyword | Type    | Dungeon                    |
+|---------|---------|----------------------------|
+| `ws`    | boolean | Windrunner Spire           |
+| `bv`    | boolean | The Blinding Vale          |
+| `den`   | boolean | Den of Nalorakk            |
+| `mr`    | boolean | Murder Row                 |
+| `va`    | boolean | Voidscar Arena             |
+| `mt`    | boolean | Magisters' Terrace         |
+| `mai`   | boolean | Maisara Caverns            |
+| `npx`   | boolean | Nexus-Point Xenas          |
 
 ## The War Within Season 3 Mythic+
 
@@ -382,6 +412,19 @@ the group listing is a better filter. It applies a server side filter instead of
 | `siege` | boolean | Siege of Boralus (Battle for Azeroth) |
 | `gb`    | boolean | Grim Batol (Cataclysm)                |
 | `twws1` | boolean | Any season 1 dungeon                  |
+
+## The War Within
+
+| Keyword | Type    | Dungeon                    |
+|---------|---------|----------------------------|
+| `arak`  | boolean | Ara-Kara, City of Echoes   |
+| `brew`  | boolean | Cinderbrew Meadery         |
+| `cot`   | boolean | City of Threads            |
+| `dfc`   | boolean | Darkflame Cleft            |
+| `dawn`  | boolean | The Dawnbreaker            |
+| `psf`   | boolean | Priory of the Sacred Flame |
+| `rook`  | boolean | The Rookery                |
+| `sv`    | boolean | The Stonevault             |
 
 ## Dragonflight Season 4 Mythic+
 
@@ -438,19 +481,6 @@ the group listing is a better filter. It applies a server side filter instead of
 | `sbg`   | boolean | Shadowmoon Burial Grounds (Warlords)  |
 | `tjs`   | boolean | Temple of the Jade Serpent (Warlords) |
 | `dfs1`  | boolean | Any season 1 dungeon                  |
-
-## The War Within
-
-| Keyword | Type    | Dungeon                    |
-|---------|---------|----------------------------|
-| `arak`  | boolean | Ara-Kara, City of Echoes   |
-| `brew`  | boolean | Cinderbrew Meadery         |
-| `cot`   | boolean | City of Threads            |
-| `dfc`   | boolean | Darkflame Cleft            |
-| `dawn`  | boolean | The Dawnbreaker            |
-| `psf`   | boolean | Priory of the Sacred Flame |
-| `rook`  | boolean | The Rookery                |
-| `sv`    | boolean | The Stonevault             |
 
 ## Dragonflight
 
