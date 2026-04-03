@@ -345,7 +345,7 @@ the group listing is a better filter. It applies a server side filter instead of
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
 
-# Midnight Season 1 Mythic+
+## Midnight Season 1 Mythic+
 
 | Keyword | Type    | Dungeon                    |
 |---------|---------|----------------------------|
@@ -607,6 +607,7 @@ Filter by dungeons and raids of a specific expansion.
 | `sl`      | boolean | Shadowlands            |
 | `df`      | boolean | Dragonflight           |
 | `tww`     | boolean | The War Within         |
+| `mn`      | boolean | Midnight               |
 
 # [Premade Regions](https://github.com/0xbs/premade-regions)
 
