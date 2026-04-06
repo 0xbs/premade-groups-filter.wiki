@@ -9,6 +9,8 @@ Welcome to the Premade Groups Filter Wiki!
 
 **Version 7.3.x**
 * Improvements to avoid tainting issues
+* Fix Parhelion Plaza not being detected as bountiful
+* Fix playstyle search expressions
 
 **Version 7.2.x**
 * Midnight updates
