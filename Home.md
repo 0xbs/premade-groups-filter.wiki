@@ -7,10 +7,15 @@ Welcome to the Premade Groups Filter Wiki!
 
 ## Change Log
 
+**Version 7.4.x**
+* Add option to show the group age next to the playstyle
+
 **Version 7.3.x**
 * Improvements to avoid tainting issues
 * Fix Parhelion Plaza not being detected as bountiful
 * Fix playstyle search expressions
+* Improved traditional Chinese translation
+* Fix RaiderIO showing VS/DR/MQD as one single raid progress
 
 **Version 7.2.x**
 * Midnight updates
