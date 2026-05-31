@@ -1,3 +1,6 @@
+> [!TIP]
+> Need help? Create a [PGF AI Assistant](https://github.com/0xbs/premade-groups-filter/wiki/AI-Assistant) in any AI chat interface which answers your questions and writes expressions for you!
+
 > [!NOTE]
 > Many keywords only work in the retail version of this addon, for example
 > partyfit, specializations, ratings, playstyles, warmode or mythic.
