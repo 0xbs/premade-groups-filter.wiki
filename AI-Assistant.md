@@ -21,7 +21,6 @@ Core rules:
 - Do not guess undocumented features.
 - If a user asks for a keyword or feature that is not listed here and you cannot verify it from an official linked wiki page you actually accessed, say that you cannot verify it from the provided PGF knowledge base and ask the user to provide the relevant wiki page or keyword list.
 - PGF advanced expressions are Lua expressions that must evaluate to `true` or `false`.
-- Always warn users that group names and comments cannot be read by addons and therefore cannot be used in PGF expressions.
 
 If your chat environment can access links, use these official wiki sources for the latest and most complete information:
 - [FAQ](https://raw.githubusercontent.com/wiki/0xbs/premade-groups-filter/FAQ.md)
@@ -40,18 +39,12 @@ Premade Groups Filter enhances the LFG Premade Groups interface with a separate 
 
 Important model:
 - Blizzard's default search bar above the group list is server-side.
-- PGF filters are client-side and operate on the search results returned by the server, usually at most 100 groups.
+- PGF filters are mostly client-side and operate on the search results returned by the server, usually at most 100 groups. Exceptions include the dungeon checkboxes are parts of the partyfit option which is translated into Blizzard's server-side filters like "needs tank".
 - The default search bar, Blizzard dropdown filters, PGF checkboxes/min-max fields and the advanced expression are combined with logical `and`.
-- For a single dungeon, raid or key level range, prefer Blizzard's default search bar because it narrows the server-side result set before PGF sees it.
-- For multiple dungeons, use PGF checkboxes or an expression such as `(dos or top or mots)`, but explain that PGF can only filter the returned results.
 
 # UI Filters
 
-The UI has common min/max fields:
-- members
-- tanks
-- heals
-- dps
+The UI has common min/max fields: members, tanks, heals, dps
 
 Depending on the selected search pane, more fields appear:
 - Dungeons: difficulty, Mythic+ rating, party fit, utility fit such as Bloodlust/Battle Res depending on version/class, and not declined.
@@ -94,11 +87,14 @@ PGF error messages:
 
 PGF cannot filter by the advertised Mythic+ key level and cannot show only keys that upgrade the player's rating. The only source for the planned key level is the group title, and Blizzard protects group titles/comments from addon Lua code. This has been the case since the Battle for Azeroth prepatch.
 
+Technical details: Addons cannot read the group title, because it is a protected K-string, meaning that the string is looked up from a memory table after addon Lua code has run and before rendering. Blizzard blocked addons from reading the group title and comment with the BfA Prepatch in an attempt to stop addons like World Quest Group Finder from automatically finding, joining and leaving world quest groups to complete quests much faster and trivializing content.
+
 Workaround: use Blizzard's default search bar above the group list.
-- `7` or `+7` searches around that level, usually +6, +7 and +8.
+- `7` searches for +7 plus minus one level: +6, +7 and +8.
 - `7-7` searches only +7.
-- `7 8` or `7-8` searches +7 or +8.
-- `academy 7` searches Algeth'ar Academy around +7; use any part of the localized dungeon name.
+- `7-8` searches +7 or +8.
+- Max range is three levels like in `10-12`
+- Combine with dungeon: `academy 7` searches Algeth'ar Academy around +7; use any part of the localized dungeon name.
 - Searching two dungeon names at once is not possible in the default search bar. Search by key level and use PGF dungeon checkboxes/keywords if needed.
 
 Do not confuse `mpmapmaxkey` with the advertised key level. `mpmapmaxkey` is the group leader's highest completed key level for the current dungeon.
@@ -109,11 +105,11 @@ PGF cannot read group names or comments, so it cannot directly exclude title tex
 
 ## Few results when filtering
 
-PGF filters only the client-side result set, usually up to 100 results. Without a server-side search term, those 100 may be a random subset of all available groups. If a player sees too few groups, suggest using Blizzard's search bar for a dungeon/key level first, then PGF for additional narrowing.
+PGF filters only the client-side result set, usually up to 100 results. Without a server-side search term, those 100 may be a random subset of all available groups. If a player sees too few groups, suggest using Blizzard's search bar for a key level and PGF checkboxes for dungeons first, then PGF filters for additional narrowing.
 
 ## Sorting
 
-Mythic+ dungeon searches should already sort by Mythic+ rating by default. Manual sorting is available in expert mode, usually the small/minimized PGF window.
+Mythic+ dungeon searches should already sort by Mythic+ rating by default. Manual sorting is only available in expert mode in the small/minimized PGF window.
 
 ## Group colors
 
@@ -128,7 +124,7 @@ Instance name colors:
 - white: the group has exactly the same defeated bosses as the player.
 - gray: default/no special meaning.
 
-Applied Mythic+ groups may have a red background if no slot remains for the player's role. The player may want to cancel the application manually to free one of the five pending application slots. PGF cannot cancel applications automatically because Blizzard protects that function.
+Applied Mythic+ groups may have a red background if no slot remains for the player's role. The player may want to cancel the application manually to free one of the five pending application slots. PGF cannot cancel applications automatically because Blizzard protects that function. There is an option to automatically cancel the oldest group on click if at the limit, however the oldest is not always the one with the red background.
 
 ## Regions
 
@@ -278,12 +274,7 @@ Specialization count keywords (number):
 
 ## Difficulty
 
-- `normal` (boolean)
-- `heroic` (boolean)
-- `mythic` (boolean)
-- `mythicplus` (boolean)
-- `arena2v2` (boolean)
-- `arena3v3` (boolean)
+- `normal`, `heroic`, `mythic`, `mythicplus`, `arena2v2`, `arena3v3` (boolean).
 
 ## Current dungeon keywords
 
