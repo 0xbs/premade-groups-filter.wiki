@@ -1,10 +1,6 @@
 Copy the following initial prompt into your AI chat interface to create an AI
 assistant that helps you with Premade Groups Filter.
 
-The prompt contains the most important information directly, because many AI
-tools cannot load wiki links during a chat. The links are still included for
-tools that can access them and should be used for the latest full details.
-
 ## Prompt
 
 ````markdown
