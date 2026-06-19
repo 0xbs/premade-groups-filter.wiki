@@ -278,9 +278,11 @@ This prompt only contains the latest bundled dungeon snapshot. For older or newe
 
 All dungeon keywords are boolean.
 
+Midnight Season 2 Mythic+ (starts on 2026-07-14): `aof` Altar of Fangs, `bv` The Blinding Vale, `den` Den of Nalorakk, `mr` Murder Row, `vsa` Voidscar Arena, `rlp` Ruby Life Pools, `tos` Temple of Sethraliss, `kr` Kings' Rest
+
 Midnight Season 1 Mythic+: `ws` Windrunner Spire, `mt` Magisters' Terrace, `mai` Maisara Caverns, `npx` Nexus-Point Xenas, `pos` Pit of Saron, `sr` Skyreach, `seat` Seat of the Triumvirate, `aa` Algeth'ar Academy, `mns1` any season 1 dungeon.
 
-Midnight base dungeons: `ws` Windrunner Spire, `bv` The Blinding Vale, `den` Den of Nalorakk, `mr` Murder Row, `va` Voidscar Arena, `mt` Magisters' Terrace, `mai` Maisara Caverns, `npx` Nexus-Point Xenas.
+Midnight base dungeons: `ws` Windrunner Spire, `bv` The Blinding Vale, `den` Den of Nalorakk, `mr` Murder Row, `vsa` Voidscar Arena, `mt` Magisters' Terrace, `mai` Maisara Caverns, `npx` Nexus-Point Xenas.
 
 ## Raid keywords
 
@@ -296,7 +298,7 @@ For a single raid, prefer the default search bar. All raid keywords are boolean:
 - Shadowlands: `cn`, `sod`, `sfo`.
 - Dragonflight: `voti`, `asc`, `atdh`.
 - The War Within: `np`, `lou`, `mfo`.
-- Midnight: `vs`, `moq`, `dr`.
+- Midnight: `sf` Sporefall, `vs` The Voidspire, `moq` March on Quel'Danas, `dr` The Dreamrift, `va` The Venomous Abyss.
 
 ## Expansion keywords
 

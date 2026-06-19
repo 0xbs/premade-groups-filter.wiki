@@ -338,15 +338,31 @@ the group listing is a better filter. It applies a server side filter instead of
 | `np`        | boolean | The War Within | Nerub-ar Palace                   |
 | `lou`       | boolean | The War Within | Liberation of Undermine           |
 | `mfo`       | boolean | The War Within | Manaforge Omega                   |
+| `sf`        | boolean | Midnight       | Sporefall                         |
 | `vs`        | boolean | Midnight       | The Voidspire                     |
 | `moq`       | boolean | Midnight       | March on Quel'Danas               |
 | `dr`        | boolean | Midnight       | The Dreamrift                     |
+| `va`        | boolean | Midnight       | The Venomous Abyss                |
 
 
 # Dungeons
 
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
+
+## Midnight Seaason 2 Mythic+
+
+| Keyword | Type    | Dungeon              |
+|---------|---------|----------------------|
+| `aof`   | boolean | Altar of Fangs       |
+| `bv`    | boolean | The Blinding Vale    |
+| `den`   | boolean | Den of Nalorakk      |
+| `mr`    | boolean | Murder Row           |
+| `vsa`   | boolean | Voidscar Arena       |
+| `rlp`   | boolean | Ruby Life Pools      |
+| `tos`   | boolean | Temple of Sethraliss |
+| `kr`    | boolean | Kings' Rest          |
+| `mns2`  | boolean | Any season 2 dungeon |
 
 ## Midnight Season 1 Mythic+
 
@@ -370,7 +386,7 @@ the group listing is a better filter. It applies a server side filter instead of
 | `bv`    | boolean | The Blinding Vale          |
 | `den`   | boolean | Den of Nalorakk            |
 | `mr`    | boolean | Murder Row                 |
-| `va`    | boolean | Voidscar Arena             |
+| `vsa`   | boolean | Voidscar Arena             |
 | `mt`    | boolean | Magisters' Terrace         |
 | `mai`   | boolean | Maisara Caverns            |
 | `npx`   | boolean | Nexus-Point Xenas          |
