@@ -343,6 +343,7 @@ the group listing is a better filter. It applies a server side filter instead of
 | `moq`       | boolean | Midnight       | March on Quel'Danas               |
 | `dr`        | boolean | Midnight       | The Dreamrift                     |
 | `va`        | boolean | Midnight       | The Venomous Abyss                |
+| `tg`        | boolean | Midnight       | The Tidebound Grotto              |
 
 
 # Dungeons
@@ -352,17 +353,17 @@ the group listing is a better filter. It applies a server side filter instead of
 
 ## Midnight Seaason 2 Mythic+
 
-| Keyword | Type    | Dungeon              |
-|---------|---------|----------------------|
-| `aof`   | boolean | Altar of Fangs       |
-| `bv`    | boolean | The Blinding Vale    |
-| `den`   | boolean | Den of Nalorakk      |
-| `mr`    | boolean | Murder Row           |
-| `vsa`   | boolean | Voidscar Arena       |
-| `rlp`   | boolean | Ruby Life Pools      |
-| `tos`   | boolean | Temple of Sethraliss |
-| `kr`    | boolean | Kings' Rest          |
-| `mns2`  | boolean | Any season 2 dungeon |
+| Keyword       | Type    | Dungeon              |
+|---------------|---------|----------------------|
+| `aof`         | boolean | Altar of Fangs       |
+| `bv`          | boolean | The Blinding Vale    |
+| `don` / `den` | boolean | Den of Nalorakk      |
+| `mr`          | boolean | Murder Row           |
+| `vsa`         | boolean | Voidscar Arena       |
+| `rlp`         | boolean | Ruby Life Pools      |
+| `tos`         | boolean | Temple of Sethraliss |
+| `kr`          | boolean | Kings' Rest          |
+| `mns2`        | boolean | Any season 2 dungeon |
 
 ## Midnight Season 1 Mythic+
 
