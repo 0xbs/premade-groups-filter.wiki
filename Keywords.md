@@ -151,6 +151,7 @@ The following table shows the relation between tier, tierx, tier name and rating
 | `memberavglvl` <sup>2</sup>             | number   | Average available character level among the current group members                                   | `memberavglvl >= 79.5`    |
 | `hasmemberlvl(min, max)` <sup>2</sup>   | function | True if a member's level is within the inclusive range                                              | `hasmemberlvl(70, 79)`    |
 | `memberlvlcount(min, max)` <sup>2</sup> | function | Number of members whose level is within the inclusive range                                         | `memberlvlcount(80) >= 2` |
+| `hasmember(name)` <sup>3</sup>          | function | True if a current group member has the specified character name                                     | `hasmember("Thrall")`     |
 | `friends`                               | integer  | Current number of Battle.net friends, character friends and guild mates in the group                | `friends > 0`             |
 | `tanks`                                 | integer  | Current number of tanks in the group                                                                | `tanks == 0`              |
 | `heals`                                 | integer  | Current number of heals in the group                                                                | `heals >= 1`              |
@@ -164,6 +165,8 @@ The following table shows the relation between tier, tierx, tier name and rating
   ranged vs melee based on class and role, which is ambigous for said classes. On retail both keywords are the same.
 
 <sup>2</sup> Requires Retail. Member level keywords and functions ignore unavailable member levels, including level `0`. Both function arguments are optional: `hasmemberlvl(80)` matches a level of at least 80, while `hasmemberlvl(nil, 79)` matches a level of at most 79.
+
+<sup>3</sup> Requires Retail. Blizzard only provides member character names without realm names, so this check can match a different character with the same name on another realm. The comparison is case-insensitive.
 
 
 ## Armor

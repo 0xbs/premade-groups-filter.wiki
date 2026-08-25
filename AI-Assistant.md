@@ -246,6 +246,10 @@ Retail member levels:
 - Level `0` and unavailable member levels are ignored. Both bounds are optional, for example `hasmemberlvl(80)` or `memberlvlcount(nil, 79) >= 2`.
 - Spam groups may add low-level characters to inflate their displayed member count. On Retail, suggest a suitable `memberminlvl` threshold alongside a `members` filter when this is a concern.
 
+Retail member-name check:
+- `hasmember(name)` (function): true if a current group member has the specified character name, for example `hasmember("Thrall")`. The comparison is case-insensitive.
+- Blizzard does not provide realm names for group members, so this can match a different character with the same name on another realm.
+
 Armor counts (number):
 - `plate`, `mail`, `leather`, `cloth`.
 
