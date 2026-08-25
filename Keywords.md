@@ -143,20 +143,27 @@ The following table shows the relation between tier, tierx, tier name and rating
 
 # Members
 
-| Keyword               | Type    | Description                                                                                         | Example            |
-|-----------------------|---------|-----------------------------------------------------------------------------------------------------|--------------------|
-| `members`             | integer | Current number of group members                                                                     | `members >= 2`     |
-| `friends`             | integer | Current number of Battle.net friends, character friends and guild mates in the group                | `friends > 0`      |
-| `tanks`               | integer | Current number of tanks in the group                                                                | `tanks == 0`       |
-| `heals`               | integer | Current number of heals in the group                                                                | `heals >= 1`       |
-| `dps`                 | integer | Current number of damage dealers in the group                                                       | `dps < 3`          |
-| `melees` <sup>1</sup> | integer | Number of melee DPS players in the group.                                                           | `melees < 3`       |
-| `ranged` <sup>1</sup> | integer | Number of ranged DPS players in the group                                                           | `ranged < 3`       |
-| `maxplayers`          | integer | Maximum number of players that can be in a group or raid for this activity as specified by Blizzard | `maxplayers == 40` |
+| Keyword                                 | Type     | Description                                                                                         | Example                   |
+|-----------------------------------------|----------|-----------------------------------------------------------------------------------------------------|---------------------------|
+| `members`                               | integer  | Current number of group members                                                                     | `members >= 2`            |
+| `memberminlvl` <sup>2</sup>             | integer  | Lowest available character level among the current group members                                    | `memberminlvl >= 80`      |
+| `membermaxlvl` <sup>2</sup>             | integer  | Highest available character level among the current group members                                   | `membermaxlvl <= 80`      |
+| `memberavglvl` <sup>2</sup>             | number   | Average available character level among the current group members                                   | `memberavglvl >= 79.5`    |
+| `hasmemberlvl(min, max)` <sup>2</sup>   | function | True if a member's level is within the inclusive range                                              | `hasmemberlvl(70, 79)`    |
+| `memberlvlcount(min, max)` <sup>2</sup> | function | Number of members whose level is within the inclusive range                                         | `memberlvlcount(80) >= 2` |
+| `friends`                               | integer  | Current number of Battle.net friends, character friends and guild mates in the group                | `friends > 0`             |
+| `tanks`                                 | integer  | Current number of tanks in the group                                                                | `tanks == 0`              |
+| `heals`                                 | integer  | Current number of heals in the group                                                                | `heals >= 1`              |
+| `dps`                                   | integer  | Current number of damage dealers in the group                                                       | `dps < 3`                 |
+| `melees` <sup>1</sup>                   | integer  | Number of melee DPS players in the group.                                                           | `melees < 3`              |
+| `ranged` <sup>1</sup>                   | integer  | Number of ranged DPS players in the group                                                           | `ranged < 3`              |
+| `maxplayers`                            | integer  | Maximum number of players that can be in a group or raid for this activity as specified by Blizzard | `maxplayers == 40`        |
 
 <sup>1</sup> For the wrath version of this addon, there are two additional keywords `ranged_strict` and `melee_strict`,
   which exclude hunters, druids and shamans as real specialization do not yet exist, and thus we can only detect
   ranged vs melee based on class and role, which is ambigous for said classes. On retail both keywords are the same.
+
+<sup>2</sup> Requires Retail. Member level keywords and functions ignore unavailable member levels, including level `0`. Both function arguments are optional: `hasmemberlvl(80)` matches a level of at least 80, while `hasmemberlvl(nil, 79)` matches a level of at most 79.
 
 
 ## Armor

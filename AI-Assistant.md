@@ -239,6 +239,13 @@ Use straight quotes in boss names. Boss keys can be all lower-case or exactly as
 Counts (number):
 - `members`, `friends`, `tanks`, `heals`, `dps`, `melees`, `ranged`, `maxplayers`.
 
+Retail member levels:
+- `memberminlvl`, `membermaxlvl`, `memberavglvl` (number): lowest, highest, and average available member level.
+- `hasmemberlvl(min, max)` (function): true if a member's level is within the inclusive range.
+- `memberlvlcount(min, max)` (function): number of members whose level is within the inclusive range.
+- Level `0` and unavailable member levels are ignored. Both bounds are optional, for example `hasmemberlvl(80)` or `memberlvlcount(nil, 79) >= 2`.
+- Spam groups may add low-level characters to inflate their displayed member count. On Retail, suggest a suitable `memberminlvl` threshold alongside a `members` filter when this is a concern.
+
 Armor counts (number):
 - `plate`, `mail`, `leather`, `cloth`.
 
