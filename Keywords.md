@@ -7,11 +7,12 @@
 
 # Names
 
-| Keyword        | Type   | Description                                                                       | Example                              |
-|----------------|--------|-----------------------------------------------------------------------------------|--------------------------------------|
-| `activityname` | string | Name of the activity (lowercased)                                                 | `activityname:find("arcway") ~= nil` |
-| `voicechat`    | string | Name of the voice chat technology used. Also see the voice keyword.               | `voicechat:find("discord") ~= nil`   |
-| `leader`       | string | Name of the leader of the group (lowercased). This value is empty for new groups. | `leader:find("arthas") ~= nil`       |
+| Keyword              | Type     | Description                                                                               | Example                              |
+|----------------------|----------|-------------------------------------------------------------------------------------------|--------------------------------------|
+| `activityname`       | string   | Name of the activity (lowercased)                                                         | `activityname:find("arcway") ~= nil` |
+| `voicechat`          | string   | Name of the voice chat technology used. Also see the voice keyword.                       | `voicechat:find("discord") ~= nil`   |
+| `leader`             | string   | Name of the leader of the group (lowercased). This value is empty for new groups.         | `leader == "arthas"`                 |
+| `findleader("name")` | function | True if the group leader's name contains the non-empty literal query, case-insensitively. | `findleader("arthas")`               |
 
 # Properties
 
@@ -152,6 +153,7 @@ The following table shows the relation between tier, tierx, tier name and rating
 | `hasmemberlvl(min, max)` <sup>2</sup>   | function | True if a member's level is within the inclusive range                                              | `hasmemberlvl(70, 79)`    |
 | `memberlvlcount(min, max)` <sup>2</sup> | function | Number of members whose level is within the inclusive range                                         | `memberlvlcount(80) >= 2` |
 | `hasmember(name)` <sup>3</sup>          | function | True if a current group member has the specified character name                                     | `hasmember("Thrall")`     |
+| `findmember(query)` <sup>3</sup>        | function | True if a current group member's name contains the non-empty literal query, case-insensitively.     | `findmember("thr")`       |
 | `friends`                               | integer  | Current number of Battle.net friends, character friends and guild mates in the group                | `friends > 0`             |
 | `tanks`                                 | integer  | Current number of tanks in the group                                                                | `tanks == 0`              |
 | `heals`                                 | integer  | Current number of heals in the group                                                                | `heals >= 1`              |
@@ -166,7 +168,7 @@ The following table shows the relation between tier, tierx, tier name and rating
 
 <sup>2</sup> Requires Retail. Member level keywords and functions ignore unavailable member levels, including level `0`. Both function arguments are optional: `hasmemberlvl(80)` matches a level of at least 80, while `hasmemberlvl(nil, 79)` matches a level of at most 79.
 
-<sup>3</sup> Requires Retail. Blizzard only provides member character names without realm names, so this check can match a different character with the same name on another realm. The comparison is case-insensitive.
+<sup>3</sup> Requires Retail. Blizzard only provides member character names without realm names, so these checks can match a different character with the same name on another realm. `hasmember` uses an exact comparison; `findmember` uses a case-insensitive literal substring comparison.
 
 
 ## Armor

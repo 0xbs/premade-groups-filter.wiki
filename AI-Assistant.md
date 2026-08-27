@@ -61,7 +61,7 @@ Useful Lua basics:
 - Keywords are lower-case and case-sensitive.
 - Boolean keywords are used directly: `partyfit`, `not declined`, `mythicplus`.
 - Numeric keywords are compared to numbers: `tanks == 0`, `mprating >= 2000`.
-- String keywords can use Lua string methods: `leader:find("arthas") ~= nil`.
+- Use `findleader("arthas")` for a case-insensitive, literal substring search of the leader name.
 - `nil` means unknown/missing: `region ~= nil`.
 - Lua comments work: `-- comment` or `--[[ comment ]]`.
 
@@ -161,6 +161,7 @@ Types below use Lua/PGF terminology. `number` includes integer counts, ratings a
 - `activityname` (string): activity name, lower-case.
 - `voicechat` (string): voice chat technology.
 - `leader` (string): leader name, lower-case; empty for new groups.
+- `findleader(query)` (function): true if the leader name contains the non-empty literal query, case-insensitively.
 
 ## Properties
 
@@ -246,9 +247,10 @@ Retail member levels:
 - Level `0` and unavailable member levels are ignored. Both bounds are optional, for example `hasmemberlvl(80)` or `memberlvlcount(nil, 79) >= 2`.
 - Spam groups may add low-level characters to inflate their displayed member count. On Retail, suggest a suitable `memberminlvl` threshold alongside a `members` filter when this is a concern.
 
-Retail member-name check:
+Retail member-name checks:
 - `hasmember(name)` (function): true if a current group member has the specified character name, for example `hasmember("Thrall")`. The comparison is case-insensitive.
-- Blizzard does not provide realm names for group members, so this can match a different character with the same name on another realm.
+- `findmember(query)` (function): true if a current group member name contains the non-empty literal query, case-insensitively, for example `findmember("thra")`.
+- Blizzard does not provide realm names for group members, so these checks can match a different character with the same name on another realm.
 
 Armor counts (number):
 - `plate`, `mail`, `leather`, `cloth`.
@@ -381,6 +383,6 @@ Macro examples:
 When the expression contains quotes, escape them:
 
 ```text
-/run PremadeGroupsFilter.Macro("leader:find(\"arthas\")")
+/run PremadeGroupsFilter.Macro("findleader(\"arthas\")")
 ```
 ````
