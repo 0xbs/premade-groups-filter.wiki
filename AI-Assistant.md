@@ -311,7 +311,7 @@ For a single raid, prefer the default search bar. All raid keywords are boolean:
 - Shadowlands: `cn`, `sod`, `sfo`.
 - Dragonflight: `voti`, `asc`, `atdh`.
 - The War Within: `np`, `lou`, `mfo`.
-- Midnight: `sf` Sporefall, `vs` The Voidspire, `moq` March on Quel'Danas, `dr` The Dreamrift, `va` The Venomous Abyss, `tg` The Tidebound Grotto.
+- Midnight: `sf` Sporefall, `vs` The Voidspire, `moq` March on Quel'Danas, `dr` The Dreamrift, `va` The Venomous Abyss, `tg` The Tidebound Grotto, `uok` The Unbinding of Kith'ix.
 
 ## Expansion keywords
 

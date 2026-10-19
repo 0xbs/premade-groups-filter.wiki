@@ -291,71 +291,72 @@ To remove groups with Augmentation Evokers, use `augs == 0`.
 Filter by specific dungeons. Please note that when searching for a single raid, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
 
-| Keyword     | Type    | Expansion      | Raid                              |
-|-------------|---------|----------------|-----------------------------------|
-| `ubrs`      | boolean | Classic        | Upper Blackrock Spire             |
-| `zg`        | boolean | Classic        | Zul'Gurub                         |
-| `mc`        | boolean | Classic        | Molten Core                       |
-| `aq20`      | boolean | Classic        | Ahn'Qiraj Ruins                   |
-| `bl`        | boolean | Classic        | Blackwing Lair                    |
-| `aq40`      | boolean | Classic        | Ahn'Qiraj Temple                  |
-| `kara`      | boolean | TBC            | Karazhan                          |
-| `gruul`     | boolean | TBC            | Gruul's Lair                      |
-| `mag`       | boolean | TBC            | Magtheridon's Lair                |
-| `za`        | boolean | TBC            | Zul'Aman                          |
-| `ssc`       | boolean | TBC            | Serpentshrine Cavern              |
-| `tk`        | boolean | TBC            | Tempest Keep                      |
-| `hyjal`     | boolean | TBC            | Hyjal Past                        |
-| `bt`        | boolean | TBC            | Black Temple                      |
-| `swp`       | boolean | TBC            | The Sunwell Plateau               |
-| `naxx`      | boolean | Wrath/Classic  | Naxxramas                         |
-| `os`        | boolean | Wrath          | The Obsidian Sanctum              |
-| `voa`       | boolean | Wrath          | Vault of Archavon                 |
-| `eoe`       | boolean | Wrath          | The Eye of Eternity               |
-| `uld`       | boolean | Wrath          | Ulduar                            |
-| `toc`       | boolean | Wrath          | Trial of the Crusader             |
-| `icc`       | boolean | Wrath          | Icecrown Citadel                  |
-| `ony`       | boolean | Wrath/Classic  | Onyxia's Lair                     |
-| `rs`        | boolean | Wrath          | Ruby Sanctum                      |
-| `bara`      | boolean | Cata           | Baradin Hold                      |
-| `bwd`       | boolean | Cata           | Blackwing Descent                 |
-| `bot`       | boolean | Cata           | The Bastion of Twilight           |
-| `tfw`       | boolean | Cata           | Throne of the Four Winds          |
-| `fl`        | boolean | Cata           | Firelands                         |
-| `ds`        | boolean | Cata           | Dragon Soul                       |
-| `msv`       | boolean | Mists          | Mogu'shan Vaults                  |
-| `hof`       | boolean | Mists          | Heart of Fear                     |
-| `toes`      | boolean | Mists          | Terrace of Endless Spring         |
-| `tot`       | boolean | Mists          | Throne of Thunder                 |
-| `soo`       | boolean | Mists          | Siege of Orgrimmar                |
-| `hm`        | boolean | WoD            | Highmaul                          |
-| `brf`       | boolean | WoD            | Blackrock Foundry                 |
-| `hfc`       | boolean | WoD            | Hellfire Citadel                  |
-| `en`        | boolean | Legion         | Emerald Nightmare                 |
-| `nh`        | boolean | Legion         | Nighthold                         |
-| `tov`       | boolean | Legion         | Trial of Valor                    |
-| `tosg`      | boolean | Legion         | Tomb of Sargeras raid (was `tos`) |
-| `atbt`      | boolean | Legion         | Antorus, the Burning Throne       |
-| `uldir`     | boolean | BfA            | Uldir                             |
-| `bod`/`daz` | boolean | BfA            | Battle of Dazar'alor              |
-| `cs`/`cru`  | boolean | BfA            | Crucible of Storms                |
-| `ete`/`tep` | boolean | BfA            | Eternal Palace                    |
-| `nya`/`ny`  | boolean | BfA            | Ny'alotha, the Waking City        |
-| `cn`        | boolean | Shadowlands    | Castle Nathria                    |
-| `sod`       | boolean | Shadowlands    | Sanctum of Domination             |
-| `sfo`       | boolean | Shadowlands    | Sepulcher of the First Ones       |
-| `voti`      | boolean | Dragonflight   | Vault of the Incarnates           |
-| `asc`       | boolean | Dragonflight   | Aberrus, the Shadowed Crucible    |
-| `atdh`      | boolean | Dragonflight   | Amirdrassil, the Dream's Hope     |
-| `np`        | boolean | The War Within | Nerub-ar Palace                   |
-| `lou`       | boolean | The War Within | Liberation of Undermine           |
-| `mfo`       | boolean | The War Within | Manaforge Omega                   |
-| `sf`        | boolean | Midnight       | Sporefall                         |
-| `vs`        | boolean | Midnight       | The Voidspire                     |
-| `moq`       | boolean | Midnight       | March on Quel'Danas               |
-| `dr`        | boolean | Midnight       | The Dreamrift                     |
-| `va`        | boolean | Midnight       | The Venomous Abyss                |
-| `tg`        | boolean | Midnight       | The Tidebound Grotto              |
+| Keyword      | Type    | Expansion      | Raid                              |
+|--------------|---------|----------------|-----------------------------------|
+| `ubrs`       | boolean | Classic        | Upper Blackrock Spire             |
+| `zg`         | boolean | Classic        | Zul'Gurub                         |
+| `mc`         | boolean | Classic        | Molten Core                       |
+| `aq20`       | boolean | Classic        | Ahn'Qiraj Ruins                   |
+| `bl`         | boolean | Classic        | Blackwing Lair                    |
+| `aq40`       | boolean | Classic        | Ahn'Qiraj Temple                  |
+| `kara`       | boolean | TBC            | Karazhan                          |
+| `gruul`      | boolean | TBC            | Gruul's Lair                      |
+| `mag`        | boolean | TBC            | Magtheridon's Lair                |
+| `za`         | boolean | TBC            | Zul'Aman                          |
+| `ssc`        | boolean | TBC            | Serpentshrine Cavern              |
+| `tk`         | boolean | TBC            | Tempest Keep                      |
+| `hyjal`      | boolean | TBC            | Hyjal Past                        |
+| `bt`         | boolean | TBC            | Black Temple                      |
+| `swp`        | boolean | TBC            | The Sunwell Plateau               |
+| `naxx`       | boolean | Wrath/Classic  | Naxxramas                         |
+| `os`         | boolean | Wrath          | The Obsidian Sanctum              |
+| `voa`        | boolean | Wrath          | Vault of Archavon                 |
+| `eoe`        | boolean | Wrath          | The Eye of Eternity               |
+| `uld`        | boolean | Wrath          | Ulduar                            |
+| `toc`        | boolean | Wrath          | Trial of the Crusader             |
+| `icc`        | boolean | Wrath          | Icecrown Citadel                  |
+| `ony`        | boolean | Wrath/Classic  | Onyxia's Lair                     |
+| `rs`         | boolean | Wrath          | Ruby Sanctum                      |
+| `bara`       | boolean | Cata           | Baradin Hold                      |
+| `bwd`        | boolean | Cata           | Blackwing Descent                 |
+| `bot`        | boolean | Cata           | The Bastion of Twilight           |
+| `tfw`        | boolean | Cata           | Throne of the Four Winds          |
+| `fl`         | boolean | Cata           | Firelands                         |
+| `ds`         | boolean | Cata           | Dragon Soul                       |
+| `msv`        | boolean | Mists          | Mogu'shan Vaults                  |
+| `hof`        | boolean | Mists          | Heart of Fear                     |
+| `toes`       | boolean | Mists          | Terrace of Endless Spring         |
+| `tot`        | boolean | Mists          | Throne of Thunder                 |
+| `soo`        | boolean | Mists          | Siege of Orgrimmar                |
+| `hm`         | boolean | WoD            | Highmaul                          |
+| `brf`        | boolean | WoD            | Blackrock Foundry                 |
+| `hfc`        | boolean | WoD            | Hellfire Citadel                  |
+| `en`         | boolean | Legion         | Emerald Nightmare                 |
+| `nh`         | boolean | Legion         | Nighthold                         |
+| `tov`        | boolean | Legion         | Trial of Valor                    |
+| `tosg`       | boolean | Legion         | Tomb of Sargeras raid (was `tos`) |
+| `atbt`       | boolean | Legion         | Antorus, the Burning Throne       |
+| `uldir`      | boolean | BfA            | Uldir                             |
+| `bod`/`daz`  | boolean | BfA            | Battle of Dazar'alor              |
+| `cs`/`cru`   | boolean | BfA            | Crucible of Storms                |
+| `ete`/`tep`  | boolean | BfA            | Eternal Palace                    |
+| `nya`/`ny`   | boolean | BfA            | Ny'alotha, the Waking City        |
+| `cn`         | boolean | Shadowlands    | Castle Nathria                    |
+| `sod`        | boolean | Shadowlands    | Sanctum of Domination             |
+| `sfo`        | boolean | Shadowlands    | Sepulcher of the First Ones       |
+| `voti`       | boolean | Dragonflight   | Vault of the Incarnates           |
+| `asc`        | boolean | Dragonflight   | Aberrus, the Shadowed Crucible    |
+| `atdh`       | boolean | Dragonflight   | Amirdrassil, the Dream's Hope     |
+| `np`         | boolean | The War Within | Nerub-ar Palace                   |
+| `lou`        | boolean | The War Within | Liberation of Undermine           |
+| `mfo`        | boolean | The War Within | Manaforge Omega                   |
+| `sf`         | boolean | Midnight       | Sporefall                         |
+| `vs`         | boolean | Midnight       | The Voidspire                     |
+| `moq`        | boolean | Midnight       | March on Quel'Danas               |
+| `dr`         | boolean | Midnight       | The Dreamrift                     |
+| `va`         | boolean | Midnight       | The Venomous Abyss                |
+| `tg`         | boolean | Midnight       | The Tidebound Grotto              |
+| `uok`/`kith` | boolean | Midnight       | The Unbinding of Kith'ix          |
 
 
 # Dungeons
