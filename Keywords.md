@@ -357,12 +357,30 @@ the group listing is a better filter. It applies a server side filter instead of
 | `va`         | boolean | Midnight       | The Venomous Abyss                |
 | `tg`         | boolean | Midnight       | The Tidebound Grotto              |
 | `uok`/`kith` | boolean | Midnight       | The Unbinding of Kith'ix          |
+| `gh`         | boolean | Midnight       | The Gearhold                      |
+| `wc`         | boolean | Midnight       | The Worldcore / Assault on the Worldsoul |
 
 
 # Dungeons
 
 Filter by specific dungeons. Please note that when searching for a single dungeon, the default search bar above
 the group listing is a better filter. It applies a server side filter instead of just filtering the local results.
+
+## Midnight Season 3 Mythic+
+
+| Keyword      | Type    | Dungeon                               |
+|--------------|---------|---------------------------------------|
+| `ts`         | boolean | Thraegar's Stand                      |
+| `mai`        | boolean | Maisara Caverns                       |
+| `mt`         | boolean | Magisters' Terrace                    |
+| `sc`         | boolean | The Stonecore (Cataclysm)             |
+| `uld`/`lot`  | boolean | Uldaman: Legacy of Tyr (Dragonflight) |
+| `sd`         | boolean | Sanguine Depths (Shadowlands)         |
+| `undr`/`tur` | boolean | The Underrot (Battle for Azeroth)     |
+| `id`         | boolean | Iron Docks (Warlords of Draenor)      |
+| `mns3`       | boolean | Any dungeon in the Season 3 rotation  |
+
+Use `mns3 and mythicplus` to show only Mythic+ listings for dungeons in this rotation.
 
 ## Midnight Seaason 2 Mythic+
 
@@ -404,6 +422,7 @@ the group listing is a better filter. It applies a server side filter instead of
 | `mt`    | boolean | Magisters' Terrace         |
 | `mai`   | boolean | Maisara Caverns            |
 | `npx`   | boolean | Nexus-Point Xenas          |
+| `ts`    | boolean | Thraegar's Stand           |
 
 ## The War Within Season 3 Mythic+
 

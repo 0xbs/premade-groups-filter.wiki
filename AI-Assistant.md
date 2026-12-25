@@ -291,11 +291,11 @@ This prompt only contains the latest bundled dungeon snapshot. For older or newe
 
 All dungeon keywords are boolean.
 
-Midnight Season 2 Mythic+ (starts on 2026-07-14): `aof` Altar of Fangs, `bv` The Blinding Vale, `den` Den of Nalorakk, `mr` Murder Row, `vsa` Voidscar Arena, `rlp` Ruby Life Pools, `tos` Temple of Sethraliss, `kr` Kings' Rest
+Midnight Season 3 Mythic+ (expected to start late January 2027): `ts` Thraegar's Stand, `mai` Maisara Caverns, `mt` Magisters' Terrace, `sc` The Stonecore, `uld`/`lot` Uldaman: Legacy of Tyr, `sd` Sanguine Depths, `undr`/`tur` The Underrot, `id` Iron Docks. Use `mns3` for any dungeon in the rotation, or `mns3 and mythicplus` for Mythic+ listings only.
 
-Midnight Season 1 Mythic+: `ws` Windrunner Spire, `mt` Magisters' Terrace, `mai` Maisara Caverns, `npx` Nexus-Point Xenas, `pos` Pit of Saron, `sr` Skyreach, `seat` Seat of the Triumvirate, `aa` Algeth'ar Academy, `mns1` any season 1 dungeon.
+Midnight Season 2 Mythic+ (started 2026-07-14): `aof` Altar of Fangs, `bv` The Blinding Vale, `den` Den of Nalorakk, `mr` Murder Row, `vsa` Voidscar Arena, `rlp` Ruby Life Pools, `tos` Temple of Sethraliss, `kr` Kings' Rest
 
-Midnight base dungeons: `ws` Windrunner Spire, `bv` The Blinding Vale, `don` Den of Nalorakk, `mr` Murder Row, `vsa` Voidscar Arena, `mt` Magisters' Terrace, `mai` Maisara Caverns, `npx` Nexus-Point Xenas.
+Midnight dungeons: `ws` Windrunner Spire, `bv` The Blinding Vale, `don` Den of Nalorakk, `mr` Murder Row, `vsa` Voidscar Arena, `mt` Magisters' Terrace, `mai` Maisara Caverns, `npx` Nexus-Point Xenas, `ts` Thraegar's Stand.
 
 ## Raid keywords
 
@@ -311,7 +311,7 @@ For a single raid, prefer the default search bar. All raid keywords are boolean:
 - Shadowlands: `cn`, `sod`, `sfo`.
 - Dragonflight: `voti`, `asc`, `atdh`.
 - The War Within: `np`, `lou`, `mfo`.
-- Midnight: `sf` Sporefall, `vs` The Voidspire, `moq` March on Quel'Danas, `dr` The Dreamrift, `va` The Venomous Abyss, `tg` The Tidebound Grotto, `uok` The Unbinding of Kith'ix.
+- **Midnight.** `sf` Sporefall, `vs` The Voidspire, `moq` March on Quel'Danas, `dr` The Dreamrift, `va` The Venomous Abyss, `tg` The Tidebound Grotto, `uok` The Unbinding of Kith'ix, `gh` The Gearhold, `wc` The Worldcore / Assault on the Worldsoul.
 
 ## Expansion keywords
 
